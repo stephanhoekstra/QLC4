@@ -2592,9 +2592,9 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
-   <Property Name="tailfade" Value="Yes"/>
-   <Property Name="taillength" Value="40"/>
    <Property Name="direction" Value="Left"/>
+   <Property Name="taillength" Value="40"/>
+   <Property Name="tailfade" Value="Yes"/>
   </Function>
   <Function ID="343" Type="RGBMatrix" Name="Police Bar 5">
    <Speed FadeIn="0" FadeOut="0" Duration="100"/>
@@ -2608,8 +2608,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
-   <Property Name="tailfade" Value="No"/>
    <Property Name="taillength" Value="50"/>
+   <Property Name="tailfade" Value="No"/>
   </Function>
   <Function ID="344" Type="Collection" Name="Set Piece Fuck the Police Bar 2" Path="Set Piece  Fuck the Police">
    <Step Number="0">387</Step>
@@ -2764,8 +2764,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
-   <Property Name="presetSize" Value="5"/>
    <Property Name="presetIndex" Value="Rainbow"/>
+   <Property Name="presetSize" Value="5"/>
   </Function>
   <Function ID="358" Type="Scene" Name="PS10W Disco AutoStrobe" Path="PS10W Spot">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -3289,8 +3289,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>6</FixtureGroup>
-   <Property Name="tailfade" Value="Yes"/>
    <Property Name="taillength" Value="20"/>
+   <Property Name="tailfade" Value="Yes"/>
   </Function>
   <Function ID="425" Type="Collection" Name="Set Piece Red Orange Chase">
    <Step Number="0">424</Step>
@@ -3724,9 +3724,9 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>5</FixtureGroup>
-   <Property Name="presetSize" Value="5"/>
-   <Property Name="presetIndex" Value="Ocean"/>
    <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="presetIndex" Value="Ocean"/>
+   <Property Name="presetSize" Value="5"/>
   </Function>
   <Function ID="479" Type="Chaser" Name="Betopper Raise Lower Slow">
    <Speed FadeIn="0" FadeOut="0" Duration="60000"/>
@@ -4835,9 +4835,9 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>Dimmer</ControlMode>
    <FixtureGroup>7</FixtureGroup>
-   <Property Name="offset" Value="0"/>
-   <Property Name="blockSize" Value="4"/>
    <Property Name="orientation" Value="Vertical"/>
+   <Property Name="blockSize" Value="4"/>
+   <Property Name="offset" Value="0"/>
   </Function>
   <Function ID="643" Type="RGBMatrix" Name="LED PIX-144AB Single KITT Alternate 2" BlendMode="Additive">
    <Speed FadeIn="0" FadeOut="0" Duration="205"/>
@@ -4851,8 +4851,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>Dimmer</ControlMode>
    <FixtureGroup>7</FixtureGroup>
-   <Property Name="blockSize" Value="1"/>
    <Property Name="orientation" Value="Vertical"/>
+   <Property Name="blockSize" Value="1"/>
   </Function>
   <Function ID="644" Type="Scene" Name="PIX A BRIGHT LEFT" Path="PIX">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -5818,9 +5818,9 @@
   <Function ID="751" Type="Collection" Name="Autumn Autopilot" Path="Autumn">
    <Step Number="0">755</Step>
    <Step Number="1">760</Step>
-   <Step Number="2">761</Step>
-   <Step Number="3">166</Step>
-   <Step Number="4">762</Step>
+   <Step Number="2">762</Step>
+   <Step Number="3">761</Step>
+   <Step Number="4">765</Step>
   </Function>
   <Function ID="752" Type="Scene" Name="Position Horizontal Sweep Start" Path="BEYE Positions">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -5841,8 +5841,8 @@
    <Direction>Forward</Direction>
    <RunOrder>PingPong</RunOrder>
    <SpeedModes FadeIn="PerStep" FadeOut="PerStep" Duration="PerStep"/>
-   <Step Number="0" FadeIn="0" Hold="240000" FadeOut="0">752</Step>
-   <Step Number="1" FadeIn="0" Hold="240000" FadeOut="0">753</Step>
+   <Step Number="0" FadeIn="0" Hold="240000" FadeOut="0">753</Step>
+   <Step Number="1" FadeIn="0" Hold="240000" FadeOut="0">752</Step>
   </Function>
   <Function ID="756" Type="Scene" Name="BEYE Kaleidoscope Ocean Yellow (Copy) (Copy)" Path="BEYE Kaleidoscopes">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -5850,32 +5850,42 @@
   </Function>
   <Function ID="757" Type="Scene" Name="Kaleidoscope 1" Path="Autmn">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">6,188,7,255,8,0,17,239,19,173</FixtureVal>
+   <FixtureVal ID="4">6,203,18,242,19,2</FixtureVal>
   </Function>
   <Function ID="758" Type="Scene" Name="Position Vertical Sweep End" Path="BEYE Positions">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">2,64,9,0</FixtureVal>
+   <FixtureVal ID="4">2,92,9,0</FixtureVal>
   </Function>
   <Function ID="759" Type="Scene" Name="Position Vertical Sweep Start" Path="BEYE Positions">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">2,20,7,183</FixtureVal>
+   <FixtureVal ID="4">2,20</FixtureVal>
   </Function>
   <Function ID="760" Type="Chaser" Name="Autumn Vertical Sweep" Path="Autumn">
    <Speed FadeIn="4000" FadeOut="0" Duration="240000"/>
    <Direction>Forward</Direction>
    <RunOrder>PingPong</RunOrder>
    <SpeedModes FadeIn="PerStep" FadeOut="PerStep" Duration="PerStep"/>
-   <Step Number="0" FadeIn="0" Hold="10000" FadeOut="0">758</Step>
-   <Step Number="1" FadeIn="0" Hold="10000" FadeOut="0">759</Step>
+   <Step Number="0" FadeIn="0" Hold="40000" FadeOut="0">758</Step>
+   <Step Number="1" FadeIn="0" Hold="40000" FadeOut="0">759</Step>
   </Function>
   <Function ID="761" Type="Chaser" Name="Autumn Kaleidoscope Random" Path="Autumn">
-   <Speed FadeIn="0" FadeOut="0" Duration="600000"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="80000"/>
    <Direction>Forward</Direction>
    <RunOrder>Random</RunOrder>
    <SpeedModes FadeIn="Default" FadeOut="Default" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">757</Step>
-   <Step Number="1" FadeIn="0" Hold="30000" FadeOut="0">763</Step>
-   <Step Number="2" FadeIn="0" Hold="30000" FadeOut="0">764</Step>
+   <Step Number="0" FadeIn="0" Hold="60000" FadeOut="0">757</Step>
+   <Step Number="1" FadeIn="0" Hold="60000" FadeOut="0">767</Step>
+   <Step Number="2" FadeIn="0" Hold="60000" FadeOut="0">763</Step>
+   <Step Number="3" FadeIn="0" Hold="60000" FadeOut="0">764</Step>
+   <Step Number="4" FadeIn="0" Hold="60000" FadeOut="0">766</Step>
+   <Step Number="5" FadeIn="0" Hold="180000" FadeOut="0">768</Step>
+   <Step Number="6" FadeIn="0" Hold="180000" FadeOut="0">769</Step>
+   <Step Number="7" FadeIn="0" Hold="180000" FadeOut="0">770</Step>
+   <Step Number="8" FadeIn="0" Hold="180000" FadeOut="0">771</Step>
+   <Step Number="9" FadeIn="0" Hold="180000" FadeOut="0">772</Step>
+   <Step Number="10" FadeIn="0" Hold="80000" FadeOut="0">773</Step>
+   <Step Number="11" FadeIn="0" Hold="80000" FadeOut="0">774</Step>
+   <Step Number="12" FadeIn="0" Hold="80000" FadeOut="0">775</Step>
   </Function>
   <Function ID="762" Type="Scene" Name="Slow James">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -5883,11 +5893,66 @@
   </Function>
   <Function ID="763" Type="Scene" Name="Kaleidoscope 2" Path="Autmn">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">6,188,7,255,17,245,19,173</FixtureVal>
+   <FixtureVal ID="4">6,186,18,252,19,1</FixtureVal>
   </Function>
   <Function ID="764" Type="Scene" Name="Kaleidoscope 3" Path="Autmn">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">6,188,7,255,8,0,17,212,19,173</FixtureVal>
+   <FixtureVal ID="4">6,179,8,0,17,200,19,24</FixtureVal>
+  </Function>
+  <Function ID="765" Type="Chaser" Name="Autumn Dimmer" Path="Autumn">
+   <Speed FadeIn="0" FadeOut="0" Duration="20000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Random</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="PerStep"/>
+   <Step Number="0" FadeIn="0" Hold="20000" FadeOut="5000">166</Step>
+   <Step Number="1" FadeIn="5000" Hold="30000" FadeOut="5000">166</Step>
+   <Step Number="2" FadeIn="5000" Hold="30000" FadeOut="5000">166</Step>
+   <Step Number="3" FadeIn="0" Hold="30000" FadeOut="5000">281</Step>
+   <Step Number="4" FadeIn="5000" Hold="30000" FadeOut="5000">281</Step>
+   <Step Number="5" FadeIn="5000" Hold="40000" FadeOut="5000">281</Step>
+   <Step Number="6" FadeIn="5000" Hold="40000" FadeOut="5000">281</Step>
+   <Step Number="7" FadeIn="5000" Hold="40000" FadeOut="5000">281</Step>
+   <Step Number="8" FadeIn="5000" Hold="40000" FadeOut="5000">281</Step>
+  </Function>
+  <Function ID="766" Type="Scene" Name="Kaleidoscope 4" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,185,8,0,17,212,19,173</FixtureVal>
+  </Function>
+  <Function ID="767" Type="Scene" Name="Kaleidoscope 1" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,182,18,195,19,1</FixtureVal>
+  </Function>
+  <Function ID="768" Type="Scene" Name="Kaleidoscope 1 (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,203,9,255,10,115,18,0,19,0</FixtureVal>
+  </Function>
+  <Function ID="769" Type="Scene" Name="Kaleidoscope 1 (Copy) (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,203,9,255,10,115,18,44,19,1</FixtureVal>
+  </Function>
+  <Function ID="770" Type="Scene" Name="Kaleidoscope 1 (Copy) (Copy) (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,203,17,205,18,0,19,1</FixtureVal>
+  </Function>
+  <Function ID="771" Type="Scene" Name="Kaleidoscope 1 (Copy) (Copy) (Copy) (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,203,17,214,18,0,19,1</FixtureVal>
+  </Function>
+  <Function ID="772" Type="Scene" Name="Kaleidoscope 1 (Copy) (Copy) (Copy) (Copy) (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,203,17,223,18,0,19,1</FixtureVal>
+  </Function>
+  <Function ID="773" Type="Scene" Name="Kaleidoscope 4 (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,152,8,0,18,215,19,173</FixtureVal>
+  </Function>
+  <Function ID="774" Type="Scene" Name="Kaleidoscope 4 (Copy) (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,197,8,0,9,128,11,218,18,113,19,178</FixtureVal>
+  </Function>
+  <Function ID="775" Type="Scene" Name="Kaleidoscope 4 (Copy) (Copy) (Copy)" Path="Autmn">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,197,8,0,11,159,15,50,16,251,17,22,19,184</FixtureVal>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -7301,6 +7366,22 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="131209"/>
     </Button>
+    <CueList Caption="Cue list" ID="116" Page="2">
+     <WindowState Visible="False" X="480" Y="460" Width="300" Height="220"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Chaser>765</Chaser>
+     <NextPrevBehavior>0</NextPrevBehavior>
+     <Next/>
+     <Previous/>
+     <Playback/>
+     <Stop/>
+    </CueList>
    </Frame>
    <Frame Caption="Virtual Buttons" ID="17">
     <Appearance>
@@ -7649,6 +7730,35 @@
      <Intensity Adjust="False">100</Intensity>
     </Button>
    </SoloFrame>
+   <Button Caption="Autumn Autopilot" ID="114" Icon="">
+    <WindowState Visible="False" X="180" Y="230" Width="240" Height="245"/>
+    <Appearance>
+     <FrameStyle>None</FrameStyle>
+     <ForegroundColor>Default</ForegroundColor>
+     <BackgroundColor>Default</BackgroundColor>
+     <BackgroundImage>None</BackgroundImage>
+     <Font>Default</Font>
+    </Appearance>
+    <Function ID="751"/>
+    <Action>Toggle</Action>
+    <Intensity Adjust="False">100</Intensity>
+   </Button>
+   <CueList Caption="Cue list" ID="115">
+    <WindowState Visible="False" X="480" Y="205" Width="300" Height="220"/>
+    <Appearance>
+     <FrameStyle>Sunken</FrameStyle>
+     <ForegroundColor>Default</ForegroundColor>
+     <BackgroundColor>Default</BackgroundColor>
+     <BackgroundImage>None</BackgroundImage>
+     <Font>Default</Font>
+    </Appearance>
+    <Chaser>761</Chaser>
+    <NextPrevBehavior>0</NextPrevBehavior>
+    <Next/>
+    <Previous/>
+    <Playback/>
+    <Stop/>
+   </CueList>
   </Frame>
   <Properties>
    <Size Width="1920" Height="1080"/>
