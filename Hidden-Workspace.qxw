@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE Workspace>
-<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="FunctionManager">
+<Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="VirtualConsole">
  <Creator>
   <Name>Q Light Controller Plus</Name>
-  <Version>4.14.0</Version>
-  <Author>steph</Author>
+  <Version>4.14.4</Version>
+  <Author>stephan</Author>
  </Creator>
  <Engine>
   <InputOutputMap>
    <BeatGenerator BeatType="Disabled" BPM="0"/>
+   <NetworkServer Type="Native" AutoStart="False" Name="" Password=""/>
    <Universe Name="Universe 1" ID="0">
     <Input Plugin="MIDI" UID="None" Line="0" Profile="Novation Launch Control"/>
     <Output Plugin="DMX USB" UID="FT232R USB UART - DMX Output 1 - (S/N: AU04BSFQ)" Line="0">
@@ -28,9 +29,9 @@
    <Channels>7</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Showtec</Manufacturer>
-   <Model>Techno Derby V1</Model>
-   <Mode>7 channel</Mode>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>4 Channel</Mode>
    <ID>1</ID>
    <Name>Techno Derby V1 #1</Name>
    <Universe>0</Universe>
@@ -38,9 +39,9 @@
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Showtec</Manufacturer>
-   <Model>Techno Derby V1</Model>
-   <Mode>7 channel</Mode>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>4 Channel</Mode>
    <ID>2</ID>
    <Name>Techno Derby V1 #2</Name>
    <Universe>0</Universe>
@@ -48,9 +49,9 @@
    <Channels>4</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Eurolite</Manufacturer>
-   <Model>LED PIX-144</Model>
-   <Mode>48-channel</Mode>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>48 Channel</Mode>
    <ID>3</ID>
    <Name>LED PIX-144 A</Name>
    <Universe>0</Universe>
@@ -78,9 +79,9 @@
    <Channels>1</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Eurolite</Manufacturer>
-   <Model>LED PIX-144</Model>
-   <Mode>48-channel</Mode>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>48 Channel</Mode>
    <ID>6</ID>
    <Name>LED PIX-144 B</Name>
    <Universe>0</Universe>
@@ -88,9 +89,9 @@
    <Channels>48</Channels>
   </Fixture>
   <Fixture>
-   <Manufacturer>Betopper</Manufacturer>
-   <Model>Betopper L1015 10x15w RGBW Moving Beam LED Light Bar</Model>
-   <Mode>43CH</Mode>
+   <Manufacturer>Generic</Manufacturer>
+   <Model>Generic</Model>
+   <Mode>43 Channel</Mode>
    <ID>7</ID>
    <Name>Betopper L1015 10x15w RGBW Moving Beam LED Light Bar</Name>
    <Universe>0</Universe>
@@ -991,70 +992,70 @@
    <Fixture>
     <ID>7</ID>
     <Head>0</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>1</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>2</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>3</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>4</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>5</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>6</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>7</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>8</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
    <Fixture>
     <ID>7</ID>
     <Head>9</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
@@ -2593,8 +2594,8 @@
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
    <Property Name="direction" Value="Left"/>
-   <Property Name="taillength" Value="40"/>
    <Property Name="tailfade" Value="Yes"/>
+   <Property Name="taillength" Value="40"/>
   </Function>
   <Function ID="343" Type="RGBMatrix" Name="Police Bar 5">
    <Speed FadeIn="0" FadeOut="0" Duration="100"/>
@@ -2608,8 +2609,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
-   <Property Name="taillength" Value="50"/>
    <Property Name="tailfade" Value="No"/>
+   <Property Name="taillength" Value="50"/>
   </Function>
   <Function ID="344" Type="Collection" Name="Set Piece Fuck the Police Bar 2" Path="Set Piece  Fuck the Police">
    <Step Number="0">387</Step>
@@ -3289,8 +3290,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>6</FixtureGroup>
-   <Property Name="taillength" Value="20"/>
    <Property Name="tailfade" Value="Yes"/>
+   <Property Name="taillength" Value="20"/>
   </Function>
   <Function ID="425" Type="Collection" Name="Set Piece Red Orange Chase">
    <Step Number="0">424</Step>
@@ -3740,7 +3741,7 @@
    <Fixture>
     <ID>7</ID>
     <Head>0</Head>
-    <Mode>0</Mode>
+    <Mode>1</Mode>
     <Direction>Forward</Direction>
     <StartOffset>0</StartOffset>
    </Fixture>
@@ -4835,9 +4836,9 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>Dimmer</ControlMode>
    <FixtureGroup>7</FixtureGroup>
-   <Property Name="orientation" Value="Vertical"/>
    <Property Name="blockSize" Value="4"/>
    <Property Name="offset" Value="0"/>
+   <Property Name="orientation" Value="Vertical"/>
   </Function>
   <Function ID="643" Type="RGBMatrix" Name="LED PIX-144AB Single KITT Alternate 2" BlendMode="Additive">
    <Speed FadeIn="0" FadeOut="0" Duration="205"/>
@@ -4851,8 +4852,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>Dimmer</ControlMode>
    <FixtureGroup>7</FixtureGroup>
-   <Property Name="orientation" Value="Vertical"/>
    <Property Name="blockSize" Value="1"/>
+   <Property Name="orientation" Value="Vertical"/>
   </Function>
   <Function ID="644" Type="Scene" Name="PIX A BRIGHT LEFT" Path="PIX">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -5841,8 +5842,8 @@
    <Direction>Forward</Direction>
    <RunOrder>PingPong</RunOrder>
    <SpeedModes FadeIn="PerStep" FadeOut="PerStep" Duration="PerStep"/>
-   <Step Number="0" FadeIn="0" Hold="240000" FadeOut="0">753</Step>
-   <Step Number="1" FadeIn="0" Hold="240000" FadeOut="0">752</Step>
+   <Step Number="0" FadeIn="0" Hold="30000" FadeOut="0">753</Step>
+   <Step Number="1" FadeIn="0" Hold="30000" FadeOut="0">752</Step>
   </Function>
   <Function ID="756" Type="Scene" Name="BEYE Kaleidoscope Ocean Yellow (Copy) (Copy)" Path="BEYE Kaleidoscopes">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -5854,19 +5855,19 @@
   </Function>
   <Function ID="758" Type="Scene" Name="Position Vertical Sweep End" Path="BEYE Positions">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">2,92,9,0</FixtureVal>
+   <FixtureVal ID="4">2,225,9,0</FixtureVal>
   </Function>
   <Function ID="759" Type="Scene" Name="Position Vertical Sweep Start" Path="BEYE Positions">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">2,20</FixtureVal>
+   <FixtureVal ID="4">2,184</FixtureVal>
   </Function>
   <Function ID="760" Type="Chaser" Name="Autumn Vertical Sweep" Path="Autumn">
    <Speed FadeIn="4000" FadeOut="0" Duration="240000"/>
    <Direction>Forward</Direction>
    <RunOrder>PingPong</RunOrder>
    <SpeedModes FadeIn="PerStep" FadeOut="PerStep" Duration="PerStep"/>
-   <Step Number="0" FadeIn="0" Hold="40000" FadeOut="0">758</Step>
-   <Step Number="1" FadeIn="0" Hold="40000" FadeOut="0">759</Step>
+   <Step Number="0" FadeIn="0" Hold="5000" FadeOut="0">758</Step>
+   <Step Number="1" FadeIn="0" Hold="5000" FadeOut="0">759</Step>
   </Function>
   <Function ID="761" Type="Chaser" Name="Autumn Kaleidoscope Random" Path="Autumn">
    <Speed FadeIn="0" FadeOut="0" Duration="80000"/>
@@ -5983,7 +5984,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="False" X="10" Y="0" Width="1175" Height="1080"/>
+    <WindowState Visible="True" X="10" Y="0" Width="1175" Height="1080"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -7253,7 +7254,7 @@
      </Playback>
     </Slider>
     <Button Caption="Autumn Horizontal Sweep" ID="103" Page="2" Icon="">
-     <WindowState Visible="False" X="245" Y="80" Width="50" Height="50"/>
+     <WindowState Visible="True" X="245" Y="80" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7274,7 +7275,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="850" Y="85" Width="200" Height="200"/>
+     <WindowState Visible="True" X="850" Y="85" Width="200" Height="200"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -7283,7 +7284,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="BEYE end position" ID="98" Icon="">
-      <WindowState Visible="False" X="125" Y="90" Width="50" Height="50"/>
+      <WindowState Visible="True" X="125" Y="90" Width="50" Height="50"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7296,7 +7297,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="BEYE start position" ID="18" Icon="">
-      <WindowState Visible="False" X="25" Y="75" Width="50" Height="50"/>
+      <WindowState Visible="True" X="25" Y="75" Width="50" Height="50"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7311,7 +7312,7 @@
      </Button>
     </SoloFrame>
     <Button Caption="Autumn Vertical Sweep" ID="110" Page="2" Icon="">
-     <WindowState Visible="False" X="175" Y="80" Width="50" Height="50"/>
+     <WindowState Visible="True" X="175" Y="80" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7325,7 +7326,7 @@
      <Input Universe="0" Channel="131209"/>
     </Button>
     <Button Caption="Autumn Kaleidoscope Random" ID="111" Page="2" Icon="">
-     <WindowState Visible="False" X="110" Y="80" Width="50" Height="50"/>
+     <WindowState Visible="True" X="110" Y="80" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7339,7 +7340,7 @@
      <Input Universe="0" Channel="131209"/>
     </Button>
     <Button Caption="Autumn Kaleidoscope Dimmer High" ID="112" Page="2" Icon="">
-     <WindowState Visible="False" X="335" Y="80" Width="50" Height="50"/>
+     <WindowState Visible="True" X="335" Y="80" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7353,7 +7354,7 @@
      <Input Universe="0" Channel="131209"/>
     </Button>
     <Button Caption="Slow " ID="113" Page="2" Icon="">
-     <WindowState Visible="False" X="420" Y="85" Width="50" Height="50"/>
+     <WindowState Visible="True" X="420" Y="85" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7367,7 +7368,7 @@
      <Input Universe="0" Channel="131209"/>
     </Button>
     <CueList Caption="Cue list" ID="116" Page="2">
-     <WindowState Visible="False" X="480" Y="460" Width="300" Height="220"/>
+     <WindowState Visible="True" X="480" Y="460" Width="300" Height="220"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7391,7 +7392,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="False" X="1310" Y="15" Width="710" Height="1065"/>
+    <WindowState Visible="True" X="1310" Y="15" Width="710" Height="1065"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -7406,7 +7407,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="240" Y="855" Width="360" Height="160"/>
+     <WindowState Visible="True" X="240" Y="855" Width="360" Height="160"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -7415,7 +7416,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Techno Derby Blue Wash" ID="49" Icon="">
-      <WindowState Visible="False" X="10" Y="45" Width="110" Height="30"/>
+      <WindowState Visible="True" X="10" Y="45" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>4278190080</ForegroundColor>
@@ -7428,7 +7429,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Blue Wash 2" ID="50" Icon="">
-      <WindowState Visible="False" X="125" Y="45" Width="110" Height="30"/>
+      <WindowState Visible="True" X="125" Y="45" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7441,7 +7442,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Green Wash" ID="51" Icon="">
-      <WindowState Visible="False" X="10" Y="80" Width="110" Height="30"/>
+      <WindowState Visible="True" X="10" Y="80" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7454,7 +7455,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Green Wash" ID="52" Icon="">
-      <WindowState Visible="False" X="125" Y="80" Width="110" Height="30"/>
+      <WindowState Visible="True" X="125" Y="80" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7467,7 +7468,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red Wash" ID="53" Icon="">
-      <WindowState Visible="False" X="10" Y="115" Width="110" Height="30"/>
+      <WindowState Visible="True" X="10" Y="115" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>4278190080</ForegroundColor>
@@ -7480,7 +7481,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red Wash 2" ID="54" Icon="">
-      <WindowState Visible="False" X="125" Y="115" Width="110" Height="30"/>
+      <WindowState Visible="True" X="125" Y="115" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7493,7 +7494,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red-Blue Wash" ID="55" Icon="">
-      <WindowState Visible="False" X="240" Y="115" Width="110" Height="30"/>
+      <WindowState Visible="True" X="240" Y="115" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7506,7 +7507,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Green-Blue Wash" ID="56" Icon="">
-      <WindowState Visible="False" X="240" Y="45" Width="110" Height="30"/>
+      <WindowState Visible="True" X="240" Y="45" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7519,7 +7520,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red-Green Wash" ID="58" Icon="">
-      <WindowState Visible="False" X="240" Y="80" Width="110" Height="30"/>
+      <WindowState Visible="True" X="240" Y="80" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -7533,7 +7534,7 @@
      </Button>
     </SoloFrame>
     <SpeedDial Caption="Duration" ID="10">
-     <WindowState Visible="False" X="15" Y="855" Width="200" Height="175"/>
+     <WindowState Visible="True" X="15" Y="855" Width="200" Height="175"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7622,7 +7623,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="10">139</Function>
     </SpeedDial>
     <CueList Caption="Cue list" ID="44">
-     <WindowState Visible="False" X="15" Y="210" Width="515" Height="195"/>
+     <WindowState Visible="True" X="15" Y="210" Width="515" Height="195"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7638,7 +7639,7 @@
      <Stop/>
     </CueList>
     <CueList Caption="Cue list" ID="72">
-     <WindowState Visible="False" X="10" Y="40" Width="505" Height="175"/>
+     <WindowState Visible="True" X="10" Y="40" Width="505" Height="175"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7654,7 +7655,7 @@
      <Stop/>
     </CueList>
     <CueList Caption="Cue list" ID="5">
-     <WindowState Visible="False" X="20" Y="405" Width="515" Height="195"/>
+     <WindowState Visible="True" X="20" Y="405" Width="515" Height="195"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7670,7 +7671,7 @@
      <Stop/>
     </CueList>
     <CueList Caption="Cue list" ID="6">
-     <WindowState Visible="False" X="20" Y="600" Width="515" Height="195"/>
+     <WindowState Visible="True" X="20" Y="600" Width="515" Height="195"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7694,7 +7695,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="False" X="850" Y="325" Width="200" Height="200"/>
+    <WindowState Visible="True" X="850" Y="325" Width="200" Height="200"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -7703,7 +7704,7 @@
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
     <Button Caption="BEYE start position" ID="108" Icon="">
-     <WindowState Visible="False" X="50" Y="75" Width="50" Height="50"/>
+     <WindowState Visible="True" X="50" Y="75" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7717,7 +7718,7 @@
      <Input Universe="0" Channel="131209"/>
     </Button>
     <Button Caption="BEYE end position" ID="109" Icon="">
-     <WindowState Visible="False" X="150" Y="85" Width="50" Height="50"/>
+     <WindowState Visible="True" X="150" Y="85" Width="50" Height="50"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7731,7 +7732,7 @@
     </Button>
    </SoloFrame>
    <Button Caption="Autumn Autopilot" ID="114" Icon="">
-    <WindowState Visible="False" X="180" Y="230" Width="240" Height="245"/>
+    <WindowState Visible="True" X="180" Y="230" Width="240" Height="245"/>
     <Appearance>
      <FrameStyle>None</FrameStyle>
      <ForegroundColor>Default</ForegroundColor>
@@ -7744,7 +7745,7 @@
     <Intensity Adjust="False">100</Intensity>
    </Button>
    <CueList Caption="Cue list" ID="115">
-    <WindowState Visible="False" X="480" Y="205" Width="300" Height="220"/>
+    <WindowState Visible="True" X="480" Y="205" Width="300" Height="220"/>
     <Appearance>
      <FrameStyle>Sunken</FrameStyle>
      <ForegroundColor>Default</ForegroundColor>
@@ -7762,7 +7763,7 @@
   </Frame>
   <Properties>
    <Size Width="1920" Height="1080"/>
-   <GrandMaster ChannelMode="Intensity" ValueMode="Limit" SliderMode="Normal">
+   <GrandMaster Visible="1" ChannelMode="Intensity" ValueMode="Limit" SliderMode="Normal">
     <Input Universe="0" Channel="56"/>
    </GrandMaster>
   </Properties>
