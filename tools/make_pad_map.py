@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from qlcws import NS, load, grid_frame
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-COLUMNS = {1: "Combos", 2: "PIX", 3: "PIX", 4: "PIX", 5: "PIX", 6: "Discospot", 7: "Betopper", 8: "Metronome (planned)"}
+COLUMNS = {1: "Combos", 2: "Palettes", 3: "Palette pairs", 4: "PIX Shapes", 5: "PIX Runs", 6: "PIX Colors", 7: "PIX Washes", 8: "Discospot"}
 # APC mini mk2 color-table values used so far -> screen color
 COLORS = {"6": "#ffffff", "10": "#ff0000", "18": "#ff5400", "24": "#ffff4c", "42": "#00ff00", "90": "#0000ff",
           "74": "#00a9ff", "98": "#5400ff"}
