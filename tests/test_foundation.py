@@ -108,3 +108,12 @@ def test_no_preset_uses_control_id_0(built):
     vc = _root(built).find(NS + "VirtualConsole")
     for m in vc.iter(NS + "Matrix"):
         assert all(c.get("ID") != "0" for c in m.findall(NS + "Control"))
+
+
+def test_sixteen_palettes_on_columns_2_and_3():
+    assert len(PALETTES) == 16
+    assert {(p["col"], p["row"]) for p in PALETTES} == {(c, r) for c in (2, 3) for r in range(1, 9)}
+    for r in range(1, 9):   # column 3 row r starts with the same color as column 2 row r
+        c2 = next(p for p in PALETTES if (p["col"], p["row"]) == (2, r))
+        c3 = next(p for p in PALETTES if (p["col"], p["row"]) == (3, r))
+        assert c3["name"].startswith(c2["name"]) and c3["led"] == c2["led"]
