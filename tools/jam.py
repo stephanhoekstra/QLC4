@@ -73,7 +73,7 @@ class Show:
         """A QLC+ Sequence: one hidden bound scene plus per-step values (lighter than one scene per step).
 
         scene_values: {fixture_id: {channel: value}} - every channel the steps may touch.
-        steps: list of {fixture_id: {channel: value}}; channels left out are 0.
+        steps: list of {fixture_id: {channel: value}}; channels left out are written as 0.
         """
         scene = self.add_scene(name + " (scene)", scene_values, path)
         self.func_by_name(name + " (scene)").set("Hidden", "True")
@@ -85,11 +85,10 @@ class Show:
         etree.SubElement(f, NS + "RunOrder").text = "Loop"
         etree.SubElement(f, NS + "SpeedModes", FadeIn="Common", FadeOut="Common", Duration="Common")
         for i, st in enumerate(steps):
-            parts = []
-            for fx in sorted(st):
-                nz = [(c, v) for c, v in sorted(st[fx].items()) if v]
-                if nz:
-                    parts.append(f"{fx}:" + ",".join(f"{c},{v}" for c, v in nz))
+            # every channel of the bound scene, zeros included: QLC+ applies only the values a step
+            # lists, so a left-out channel would keep the previous step's value
+            parts = [f"{fx}:" + ",".join(f"{c},{st.get(fx, {}).get(c, 0)}" for c in sorted(chans))
+                     for fx, chans in sorted(scene_values.items())]
             e = etree.SubElement(f, NS + "Step", Number=str(i), FadeIn="0", Hold="0", FadeOut="0", Values=str(nvals))
             e.text = ":".join(parts)
         return self._finish(f)

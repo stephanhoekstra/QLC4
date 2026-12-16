@@ -65,5 +65,20 @@ def test_comet_has_trail(built):
 
 def test_build_up_fills(built):
     pads, _ = _pads(load(built).getroot())
-    counts = [len(_step_channels(s)) for s in pads[(4, 4)].findall(NS + "Step")]
+    counts = [sum(1 for v in _step_channels(s).values() if v) for s in pads[(4, 4)].findall(NS + "Step")]
     assert counts == [4, 8, 12, 16]
+
+
+def test_every_step_sets_every_channel(built):
+    """QLC+ only applies the values a Sequence step lists; a left-out channel keeps the previous
+    step's value. So 'off' must be written as 0 (seen on hardware: Full flash never went dark)."""
+    root = load(built).getroot()
+    funcs = {f.get("ID"): f for f in root.find(NS + "Engine").findall(NS + "Function")}
+    for f in funcs.values():
+        if f.get("Type") != "Sequence":
+            continue
+        bound = funcs[f.get("BoundScene")]
+        want = {(fv.get("ID"), int(c)) for fv in bound.findall(NS + "FixtureVal")
+                for c in fv.text.split(",")[::2]}
+        for st in f.findall(NS + "Step"):
+            assert set(_step_channels(st)) == want, f.get("Name")
