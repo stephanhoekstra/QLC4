@@ -101,7 +101,7 @@ class Show:
                 fn.set("ID", str(fid))
                 for k in ("Lower", "Upper", "Monitor"):
                     inp.set(k + "Value", str(color))
-                inp.set("LowerParams", "1"); inp.set("UpperParams", "6"); inp.set("MonitorParams", "6")
+                inp.set("LowerParams", "0"); inp.set("UpperParams", "6"); inp.set("MonitorParams", "6")
                 # drop the pad's empty placeholder
                 for f in self._funcs():
                     if f.get("ID") == old and f.get("Path") == "APC grid/Empty pads":

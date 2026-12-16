@@ -64,7 +64,7 @@ bottom row  [stop1]  [stop2] ...                              [stop8]   [Shift =
 - **Bottom row buttons**: each stops everything running in the pad column above it.
 - **Right-hand scene buttons**: visual metronome, unchanged from today.
 - **Shift (bottom right)**: tap tempo, unchanged from today.
-- **Pad LED color** shows the look's color (a red chaser glows red). Multi-color looks need a convention: pick a main color, or pulse/blink. Lit vs unlit needs a clear difference, such as full brightness when running and dim when off.
+- **Pad LED color** shows the look's color (a red chaser glows red). Multi-color looks need a convention: pick a main color, or pulse/blink. Programmed pads glow at 10% when off and 100% when running. Pads with nothing on them stay dark (Stephan: even the dimmest level is bright in a dark room).
 
 ## Pad overview
 
