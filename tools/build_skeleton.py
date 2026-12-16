@@ -10,8 +10,8 @@ from qlcws import NS, load, save, tag, pad_channel, stop_channel, set_script_lin
 KEEP_FUNCS = {"13", "14", "15", "16", "17", "140", "388", "389", "390"}
 PAD = 60
 GAP = 5
-WHITE, RED = "3", "5"          # APC mini mk2 palette indexes
-DIM, FULL = "0", "6"           # MIDI channel offsets: 10% and 100% brightness
+WHITE, RED = "6", "10"         # APC mk2 color table values (QLC+ halves them to MIDI velocity)
+DIM, FULL = "1", "6"           # MIDI channel offsets: 25% and 100% brightness
 
 
 def E(parent, name, text=None, **attrs):
