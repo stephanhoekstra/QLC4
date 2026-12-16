@@ -13,6 +13,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lxml import etree
 from qlcws import NS, load, save, grid_frame, pad_channel
 from palettes import PALETTES, DEFAULT
+
+INFINITE = 4294967294   # QLC+ Speed::infiniteValue(): the step never ends
 import sync_stop_scripts
 
 
@@ -110,14 +112,14 @@ class Show:
                 return
         raise ValueError(f"no pad at column {col}, row {row}")
 
-    def follow_bpm(self, fid, multiplier_index=6):
-        """multiplier_index: 4=1/4, 5=1/2, 6=1x, 7=2x, 8=4x beats per step."""
+    def follow_bpm(self, fid, multiplier_index=6, fade_index=0):
+        """multiplier_index: 4=1/4, 5=1/2, 6=1x, 7=2x, 8=4x beats per step. fade_index: same scale, 0 = untouched."""
         dial = self.root.find(".//" + NS + "SpeedDial")
         for fn in dial.findall(NS + "Function"):
             if fn.text.strip() == str(fid):
                 dial.remove(fn)
         last = dial.findall(NS + "Function")[-1]
-        e = etree.Element(NS + "Function", FadeIn="0", FadeOut="0", Duration=str(multiplier_index))
+        e = etree.Element(NS + "Function", FadeIn=str(fade_index), FadeOut="0", Duration=str(multiplier_index))
         e.text = str(fid); e.tail = last.tail; last.tail = "\n     "
         last.addnext(e)
 
@@ -170,10 +172,10 @@ class Show:
         return gid
 
     def add_rgbmatrix(self, name, gid, algorithm, colors, properties=None, duration_ms=500,
-                      path="", script=True):
+                      path="", fade_ms=0):
         """algorithm: RGB script name (script=True) or None for Plain color. colors: ['#rrggbb', ...]."""
         f = self._new("RGBMatrix", name, path)
-        etree.SubElement(f, NS + "Speed", FadeIn="0", FadeOut="0", Duration=str(duration_ms))
+        etree.SubElement(f, NS + "Speed", FadeIn=str(fade_ms), FadeOut="0", Duration=str(duration_ms))
         etree.SubElement(f, NS + "Direction").text = "Forward"
         etree.SubElement(f, NS + "RunOrder").text = "Loop"
         if algorithm is None:

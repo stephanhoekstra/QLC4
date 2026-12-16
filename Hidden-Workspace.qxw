@@ -200,12 +200,12 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%206.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A404</Command>
-   <Command>stopfunction%3A463</Command>
-   <Command>stopfunction%3A420</Command>
-   <Command>stopfunction%3A428</Command>
-   <Command>stopfunction%3A436</Command>
-   <Command>stopfunction%3A444</Command>
-   <Command>stopfunction%3A452</Command>
+   <Command>stopfunction%3A504</Command>
+   <Command>stopfunction%3A503</Command>
+   <Command>stopfunction%3A502</Command>
+   <Command>stopfunction%3A501</Command>
+   <Command>stopfunction%3A500</Command>
+   <Command>stopfunction%3A499</Command>
    <Command>stopfunction%3A468</Command>
   </Function>
   <Function ID="397" Type="Script" Name="Stop column 7" Path="APC grid">
@@ -216,11 +216,11 @@
    <Command>stopfunction%3A405</Command>
    <Command>stopfunction%3A413</Command>
    <Command>stopfunction%3A421</Command>
-   <Command>stopfunction%3A429</Command>
-   <Command>stopfunction%3A437</Command>
-   <Command>stopfunction%3A445</Command>
-   <Command>stopfunction%3A453</Command>
-   <Command>stopfunction%3A461</Command>
+   <Command>stopfunction%3A508</Command>
+   <Command>stopfunction%3A507</Command>
+   <Command>stopfunction%3A517</Command>
+   <Command>stopfunction%3A506</Command>
+   <Command>stopfunction%3A505</Command>
   </Function>
   <Function ID="398" Type="Script" Name="Stop column 8" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -280,10 +280,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="420" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="421" Type="Scene" Name="Empty C7R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -300,14 +296,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="428" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="429" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="430" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -316,27 +304,11 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="436" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="437" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="438" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="439" Type="Scene" Name="Empty C1R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="444" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="445" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -352,14 +324,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="452" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="453" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="454" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -368,15 +332,7 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="461" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="462" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="463" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -390,7 +346,7 @@
    <Step Number="1">466</Step>
   </Function>
   <Function ID="468" Type="RGBMatrix" Name="PIX Color Mono" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Plain"/>
@@ -398,6 +354,190 @@
    <Color Index="1">4283170816</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="499" Type="RGBMatrix" Name="PIX Color Halves 2 beats" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="4"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="500" Type="RGBMatrix" Name="PIX Color Alternating" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="1"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="501" Type="RGBMatrix" Name="PIX Color Per bar 2 beats" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="8"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="502" Type="RGBMatrix" Name="PIX Color Roll 1 beat" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">APC Patterns</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="pattern" Value="Roll"/>
+  </Function>
+  <Function ID="503" Type="RGBMatrix" Name="PIX Color Swap 2 beats" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="16"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="504" Type="RGBMatrix" Name="PIX Color White accent 1 beat" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">APC Patterns</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4294967295</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="pattern" Value="White accent"/>
+  </Function>
+  <Function ID="505" Type="RGBMatrix" Name="PIX Wash Together" Path="PIX/Washes">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="506" Type="RGBMatrix" Name="PIX Wash Independent" Path="PIX/Washes">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="8"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="507" Type="RGBMatrix" Name="PIX Wash Pair fade 4 beats" Path="PIX/Washes">
+   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="16"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="508" Type="RGBMatrix" Name="PIX Wash Breathing 4 beats" Path="PIX/Washes">
+   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4278190080</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="16"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="509" Type="Scene" Name="PIX Wash Journey #ff0000" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,0,4,0,8,255,9,0,10,0,14,255,15,0,16,0,20,255,21,0,22,0,26,255,27,0,28,0,32,255,33,0,34,0,38,255,39,0,40,0,44,255,45,0,46,0</FixtureVal>
+   <FixtureVal ID="6">2,255,3,0,4,0,8,255,9,0,10,0,14,255,15,0,16,0,20,255,21,0,22,0,26,255,27,0,28,0,32,255,33,0,34,0,38,255,39,0,40,0,44,255,45,0,46,0</FixtureVal>
+  </Function>
+  <Function ID="510" Type="Scene" Name="PIX Wash Journey #ff6000" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,96,4,0,8,255,9,96,10,0,14,255,15,96,16,0,20,255,21,96,22,0,26,255,27,96,28,0,32,255,33,96,34,0,38,255,39,96,40,0,44,255,45,96,46,0</FixtureVal>
+   <FixtureVal ID="6">2,255,3,96,4,0,8,255,9,96,10,0,14,255,15,96,16,0,20,255,21,96,22,0,26,255,27,96,28,0,32,255,33,96,34,0,38,255,39,96,40,0,44,255,45,96,46,0</FixtureVal>
+  </Function>
+  <Function ID="511" Type="Scene" Name="PIX Wash Journey #ffc000" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,192,4,0,8,255,9,192,10,0,14,255,15,192,16,0,20,255,21,192,22,0,26,255,27,192,28,0,32,255,33,192,34,0,38,255,39,192,40,0,44,255,45,192,46,0</FixtureVal>
+   <FixtureVal ID="6">2,255,3,192,4,0,8,255,9,192,10,0,14,255,15,192,16,0,20,255,21,192,22,0,26,255,27,192,28,0,32,255,33,192,34,0,38,255,39,192,40,0,44,255,45,192,46,0</FixtureVal>
+  </Function>
+  <Function ID="512" Type="Scene" Name="PIX Wash Journey #00ff00" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,255,4,0,8,0,9,255,10,0,14,0,15,255,16,0,20,0,21,255,22,0,26,0,27,255,28,0,32,0,33,255,34,0,38,0,39,255,40,0,44,0,45,255,46,0</FixtureVal>
+   <FixtureVal ID="6">2,0,3,255,4,0,8,0,9,255,10,0,14,0,15,255,16,0,20,0,21,255,22,0,26,0,27,255,28,0,32,0,33,255,34,0,38,0,39,255,40,0,44,0,45,255,46,0</FixtureVal>
+  </Function>
+  <Function ID="513" Type="Scene" Name="PIX Wash Journey #00ffff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,255,4,255,8,0,9,255,10,255,14,0,15,255,16,255,20,0,21,255,22,255,26,0,27,255,28,255,32,0,33,255,34,255,38,0,39,255,40,255,44,0,45,255,46,255</FixtureVal>
+   <FixtureVal ID="6">2,0,3,255,4,255,8,0,9,255,10,255,14,0,15,255,16,255,20,0,21,255,22,255,26,0,27,255,28,255,32,0,33,255,34,255,38,0,39,255,40,255,44,0,45,255,46,255</FixtureVal>
+  </Function>
+  <Function ID="514" Type="Scene" Name="PIX Wash Journey #0000ff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,0,4,255,8,0,9,0,10,255,14,0,15,0,16,255,20,0,21,0,22,255,26,0,27,0,28,255,32,0,33,0,34,255,38,0,39,0,40,255,44,0,45,0,46,255</FixtureVal>
+   <FixtureVal ID="6">2,0,3,0,4,255,8,0,9,0,10,255,14,0,15,0,16,255,20,0,21,0,22,255,26,0,27,0,28,255,32,0,33,0,34,255,38,0,39,0,40,255,44,0,45,0,46,255</FixtureVal>
+  </Function>
+  <Function ID="515" Type="Scene" Name="PIX Wash Journey #8000ff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,128,3,0,4,255,8,128,9,0,10,255,14,128,15,0,16,255,20,128,21,0,22,255,26,128,27,0,28,255,32,128,33,0,34,255,38,128,39,0,40,255,44,128,45,0,46,255</FixtureVal>
+   <FixtureVal ID="6">2,128,3,0,4,255,8,128,9,0,10,255,14,128,15,0,16,255,20,128,21,0,22,255,26,128,27,0,28,255,32,128,33,0,34,255,38,128,39,0,40,255,44,128,45,0,46,255</FixtureVal>
+  </Function>
+  <Function ID="516" Type="Scene" Name="PIX Wash Journey #ff00ff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,0,4,255,8,255,9,0,10,255,14,255,15,0,16,255,20,255,21,0,22,255,26,255,27,0,28,255,32,255,33,0,34,255,38,255,39,0,40,255,44,255,45,0,46,255</FixtureVal>
+   <FixtureVal ID="6">2,255,3,0,4,255,8,255,9,0,10,255,14,255,15,0,16,255,20,255,21,0,22,255,26,255,27,0,28,255,32,255,33,0,34,255,38,255,39,0,40,255,44,255,45,0,46,255</FixtureVal>
+  </Function>
+  <Function ID="517" Type="Chaser" Name="PIX Wash Journey Free" Path="PIX/Washes">
+   <Speed FadeIn="6000" FadeOut="0" Duration="8000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">509</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">510</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">511</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">512</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">513</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">514</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">515</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">516</Step>
   </Function>
   <Function ID="471" Type="Scene" Name="PIX Shape Half swap 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -1081,10 +1221,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="463"/>
+     <Function ID="504"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="181" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="181" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R7" ID="100" Icon="">
      <WindowState Visible="True" X="395" Y="95" Width="60" Height="60"/>
@@ -1191,10 +1331,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="420"/>
+     <Function ID="503"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="173" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="173" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R6" ID="108" Icon="">
      <WindowState Visible="True" X="395" Y="160" Width="60" Height="60"/>
@@ -1302,10 +1442,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="428"/>
+     <Function ID="502"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="165" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="165" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R5" ID="116" Icon="">
      <WindowState Visible="True" X="395" Y="225" Width="60" Height="60"/>
@@ -1316,10 +1456,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="429"/>
+     <Function ID="508"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="166" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="166" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C8R5" ID="117" Icon="">
      <WindowState Visible="True" X="460" Y="225" Width="60" Height="60"/>
@@ -1412,10 +1552,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="436"/>
+     <Function ID="501"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="157" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="157" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R4" ID="124" Icon="">
      <WindowState Visible="True" X="395" Y="290" Width="60" Height="60"/>
@@ -1426,10 +1566,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="437"/>
+     <Function ID="507"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="158" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="158" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C8R4" ID="125" Icon="">
      <WindowState Visible="True" X="460" Y="290" Width="60" Height="60"/>
@@ -1522,10 +1662,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="444"/>
+     <Function ID="500"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="149" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="149" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R3" ID="132" Icon="">
      <WindowState Visible="True" X="395" Y="355" Width="60" Height="60"/>
@@ -1536,10 +1676,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="445"/>
+     <Function ID="517"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="150" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="150" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C8R3" ID="133" Icon="">
      <WindowState Visible="True" X="460" Y="355" Width="60" Height="60"/>
@@ -1633,10 +1773,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="452"/>
+     <Function ID="499"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="141" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="141" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R2" ID="140" Icon="">
      <WindowState Visible="True" X="395" Y="420" Width="60" Height="60"/>
@@ -1647,10 +1787,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="453"/>
+     <Function ID="506"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="142" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="142" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C8R2" ID="141" Icon="">
      <WindowState Visible="True" X="460" Y="420" Width="60" Height="60"/>
@@ -1746,7 +1886,7 @@
      <Function ID="468"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="133" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="133" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C7R1" ID="148" Icon="">
      <WindowState Visible="True" X="395" Y="485" Width="60" Height="60"/>
@@ -1757,10 +1897,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="461"/>
+     <Function ID="505"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="134" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="134" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C8R1" ID="149" Icon="">
      <WindowState Visible="True" X="460" Y="485" Width="60" Height="60"/>
@@ -1922,6 +2062,13 @@
      </Tap>
      <Time>500</Time>
      <Function FadeIn="0" FadeOut="0" Duration="6">17</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="7">499</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="7">501</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">502</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="7">503</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">504</Function>
+     <Function FadeIn="8" FadeOut="0" Duration="8">507</Function>
+     <Function FadeIn="8" FadeOut="0" Duration="8">508</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">472</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">474</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">476</Function>
@@ -2082,6 +2229,1196 @@
      <Control ID="23">
       <Type>Color2</Type>
       <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Color Halves 2 beats" ID="160">
+     <WindowState Visible="True" X="240" Y="30" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="499" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Color Alternating" ID="161">
+     <WindowState Visible="True" X="470" Y="30" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="500" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Color Per bar 2 beats" ID="162">
+     <WindowState Visible="True" X="700" Y="30" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="501" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Color Roll 1 beat" ID="163">
+     <WindowState Visible="True" X="930" Y="30" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="502" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Color Swap 2 beats" ID="164">
+     <WindowState Visible="True" X="1160" Y="30" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="503" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Color White accent 1 beat" ID="165">
+     <WindowState Visible="True" X="10" Y="200" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="504" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Wash Together" ID="166">
+     <WindowState Visible="True" X="240" Y="200" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="505" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Wash Independent" ID="167">
+     <WindowState Visible="True" X="470" Y="200" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="506" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Wash Pair fade 4 beats" ID="168">
+     <WindowState Visible="True" X="700" Y="200" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="507" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color2</Type>
+      <Color>#4c0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color2</Type>
+      <Color>#4c1d00</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color2</Type>
+      <Color>#4c3a00</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color2</Type>
+      <Color>#004c00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color2</Type>
+      <Color>#004c4c</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color2</Type>
+      <Color>#00004c</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color2</Type>
+      <Color>#26004c</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color2</Type>
+      <Color>#4c004c</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Wash Breathing 4 beats" ID="169">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="508" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
