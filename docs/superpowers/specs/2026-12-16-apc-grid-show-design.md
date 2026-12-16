@@ -66,6 +66,10 @@ bottom row  [stop1]  [stop2] ...                              [stop8]   [Shift =
 - **Shift (bottom right)**: tap tempo, unchanged from today.
 - **Pad LED color** shows the look's color (a red chaser glows red). Multi-color looks need a convention: pick a main color, or pulse/blink. Lit vs unlit needs a clear difference, such as full brightness when running and dim when off.
 
+## Pad overview
+
+`PADS.md` (table) and `grid.html` (visual APC map) list every programmed pad. Both are generated from the show file by `tools/make_pad_map.py`, so rerun it after each change.
+
 ## Approaches considered
 
 1. **Skeleton first, then jam (chosen).** Claude builds the empty grid and its wiring in the workspace file. Stephan and Claude then fill pads together: Claude edits the file, Stephan tests on hardware. This fits Stephan's wish to discover details while programming.
