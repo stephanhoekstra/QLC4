@@ -81,3 +81,13 @@ def test_palette_pads_have_no_button_input(built):
 
 def test_workspace_checks_clean(built):
     assert check_workspace.check(built) == []
+
+
+def test_palette_idle_led_is_darker_color(built):
+    """QLC+ sends Animation preset feedback with the Upper params for both states, so 'dim' must be a
+    darker color-table entry (Medium = bright + 2), not a lower brightness param."""
+    vc = _root(built).find(NS + "VirtualConsole")
+    for c in vc.iter(NS + "Control"):
+        inp = c.find(NS + "Input")
+        assert int(inp.get("LowerValue")) == int(inp.get("UpperValue")) + 2
+        assert inp.get("LowerParams") == inp.get("UpperParams") == "6"

@@ -217,7 +217,8 @@ class Show:
         """Animation widget for RGB matrix `fid` with one preset per palette, each mapped to its palette pad.
 
         with_color2=False for looks whose second color is fixed (white): only Color1 follows the palette.
-        Pad LED: palette color dim when idle, bright when it is the active palette.
+        Pad LED: bright palette color when active, the "Medium" (darker) table entry (+2) when idle.
+        QLC+ sends this feedback with the Upper params in both states, so dimming must come from the value.
         """
         fr = self._palette_frame()
         name = next(f.get("Name") for f in self._funcs() if f.get("ID") == str(fid))
@@ -242,8 +243,8 @@ class Show:
                 etree.SubElement(c, NS + "Type").text = ty
                 etree.SubElement(c, NS + "Color").text = col
                 etree.SubElement(c, NS + "Input", Universe="0", Channel=ch,
-                                 LowerValue=str(p["led"]), UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
-                                 LowerParams="0", UpperParams="6", MonitorParams="6")
+                                 LowerValue=str(p["led"] + 2), UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
+                                 LowerParams="6", UpperParams="6", MonitorParams="6")
         etree.indent(fr, space=" ", level=3)
         self._release_palette_pads()
         return m.get("ID")
