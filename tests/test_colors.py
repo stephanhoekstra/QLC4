@@ -1,7 +1,7 @@
 import os, shutil, subprocess, pytest
 from qlcws import NS, load
 from palettes import PALETTES
-from test_shapes_runs import _pads
+from test_shapes_runs import _by_name
 
 EXPECTED = {  # (col,row): (name, type, palette widget?, Color2 presets?)
     (6, 1): ("PIX Color Mono", "RGBMatrix", True, True),
@@ -21,10 +21,10 @@ EXPECTED = {  # (col,row): (name, type, palette widget?, Color2 presets?)
 
 def test_color_and_wash_pads(built):
     root = load(built).getroot()
-    pads, _ = _pads(root)
+    named = _by_name(root)
     widgets = {m.find(NS + "Function").get("ID"): m for m in root.iter(NS + "Matrix")}
     for pos, (name, ty, widget, c2) in EXPECTED.items():
-        f = pads[pos]
+        f = named.get(name)
         assert f is not None and f.get("Name") == name and f.get("Type") == ty, pos
         assert (f.get("ID") in widgets) == widget, name
         if widget:
@@ -34,9 +34,9 @@ def test_color_and_wash_pads(built):
 
 
 def test_static_looks_never_step(built):
-    pads, _ = _pads(load(built).getroot())
+    named = _by_name(load(built).getroot())
     for pos in [(6, 3), (7, 2)]:
-        assert pads[pos].find(NS + "Speed").get("Duration") == "4294967294"
+        assert named[EXPECTED[pos][0]].find(NS + "Speed").get("Duration") == "4294967294"
 
 
 @pytest.mark.skipif(shutil.which("node") is None, reason="node not installed")

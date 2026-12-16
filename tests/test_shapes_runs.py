@@ -35,10 +35,14 @@ def _step_channels(step):
     return out
 
 
-def test_shape_and_run_pads(built):
-    pads, funcs = _pads(load(built).getroot())
+def _by_name(root):
+    return {f.get("Name"): f for f in root.find(NS + "Engine").findall(NS + "Function")}
+
+
+def test_shape_and_run_functions(built):
+    named = _by_name(load(built).getroot())
     for pos, (name, n) in EXPECTED.items():
-        f = pads[pos]
+        f = named.get(name)
         assert f is not None and f.get("Name") == name, pos
         assert f.get("Type") == "Sequence"
         steps = f.findall(NS + "Step")
@@ -48,24 +52,25 @@ def test_shape_and_run_pads(built):
 
 
 def test_runs_light_one_pixel_per_bar_or_rig(built):
-    pads, _ = _pads(load(built).getroot())
+    named = _by_name(load(built).getroot())
     for pos in [(5, r) for r in range(1, 8)]:
-        for s in pads[pos].findall(NS + "Step"):
+        f = named[EXPECTED[pos][0]]
+        for s in f.findall(NS + "Step"):
             lit = [k for k, v in _step_channels(s).items() if v == 255]
-            assert len(lit) in (1, 2), pads[pos].get("Name")
+            assert len(lit) in (1, 2), f.get("Name")
 
 
 def test_comet_has_trail(built):
-    pads, _ = _pads(load(built).getroot())
+    named = _by_name(load(built).getroot())
     vals = set()
-    for s in pads[(5, 8)].findall(NS + "Step"):
+    for s in named[EXPECTED[(5, 8)][0]].findall(NS + "Step"):
         vals |= set(_step_channels(s).values())
     assert {255, 128, 51} <= vals
 
 
 def test_build_up_fills(built):
-    pads, _ = _pads(load(built).getroot())
-    counts = [sum(1 for v in _step_channels(s).values() if v) for s in pads[(4, 4)].findall(NS + "Step")]
+    named = _by_name(load(built).getroot())
+    counts = [sum(1 for v in _step_channels(s).values() if v) for s in named[EXPECTED[(4, 4)][0]].findall(NS + "Step")]
     assert counts == [4, 8, 12, 16]
 
 

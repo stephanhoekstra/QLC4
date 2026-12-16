@@ -11,7 +11,7 @@ Import from a one-off script:  from jam import Show
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lxml import etree
-from qlcws import NS, load, save, grid_frame, pad_channel
+from qlcws import NS, load, save, grid_frame, pad_channel, set_script_lines
 from palettes import PALETTES, DEFAULT
 
 INFINITE = 4294967294   # QLC+ Speed::infiniteValue(): the step never ends
@@ -221,11 +221,12 @@ class Show:
         """
         fr = self._palette_frame()
         name = next(f.get("Name") for f in self._funcs() if f.get("ID") == str(fid))
+        keep_id = None
         for m in fr.findall(NS + "Matrix"):
-            if m.get("Caption") == name:
-                fr.remove(m)
+            if m.get("Caption") == name:      # re-run: replace in place, keep its widget ID
+                keep_id = m.get("ID"); fr.remove(m)
         n = len(fr.findall(NS + "Matrix"))
-        m = etree.SubElement(fr, NS + "Matrix", Caption=name, ID=str(self._vc_next_id()))
+        m = etree.SubElement(fr, NS + "Matrix", Caption=name, ID=keep_id or str(self._vc_next_id()))
         etree.SubElement(m, NS + "WindowState", Visible="True", X=str(10 + (n % 6) * 230),
                          Y=str(30 + (n // 6) * 170), Width="220", Height="160")
         ap = etree.SubElement(m, NS + "Appearance")
@@ -284,6 +285,30 @@ class Show:
                 fn.set("ID", self.add_scene(f"Empty C{col}R{row}", {5: {0: 0}}, "APC grid/Empty pads"))
                 for k in ("Lower", "Upper", "Monitor"):
                     inp.set(k + "Value", "0"); inp.set(k + "Params", "0")
+
+    def add_script(self, name, lines, path=""):
+        f = self._new("Script", name, path)
+        etree.SubElement(f, NS + "Speed", FadeIn="0", FadeOut="0", Duration="0")
+        etree.SubElement(f, NS + "Direction").text = "Forward"
+        etree.SubElement(f, NS + "RunOrder").text = "SingleShot"
+        set_script_lines(f, lines)
+        return self._finish(f)
+
+    def clear_pad(self, col, row):
+        """Unmap a pad: it gets a dark placeholder again (its function is kept)."""
+        ch = str(pad_channel(col, row))
+        for b in grid_frame(self.root).findall(NS + "Button"):
+            inp = b.find(NS + "Input")
+            if inp is not None and inp.get("Channel") == ch:
+                fn = b.find(NS + "Function")
+                cur = next((f for f in self._funcs() if f.get("ID") == fn.get("ID")), None)
+                if cur is not None and cur.get("Path") == "APC grid/Empty pads":
+                    return
+                fn.set("ID", self.add_scene(f"Empty C{col}R{row}", {5: {0: 0}}, "APC grid/Empty pads"))
+                for k in ("Lower", "Upper", "Monitor"):
+                    inp.set(k + "Value", "0"); inp.set(k + "Params", "0")
+                return
+        raise ValueError(f"no pad at column {col}, row {row}")
 
     def save(self):
         save(self.tree, self.path)

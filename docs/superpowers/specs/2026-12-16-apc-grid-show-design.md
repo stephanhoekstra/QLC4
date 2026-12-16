@@ -115,6 +115,8 @@ C1 Combos · C2-C3 Palettes · C4 PIX Shapes · C5 PIX Runs · C6 PIX Colors · 
 - 2026-12-16: faders under columns 4-8 stay unused (QLC+ can't change speed from a fader and keep the tapped BPM). Each sub pad has one fixed speed that follows the tap: colors 2 beats, flash shapes 1 beat, runs and discospot flashes half a beat, pair fade and breathing 4 beats.
 - 2026-12-16: built columns 2-8 (plan: docs/superpowers/plans/2026-12-16-palettes-and-sub-columns.md). PIX head dimmers are forced LTP over a full-dimmer base that starts on load with the metronome, so shapes mask colors; the grand master acts on all channels. Palettes drive hidden Animation widgets ("Palette engine" frame). Roll and White accent need _RGBScripts/install.bat.
 
+- 2026-12-16 (evening): Stephan zoomed out, since there were too many permutations for the pads. Column 1 now has 8 combos from calm to wild. Columns 4-8 are unmapped, but their functions stay as building blocks. Palette pads stay. Approved combo design: each combo is a Script that plays a pre-shuffled list of looks (Collections) and loops. Each look lasts 4, 8 or 16 bars, counted by SingleShot timer chasers on the speed dial (16 beats per step), so lengths follow the Shift tap. Wilder combos change faster and have more contrast (dark looks, flashes). The discospot is mostly off with solo moments, and never flashes or strobes in combos 1-5. Combo 8 has a 1-bar strobe burst look. Journey is not used, so combos always respect the palette. No MIDI clock (Stephan doesn't want to connect DJ software). Built by build/50_combos.py.
+
 ## Open, to decide while programming together
 
 - Can more than one pad run at once within a column, or within one fixture's columns?
