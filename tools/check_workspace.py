@@ -4,7 +4,8 @@ Usage: python tools/check_workspace.py [Hidden-Workspace.qxw]
 """
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from qlcws import NS, NONE_ID, load, tag, script_lines, column_pad_functions
+from qlcws import NS, NONE_ID, load, tag, script_lines, column_pad_functions, pad_channel
+from palettes import PALETTES
 
 
 def check(path):
@@ -37,6 +38,8 @@ def check(path):
                 probs.append(f"{name}: uses missing fixture group {g}")
     vc = root.find(NS + "VirtualConsole")
     seen = {}
+    palette_owner = vc  # stands for "the palette engine" in duplicate reports
+    palette_notes = {pad_channel(p["col"], p["row"]) for p in PALETTES}
     for w in vc.iter():
         t = tag(w)
         if t == "Button":
@@ -51,11 +54,19 @@ def check(path):
             for fn in w.findall(NS + "Function"):
                 if (fn.text or "").strip() not in funcs:
                     probs.append(f"SpeedDial '{w.get('Caption')}': missing function {fn.text}")
+        if t == "Matrix":
+            fid = w.find(NS + "Function").get("ID")
+            if fid not in funcs or funcs[fid].get("Type") != "RGBMatrix":
+                probs.append(f"Animation '{w.get('Caption')}': function {fid} is not an RGB matrix")
         if t == "Input" and w.get("Channel") is not None:
             owner = w.getparent()
             if tag(owner) in ("Tap", "AbsoluteValue", "GrandMaster", "Previous", "Next", "Stop", "Playback"):
                 owner = owner.getparent()
             key = (w.get("Universe"), w.get("Channel"))
+            if tag(owner) == "Control":          # palette presets share their pad note on purpose
+                owner = palette_owner
+                if int(key[1]) not in palette_notes:
+                    probs.append(f"Animation preset on note {key[1]} is not a palette pad")
             if key in seen and seen[key] is not owner:
                 probs.append(f"MIDI input {key[1]} mapped twice: '{seen[key].get('Caption', tag(seen[key]))}' and '{owner.get('Caption', tag(owner))}'")
             seen.setdefault(key, owner)

@@ -1,0 +1,83 @@
+from qlcws import NS, load, script_lines, pad_channel
+import check_workspace
+from palettes import PALETTES
+
+DIMMERS = [str(h * 6) for h in range(8)]
+
+
+def _root(p):
+    return load(p).getroot()
+
+
+def _funcs(root):
+    return {f.get("ID"): f for f in root.find(NS + "Engine").findall(NS + "Function")}
+
+
+def test_startup_runs_metronome_and_base(built):
+    root = _root(built)
+    eng = root.find(NS + "Engine")
+    f = _funcs(root)[eng.get("Autostart")]
+    steps = {f2.get("Name") for f2 in (_funcs(root)[s.text] for s in f.findall(NS + "Step"))}
+    assert steps == {"Metronome Lights", "PIX Base Dimmers Full"}
+
+
+def test_pix_dimmers_forced_ltp(built):
+    eng = _root(built).find(NS + "Engine")
+    for fx in eng.findall(NS + "Fixture"):
+        if fx.findtext(NS + "ID") in ("3", "6"):
+            assert fx.findtext(NS + "ForcedLTP").split(",") == DIMMERS
+
+
+def test_grand_master_all_channels(built):
+    gm = _root(built).find(f"{NS}VirtualConsole/{NS}Properties/{NS}GrandMaster")
+    assert gm.get("ChannelMode") == "All"
+
+
+def test_pix_group_order(built):
+    eng = _root(built).find(NS + "Engine")
+    g = next(g for g in eng.findall(NS + "FixtureGroup") if g.findtext(NS + "Name") == "PIX bars")
+    heads = [(h.get("Fixture"), h.text, h.get("X")) for h in g.findall(NS + "Head")]
+    assert heads == [("3", str(i), str(i)) for i in range(8)] + [("6", str(i), str(i + 8)) for i in range(8)]
+
+
+def test_stop_scripts_skip_base(built):
+    root = _root(built)
+    funcs = _funcs(root)
+    base = next(i for i, f in funcs.items() if f.get("Name") == "PIX Base Dimmers Full")
+    for f in funcs.values():
+        if f.get("Type") == "Script":
+            assert f"stopfunction:{base}" not in script_lines(f)
+            assert "stopfunction:17" not in script_lines(f)
+
+
+def test_palette_feedback_identical(built):
+    """Every control on one palette note sends the same feedback, so the pad LED never flickers."""
+    vc = _root(built).find(NS + "VirtualConsole")
+    fb = {}
+    for c in vc.iter(NS + "Control"):
+        inp = c.find(NS + "Input")
+        if inp is None:
+            continue
+        key = inp.get("Channel")
+        vals = tuple(inp.get(k) for k in ("LowerValue", "UpperValue", "LowerParams", "UpperParams"))
+        fb.setdefault(key, set()).add(vals)
+    assert fb, "no palette controls found"
+    assert all(len(v) == 1 for v in fb.values())
+
+
+def test_palette_color1_unique():
+    """Feedback marks a preset active by exact color match, so no two palettes share Color1 or Color2."""
+    assert len({p["color1"] for p in PALETTES}) == len(PALETTES)
+    assert len({p["color2"] for p in PALETTES}) == len(PALETTES)
+
+
+def test_palette_pads_have_no_button_input(built):
+    root = _root(built)
+    chans = {str(pad_channel(p["col"], p["row"])) for p in PALETTES}
+    for b in root.find(NS + "VirtualConsole").iter(NS + "Button"):
+        inp = b.find(NS + "Input")
+        assert inp is None or inp.get("Channel") not in chans
+
+
+def test_workspace_checks_clean(built):
+    assert check_workspace.check(built) == []

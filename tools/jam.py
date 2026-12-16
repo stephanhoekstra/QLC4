@@ -12,6 +12,7 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lxml import etree
 from qlcws import NS, load, save, grid_frame, pad_channel
+from palettes import PALETTES, DEFAULT
 import sync_stop_scripts
 
 
@@ -119,6 +120,168 @@ class Show:
         e = etree.Element(NS + "Function", FadeIn="0", FadeOut="0", Duration=str(multiplier_index))
         e.text = str(fid); e.tail = last.tail; last.tail = "\n     "
         last.addnext(e)
+
+    # ---- engine-level setup -------------------------------------------------
+
+    def set_startup(self, fid):
+        """QLC+ starts this function when the workspace opens in Operate mode."""
+        self.eng.set("Autostart", str(fid))
+
+    def add_collection(self, name, members, path=""):
+        f = self._new("Collection", name, path)
+        for i, m in enumerate(members):
+            etree.SubElement(f, NS + "Step", Number=str(i)).text = str(m)
+        return self._finish(f)
+
+    def force_ltp(self, fixture_id, channels):
+        for fx in self.eng.findall(NS + "Fixture"):
+            if fx.findtext(NS + "ID") == str(fixture_id):
+                old = fx.find(NS + "ForcedLTP")
+                if old is not None:
+                    fx.remove(old)
+                e = etree.SubElement(fx, NS + "ForcedLTP")
+                e.text = ",".join(str(c) for c in channels)
+                etree.indent(fx, space=" ", level=1)
+                return
+        raise ValueError(f"no fixture {fixture_id}")
+
+    def set_gm_all_channels(self):
+        gm = self.root.find(f"{NS}VirtualConsole/{NS}Properties/{NS}GrandMaster")
+        gm.set("ChannelMode", "All")
+
+    def add_group(self, name, heads):
+        """heads: [(fixture_id, head_index)] laid out left to right on one row."""
+        for g in self.eng.findall(NS + "FixtureGroup"):
+            if g.findtext(NS + "Name") == name:
+                gid = g.get("ID"); g.getparent().remove(g); break
+        else:
+            ids = [int(g.get("ID")) for g in self.eng.findall(NS + "FixtureGroup")]
+            gid = str(max(ids) + 1 if ids else 0)
+        g = etree.Element(NS + "FixtureGroup", ID=gid)
+        etree.SubElement(g, NS + "Name").text = name
+        etree.SubElement(g, NS + "Size", X=str(len(heads)), Y="1")
+        for x, (fx, hd) in enumerate(heads):
+            etree.SubElement(g, NS + "Head", X=str(x), Y="0", Fixture=str(fx)).text = str(hd)
+        last = self.eng.findall(NS + "Fixture")[-1]
+        others = self.eng.findall(NS + "FixtureGroup")
+        (others[-1] if others else last).addnext(g)
+        etree.indent(g, space=" ", level=1)
+        g.tail = "\n  "
+        return gid
+
+    def add_rgbmatrix(self, name, gid, algorithm, colors, properties=None, duration_ms=500,
+                      path="", script=True):
+        """algorithm: RGB script name (script=True) or None for Plain color. colors: ['#rrggbb', ...]."""
+        f = self._new("RGBMatrix", name, path)
+        etree.SubElement(f, NS + "Speed", FadeIn="0", FadeOut="0", Duration=str(duration_ms))
+        etree.SubElement(f, NS + "Direction").text = "Forward"
+        etree.SubElement(f, NS + "RunOrder").text = "Loop"
+        if algorithm is None:
+            etree.SubElement(f, NS + "Algorithm", Type="Plain")
+        else:
+            etree.SubElement(f, NS + "Algorithm", Type="Script").text = algorithm
+        for i, c in enumerate(colors):
+            etree.SubElement(f, NS + "Color", Index=str(i)).text = str(0xff000000 | int(c[1:], 16))
+        etree.SubElement(f, NS + "ControlMode").text = "RGB"
+        etree.SubElement(f, NS + "FixtureGroup").text = str(gid)
+        for k, v in (properties or {}).items():
+            etree.SubElement(f, NS + "Property", Name=k, Value=str(v))
+        return self._finish(f)
+
+    # ---- palette engine -----------------------------------------------------
+
+    def _vc_next_id(self):
+        vc = self.root.find(NS + "VirtualConsole")
+        return max(int(e.get("ID")) for e in vc.iter() if e.get("ID") is not None and e.get("Caption") is not None) + 1
+
+    def _palette_frame(self):
+        vc = self.root.find(NS + "VirtualConsole")
+        for fr in vc.iter(NS + "Frame"):
+            if fr.get("Caption") == "Palette engine":
+                return fr
+        top = vc.find(NS + "Frame")
+        fr = etree.SubElement(top, NS + "Frame", Caption="Palette engine", ID=str(self._vc_next_id()))
+        ap = etree.SubElement(fr, NS + "Appearance")
+        for k, v in (("FrameStyle", "Sunken"), ("ForegroundColor", "Default"), ("BackgroundColor", "Default"),
+                     ("BackgroundImage", "None"), ("Font", "Default")):
+            etree.SubElement(ap, NS + k).text = v
+        etree.SubElement(fr, NS + "WindowState", Visible="True", X="10", Y="680", Width="1400", Height="380")
+        for k, v in (("AllowChildren", "True"), ("AllowResize", "True"), ("ShowHeader", "True"),
+                     ("ShowEnableButton", "False"), ("Collapsed", "False"), ("Disabled", "False")):
+            etree.SubElement(fr, NS + k).text = v
+        return fr
+
+    def add_palette_matrix_widget(self, fid, with_color2=True):
+        """Animation widget for RGB matrix `fid` with one preset per palette, each mapped to its palette pad.
+
+        with_color2=False for looks whose second color is fixed (white): only Color1 follows the palette.
+        Pad LED: palette color dim when idle, bright when it is the active palette.
+        """
+        fr = self._palette_frame()
+        name = next(f.get("Name") for f in self._funcs() if f.get("ID") == str(fid))
+        for m in fr.findall(NS + "Matrix"):
+            if m.get("Caption") == name:
+                fr.remove(m)
+        n = len(fr.findall(NS + "Matrix"))
+        m = etree.SubElement(fr, NS + "Matrix", Caption=name, ID=str(self._vc_next_id()))
+        etree.SubElement(m, NS + "WindowState", Visible="True", X=str(10 + (n % 6) * 230),
+                         Y=str(30 + (n // 6) * 170), Width="220", Height="160")
+        ap = etree.SubElement(m, NS + "Appearance")
+        for k, v in (("FrameStyle", "Sunken"), ("ForegroundColor", "Default"), ("BackgroundColor", "Default"),
+                     ("BackgroundImage", "None"), ("Font", "Default")):
+            etree.SubElement(ap, NS + k).text = v
+        etree.SubElement(m, NS + "Function", ID=str(fid), InstantApply="true")
+        cid = 0
+        for p in PALETTES:
+            ch = str(pad_channel(p["col"], p["row"]))
+            types = [("Color1", p["color1"])] + ([("Color2", p["color2"])] if with_color2 else [])
+            for ty, col in types:
+                c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
+                etree.SubElement(c, NS + "Type").text = ty
+                etree.SubElement(c, NS + "Color").text = col
+                etree.SubElement(c, NS + "Input", Universe="0", Channel=ch,
+                                 LowerValue=str(p["led"]), UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
+                                 LowerParams="0", UpperParams="6", MonitorParams="6")
+        etree.indent(fr, space=" ", level=3)
+        self._release_palette_pads()
+        return m.get("ID")
+
+    def _release_palette_pads(self):
+        """Palette pads are driven by the Animation widgets; the grid buttons must not grab the note."""
+        chans = {str(pad_channel(p["col"], p["row"])): p for p in PALETTES}
+        for b in grid_frame(self.root).findall(NS + "Button"):
+            inp = b.find(NS + "Input")
+            if inp is not None and inp.get("Channel") in chans:
+                p = chans[inp.get("Channel")]
+                b.remove(inp)
+                b.set("Caption", "Palette " + p["name"])
+                fn = b.find(NS + "Function")
+                old = fn.get("ID")
+                fn.set("ID", "4294967295")
+                for f in self._funcs():
+                    if f.get("ID") == old and f.get("Path") == "APC grid/Empty pads":
+                        prev = f.getprevious(); prev.tail = f.tail; self.eng.remove(f)
+
+    def remove_functions(self, ids):
+        """Delete functions; pads that played them go back to dark placeholders, speed dial entries go."""
+        ids = {str(i) for i in ids}
+        for f in list(self._funcs()):
+            if f.get("ID") in ids:
+                prev = f.getprevious(); prev.tail = f.tail; self.eng.remove(f)
+        dial = self.root.find(".//" + NS + "SpeedDial")
+        for fn in dial.findall(NS + "Function"):
+            if fn.text.strip() in ids:
+                dial.remove(fn)
+        for b in grid_frame(self.root).findall(NS + "Button"):
+            fn, inp = b.find(NS + "Function"), b.find(NS + "Input")
+            if fn is not None and fn.get("ID") in ids:
+                if inp is None:
+                    fn.set("ID", "4294967295"); continue
+                ch = int(inp.get("Channel")) - 128
+                col, row = ch % 8 + 1, ch // 8 + 1
+                fn.set("ID", self.add_scene(f"Empty C{col}R{row}", {5: {0: 0}}, "APC grid/Empty pads"))
+                for k in ("Lower", "Upper", "Monitor"):
+                    inp.set(k + "Value", "0"); inp.set(k + "Params", "0")
 
     def save(self):
         save(self.tree, self.path)

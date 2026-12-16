@@ -1691,3 +1691,4 @@ Fixtures/Varytec/Varytec-Hero-Wash-300-FC.qxf
 Fixtures/Varytec/Varytec-LED-Theater-Spot-100.qxf
 __pycache__/
 *.pyc
+.superpowers/
