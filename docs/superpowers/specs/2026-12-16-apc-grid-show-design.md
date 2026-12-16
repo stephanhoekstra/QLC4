@@ -43,7 +43,7 @@ What that means for the build:
 |---|---|---|---|
 | 2x Eurolite LED PIX-144 (A and B, always used together) | 68 and 301 | 48CH | 2, 3, 4, 5 |
 | beamZ PS10W discoball spot | 141 | 7CH | 6 |
-| Betopper L1015 moving beam bar | 148 | 43CH | 7, 8 |
+| Betopper L1015 moving beam bar | 148 | 43CH | 7 (column 8 becomes the metronome, see below) |
 
 Controller: Akai APC mini mk2. DMX: FT232R USB dongle (Pro Rx/Tx mode). One universe. PR 1 already removed the fixtures he no longer owns.
 
@@ -95,6 +95,10 @@ bottom row  [stop1]  [stop2] ...                              [stop8]   [Shift =
 - The **monitor** feedback value is what a pad shows when its function was started by something else (such as a column 1 collection). This is how "light up its parts" works.
 - BPM sync today: the speed dial "Duration" has the tap on input 250 and a list of functions whose duration it sets. A chaser follows the BPM only if it's on that list.
 - Watch for this when column 1 is a Collection: stopping the collection stops its children, and pressing a child pad while the collection runs may behave unexpectedly. Test this early in phase 1 with two dummy chasers.
+
+## Change: column 8 becomes the visual metronome (2026-12-16)
+
+The right-hand metronome buttons don't work in the skeleton. Stephan decided to use **pad column 8** as the visual metronome instead. So the Betopper keeps only column 7. Not designed or built yet; design it in a later session. The tap stays on Shift.
 
 ## Open, to decide while programming together
 
