@@ -8,15 +8,10 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 from jam import Show
 from palettes import DEFAULT
 
-PIX = (3, 6)                       # bar A, bar B
-DIMMER = [h * 6 for h in range(8)]  # head dimmer channel per head (48-channel mode)
+from pix import PIX, DIMMER, pix_dimmers
 OLD_JAMS = ["PIX beat chase blue", "PIX red run 16", "PIX red run 16 (scene)", "Discospot white strobe",
             "Discospot white full", "Discospot off"] + [f"PIX chase blue step {i}" for i in range(1, 9)]
 
-
-def pix_dimmers(on):
-    """{fixture: {dimmer channel: 255/0}} for pixel indexes 0-15 in `on` (A1..A8 = 0..7, B1..B8 = 8..15)."""
-    return {fx: {DIMMER[h]: 255 if b * 8 + h in on else 0 for h in range(8)} for b, fx in enumerate(PIX)}
 
 
 def main(path):
