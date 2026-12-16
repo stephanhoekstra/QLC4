@@ -3,7 +3,7 @@
 <Workspace xmlns="http://www.qlcplus.org/Workspace" CurrentWindow="SimpleDesk">
  <Creator>
   <Name>Q Light Controller Plus</Name>
-  <Version>4.14.1-2</Version>
+  <Version>4.14.0</Version>
   <Author>steph</Author>
  </Creator>
  <Engine>
@@ -1237,7 +1237,7 @@
   </Function>
   <Function ID="167" Type="Scene" Name="BEYE Dimmer Low" Path="BEYE Dimmer">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="4">7,1</FixtureVal>
+   <FixtureVal ID="4">7,3,9,255</FixtureVal>
   </Function>
   <Function ID="168" Type="Scene" Name="BEYE Dimmer Mid" Path="BEYE Dimmer">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -2361,7 +2361,7 @@
    <FixtureVal ID="1">0,0,1,0,3,0</FixtureVal>
    <FixtureVal ID="2">0,0,1,0,3,0</FixtureVal>
    <FixtureVal ID="3">1,0,5,0,7,0,11,0,13,0,17,0,19,0,23,0,25,0,29,0,31,0,35,0,37,0,41,0,43,0,47,0</FixtureVal>
-   <FixtureVal ID="4">4,0,5,0,6,0,8,0,13,0,14,0,15,0,16,0,17,0,18,0,19,0</FixtureVal>
+   <FixtureVal ID="4"/>
   </Function>
   <Function ID="315" Type="Collection" Name="Mask - Disco ON" Path="Masks">
    <Step Number="0">314</Step>
@@ -2764,8 +2764,8 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>1</FixtureGroup>
-   <Property Name="presetSize" Value="5"/>
    <Property Name="presetIndex" Value="Rainbow"/>
+   <Property Name="presetSize" Value="5"/>
   </Function>
   <Function ID="358" Type="Scene" Name="PS10W Disco AutoStrobe" Path="PS10W Spot">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -3724,9 +3724,9 @@
    <Color Index="4">4278190080</Color>
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>5</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="presetSize" Value="5"/>
    <Property Name="presetIndex" Value="Ocean"/>
+   <Property Name="presetSize" Value="5"/>
+   <Property Name="orientation" Value="Horizontal"/>
   </Function>
   <Function ID="479" Type="Chaser" Name="Betopper Raise Lower Slow">
    <Speed FadeIn="0" FadeOut="0" Duration="60000"/>
@@ -5304,7 +5304,7 @@
    <Step Number="1" FadeIn="0" Hold="794" FadeOut="0">88</Step>
   </Function>
   <Function ID="713" Type="Chaser" Name="BEYE Alternate Adjacent (Red-Purple)" Path="BEYE Static Colors (Random)">
-   <Speed FadeIn="4000" FadeOut="4000" Duration="8000"/>
+   <Speed FadeIn="10000" FadeOut="10000" Duration="4000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -5346,7 +5346,7 @@
    <Step Number="5" FadeIn="0" Hold="4294967294" FadeOut="0">88</Step>
   </Function>
   <Function ID="718" Type="Chaser" Name="BEYE Alternate Adjacent (Green-Yellow)" Path="BEYE Static Colors (Random)">
-   <Speed FadeIn="4000" FadeOut="4000" Duration="8000"/>
+   <Speed FadeIn="10000" FadeOut="10000" Duration="4000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -5387,7 +5387,7 @@
    <Step Number="5" FadeIn="0" Hold="4294967294" FadeOut="0">77</Step>
   </Function>
   <Function ID="723" Type="Chaser" Name="BEYE Alternate Adjacent (Blue-Purple)" Path="BEYE Static Colors (Random)">
-   <Speed FadeIn="4000" FadeOut="4000" Duration="8000"/>
+   <Speed FadeIn="10000" FadeOut="10000" Duration="4000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -5402,10 +5402,10 @@
    <Step Number="0" FadeIn="0" Hold="2832" FadeOut="0">82</Step>
    <Step Number="1" FadeIn="0" Hold="2832" FadeOut="0">87</Step>
   </Function>
-  <Function ID="725" Type="Collection" Name="Activity - BEYE Static Wash" Path="Activity - BEYE">
-   <Step Number="0">387</Step>
-   <Step Number="1">167</Step>
-   <Step Number="2">727</Step>
+  <Function ID="725" Type="Collection" Name="Activity - BEYE Wash" Path="Activity - BEYE">
+   <Step Number="0">167</Step>
+   <Step Number="1">17</Step>
+   <Step Number="2">750</Step>
   </Function>
   <Function ID="726" Type="EFX" Name="Rotate BEYE Slowly">
    <Fixture>
@@ -5436,7 +5436,7 @@
     <Phase>0</Phase>
    </Axis>
   </Function>
-  <Function ID="727" Type="Scene" Name="BEYE Position - Wash" Path="BEYE">
+  <Function ID="727" Type="Scene" Name="BEYE Position - Static" Path="BEYE">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="4">0,166,1,0,2,56,3,10,5,0</FixtureVal>
   </Function>
@@ -5454,7 +5454,7 @@
    <Step Number="1">729</Step>
   </Function>
   <Function ID="731" Type="Chaser" Name="BEYE Alternate Adjacent (Blues-Cyan)" Path="BEYE Static Colors (Random)">
-   <Speed FadeIn="4000" FadeOut="2000" Duration="8000"/>
+   <Speed FadeIn="10000" FadeOut="10000" Duration="20000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -5462,7 +5462,7 @@
    <Step Number="1" FadeIn="2000" Hold="2832" FadeOut="0">88</Step>
   </Function>
   <Function ID="732" Type="Chaser" Name="BEYE Alternate Adjacent (Green-Cyan)" Path="BEYE Static Colors (Random)">
-   <Speed FadeIn="4000" FadeOut="4000" Duration="8000"/>
+   <Speed FadeIn="10000" FadeOut="10000" Duration="14000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -5470,22 +5470,350 @@
    <Step Number="1" FadeIn="0" Hold="2832" FadeOut="0">88</Step>
   </Function>
   <Function ID="733" Type="Chaser" Name="BEYE Alternate Adjacent (Red-Orange)" Path="BEYE Static Colors (Random)">
-   <Speed FadeIn="4000" FadeOut="4000" Duration="8000"/>
+   <Speed FadeIn="10000" FadeOut="10000" Duration="14000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
    <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">63</Step>
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">90</Step>
   </Function>
-  <Function ID="734" Type="Collection" Name="Activity - BEYE Barrel Roll every 16 beats" Path="Activity - BEYE">
-   <Step Number="0">387</Step>
-   <Step Number="1">167</Step>
-   <Step Number="2">726</Step>
+  <Function ID="734" Type="Collection" Name="Activity - BEYE Prism" Path="Activity - BEYE">
+   <Step Number="0">749</Step>
   </Function>
   <Function ID="735" Type="Collection" Name="Activity - BEYE Effect on Object" Path="Activity - BEYE">
    <Step Number="0">387</Step>
-   <Step Number="1">167</Step>
-   <Step Number="2">726</Step>
+   <Step Number="1">726</Step>
+   <Step Number="2">166</Step>
+  </Function>
+  <Function ID="736" Type="Scene" Name="BEYE Barrel Roll" Path="BEYE FX">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">5,255,6,140,7,255,8,97,18,47,19,171</FixtureVal>
+  </Function>
+  <Function ID="737" Type="EFX" Name="Move BEYE Wild">
+   <Fixture>
+    <ID>4</ID>
+    <Head>0</Head>
+    <Mode>0</Mode>
+    <Direction>Forward</Direction>
+    <StartOffset>0</StartOffset>
+   </Fixture>
+   <PropagationMode>Parallel</PropagationMode>
+   <Speed FadeIn="0" FadeOut="0" Duration="5000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm>Lissajous</Algorithm>
+   <Width>60</Width>
+   <Height>40</Height>
+   <Rotation>0</Rotation>
+   <StartOffset>0</StartOffset>
+   <IsRelative>0</IsRelative>
+   <Axis Name="X">
+    <Offset>187</Offset>
+    <Frequency>2</Frequency>
+    <Phase>90</Phase>
+   </Axis>
+   <Axis Name="Y">
+    <Offset>90</Offset>
+    <Frequency>3</Frequency>
+    <Phase>0</Phase>
+   </Axis>
+  </Function>
+  <Function ID="738" Type="Collection" Name="Debug BEYE Slow Wash  (Copy)" Path="Debug">
+   <Step Number="0">77</Step>
+   <Step Number="1">737</Step>
+   <Step Number="2">168</Step>
+  </Function>
+  <Function ID="739" Type="Collection" Name="Activity - BEYE Flash every 16" Path="Activity - BEYE">
+   <Step Number="0">17</Step>
+   <Step Number="1">740</Step>
+   <Step Number="2">750</Step>
+  </Function>
+  <Function ID="740" Type="Chaser" Name="Beye Flash every 16" Path="BEYE Dimmer Chases">
+   <Speed FadeIn="0" FadeOut="50" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="PerStep" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="1" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="2" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="3" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="4" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="5" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="6" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="7" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="8" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="9" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="10" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="11" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="12" FadeIn="0" Hold="428" FadeOut="0">743</Step>
+   <Step Number="13" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="14" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="15" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+  </Function>
+  <Function ID="741" Type="Chaser" Name="Beye Heartbeat every 16" Path="BEYE Dimmer Chases">
+   <Speed FadeIn="0" FadeOut="50" Duration="125"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="PerStep" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="529" FadeOut="0">168</Step>
+   <Step Number="1" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="2" FadeIn="0" Hold="529" FadeOut="500">168</Step>
+   <Step Number="3" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="4" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="5" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="6" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="7" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="8" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="9" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="10" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="11" FadeIn="0" Hold="129" FadeOut="0">149</Step>
+   <Step Number="12" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="13" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="14" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+   <Step Number="15" FadeIn="0" Hold="211" FadeOut="0">149</Step>
+  </Function>
+  <Function ID="742" Type="Collection" Name="Activity - BEYE Heartbeat every 16" Path="Activity - BEYE">
+   <Step Number="0">17</Step>
+   <Step Number="1">741</Step>
+   <Step Number="2">750</Step>
+  </Function>
+  <Function ID="743" Type="Chaser" Name="Beye Single Flash" Path="BEYE Dimmer Chases">
+   <Speed FadeIn="0" FadeOut="0" Duration="40"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="Default" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="1" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+  </Function>
+  <Function ID="744" Type="Collection" Name="BEYE Bright White Built in" Path="Effects">
+   <Step Number="0">745</Step>
+   <Step Number="1">166</Step>
+  </Function>
+  <Function ID="745" Type="Scene" Name="Beye Built in White" Path="BEYE Washes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">12,255</FixtureVal>
+  </Function>
+  <Function ID="746" Type="Scene" Name="Beye Built in 0" Path="BEYE Washes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">12,0</FixtureVal>
+  </Function>
+  <Function ID="747" Type="Collection" Name="Activity - BEYE Strobe White" Path="Activity - BEYE">
+   <Step Number="0">17</Step>
+   <Step Number="1">748</Step>
+  </Function>
+  <Function ID="748" Type="Chaser" Name="Beye Strobe Burst 16 (Copy)" Path="BEYE Dimmer Chases">
+   <Speed FadeIn="0" FadeOut="50" Duration="50"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <SpeedModes FadeIn="Default" FadeOut="PerStep" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="100" FadeOut="0">744</Step>
+   <Step Number="1" FadeIn="0" Hold="100" FadeOut="0">746</Step>
+   <Step Number="2" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="3" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="4" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="5" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="6" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="7" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="8" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="9" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="10" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="11" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="12" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="13" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="14" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="15" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="16" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="17" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="18" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="19" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="20" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="21" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="22" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="23" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="24" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="25" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="26" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="27" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="28" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="29" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="30" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="31" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="32" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="33" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="34" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="35" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="36" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="37" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="38" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="39" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="40" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="41" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="42" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="43" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="44" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="45" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="46" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="47" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="48" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="49" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="50" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="51" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="52" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="53" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="54" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="55" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="56" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="57" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="58" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="59" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="60" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="61" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="62" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="63" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="64" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="65" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="66" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="67" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="68" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="69" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="70" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="71" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="72" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="73" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="74" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="75" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="76" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="77" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="78" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="79" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="80" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="81" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="82" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="83" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="84" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="85" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="86" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="87" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="88" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="89" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="90" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="91" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="92" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="93" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="94" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="95" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="96" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="97" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="98" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="99" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="100" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="101" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="102" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="103" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="104" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="105" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="106" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="107" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="108" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="109" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="110" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="111" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="112" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="113" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="114" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="115" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="116" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="117" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="118" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="119" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="120" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="121" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="122" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="123" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="124" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="125" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="126" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="127" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="128" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="129" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="130" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="131" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="132" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="133" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="134" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="135" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="136" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="137" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="138" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="139" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="140" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="141" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="142" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="143" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="144" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="145" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="146" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="147" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="148" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="149" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="150" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="151" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="152" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="153" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="154" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="155" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="156" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="157" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="158" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="159" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="160" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="161" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="162" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="163" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="164" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="165" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="166" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="167" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="168" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="169" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="170" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="171" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="172" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="173" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="174" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="175" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="176" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="177" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="178" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="179" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="180" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="181" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="182" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="183" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="184" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="185" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="186" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="187" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="188" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="189" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="190" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="191" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="192" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="193" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="194" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="195" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="196" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="197" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+   <Step Number="198" FadeIn="0" Hold="50" FadeOut="0">744</Step>
+   <Step Number="199" FadeIn="0" Hold="50" FadeOut="0">746</Step>
+  </Function>
+  <Function ID="749" Type="Scene" Name="BEYE Kaleidoscope Base" Path="BEYE Kaleidoscopes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,236</FixtureVal>
+  </Function>
+  <Function ID="750" Type="Scene" Name="BEYE Kaleidoscope No Rotation" Path="BEYE Kaleidoscopes">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="4">6,0</FixtureVal>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -5516,7 +5844,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="False" X="10" Y="0" Width="1175" Height="1080"/>
+    <WindowState Visible="True" X="10" Y="0" Width="1175" Height="1080"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -5535,46 +5863,16 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="945" Y="545" Width="95" Height="280"/>
+     <WindowState Visible="True" X="945" Y="545" Width="95" Height="280"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
      <ShowEnableButton>False</ShowEnableButton>
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
-     <Button Caption="" ID="23" Icon="">
-      <WindowState Visible="False" X="35" Y="45" Width="30" Height="30"/>
-      <Appearance>
-       <FrameStyle>None</FrameStyle>
-       <ForegroundColor>Default</ForegroundColor>
-       <BackgroundColor>Default</BackgroundColor>
-       <BackgroundImage>None</BackgroundImage>
-       <Font>Default</Font>
-      </Appearance>
-      <Function ID="4294967295"/>
-      <Action>Blackout</Action>
-      <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="235" LowerValue="1" UpperValue="3"/>
-     </Button>
-     <Slider Caption="Grand Master" ID="18" WidgetStyle="Slider" InvertedAppearance="true">
-      <WindowState Visible="False" X="25" Y="75" Width="60" Height="200"/>
-      <Appearance>
-       <FrameStyle>Sunken</FrameStyle>
-       <ForegroundColor>4294967295</ForegroundColor>
-       <BackgroundColor>4278190080</BackgroundColor>
-       <BackgroundImage>None</BackgroundImage>
-       <Font>Default</Font>
-      </Appearance>
-      <Input Universe="0" Channel="55"/>
-      <SliderMode ValueDisplayStyle="Exact" ClickAndGoType="None">Playback</SliderMode>
-      <Level LowLimit="0" HighLimit="255" Value="0"/>
-      <Playback>
-       <Function>4294967295</Function>
-      </Playback>
-     </Slider>
     </Frame>
     <Button Caption="Button 42" ID="42" Icon="">
-     <WindowState Visible="False" X="0" Y="0" Width="25" Height="25"/>
+     <WindowState Visible="True" X="0" Y="0" Width="25" Height="25"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -5595,7 +5893,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="1045" Y="40" Width="100" Height="500"/>
+     <WindowState Visible="True" X="1045" Y="40" Width="100" Height="500"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -5604,7 +5902,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="2" ID="60" Icon="">
-      <WindowState Visible="False" X="30" Y="110" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="110" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5618,7 +5916,7 @@
       <Input Universe="0" Channel="241" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="3" ID="61" Icon="">
-      <WindowState Visible="False" X="30" Y="165" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="165" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5632,7 +5930,7 @@
       <Input Universe="0" Channel="242" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="4" ID="62" Icon="">
-      <WindowState Visible="False" X="30" Y="220" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="220" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5646,7 +5944,7 @@
       <Input Universe="0" Channel="243" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="5" ID="63" Icon="">
-      <WindowState Visible="False" X="30" Y="275" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="275" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5660,7 +5958,7 @@
       <Input Universe="0" Channel="244" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="8" ID="65" Icon="">
-      <WindowState Visible="False" X="30" Y="440" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="440" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5674,7 +5972,7 @@
       <Input Universe="0" Channel="247" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="6" ID="67" Icon="">
-      <WindowState Visible="False" X="30" Y="330" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="330" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5688,7 +5986,7 @@
       <Input Universe="0" Channel="245" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="7" ID="70" Icon="">
-      <WindowState Visible="False" X="30" Y="385" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="385" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5702,7 +6000,7 @@
       <Input Universe="0" Channel="246" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="1" ID="31" Icon="">
-      <WindowState Visible="False" X="30" Y="55" Width="40" Height="35"/>
+      <WindowState Visible="True" X="30" Y="55" Width="40" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5862,8 +6160,8 @@
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
      </Button>
-     <Button Caption="Debug BEYE Wash" ID="12" Icon="">
-      <WindowState Visible="False" X="770" Y="285" Width="210" Height="70"/>
+     <Button Caption="Debug BEYE Slow Wash" ID="12" Icon="">
+      <WindowState Visible="False" X="705" Y="245" Width="210" Height="70"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5872,6 +6170,19 @@
        <Font>Default</Font>
       </Appearance>
       <Function ID="730"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+     </Button>
+     <Button Caption="Debug BEYE Wild Movement" ID="16" Icon="">
+      <WindowState Visible="False" X="710" Y="345" Width="210" Height="70"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>Default</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="738"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
      </Button>
@@ -5884,7 +6195,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="150" Y="40" Width="285" Height="220"/>
+     <WindowState Visible="True" X="150" Y="40" Width="285" Height="220"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -5893,7 +6204,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Phantoms Slow" ID="82" Icon="">
-      <WindowState Visible="False" X="5" Y="85" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="85" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5907,7 +6218,7 @@
       <Input Universe="0" Channel="177" LowerValue="30" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Button>
      <Button Caption="Discoball" ID="21" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="40" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5921,7 +6232,7 @@
       <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="15" MonitorParams="6"/>
      </Button>
      <Button Caption="Phantom 7 Mute" ID="24" Icon="">
-      <WindowState Visible="False" X="5" Y="175" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="175" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5935,7 +6246,7 @@
       <Input Universe="0" Channel="229" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="Phantom 8 Mute" ID="25" Icon="">
-      <WindowState Visible="False" X="150" Y="175" Width="125" Height="40"/>
+      <WindowState Visible="True" X="150" Y="175" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5949,7 +6260,7 @@
       <Input Universe="0" Channel="230" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="Static" ID="43" Icon="">
-      <WindowState Visible="False" X="150" Y="40" Width="125" Height="40"/>
+      <WindowState Visible="True" X="150" Y="40" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5963,7 +6274,7 @@
       <Input Universe="0" Channel="186" LowerValue="30" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Button>
      <Button Caption="Phantoms Slice" ID="86" Icon="">
-      <WindowState Visible="False" X="150" Y="130" Width="125" Height="40"/>
+      <WindowState Visible="True" X="150" Y="130" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5977,7 +6288,7 @@
       <Input Universe="0" Channel="162" LowerValue="30" UpperValue="24" MonitorValue="24" LowerParams="10" UpperParams="15" MonitorParams="6"/>
      </Button>
      <Button Caption="Phantoms Flashing to beat" ID="89" Icon="">
-      <WindowState Visible="False" X="5" Y="130" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="130" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -5999,7 +6310,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="900" Y="40" Width="110" Height="110"/>
+     <WindowState Visible="True" X="900" Y="40" Width="110" Height="110"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6016,7 +6327,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="900" Y="160" Width="115" Height="130"/>
+     <WindowState Visible="True" X="900" Y="160" Width="115" Height="130"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6033,7 +6344,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="440" Y="475" Width="140" Height="205"/>
+     <WindowState Visible="True" X="440" Y="475" Width="140" Height="205"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6042,7 +6353,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="White Strobing" ID="39" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="125" Height="35"/>
+      <WindowState Visible="True" X="5" Y="40" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6064,7 +6375,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="440" Y="40" Width="140" Height="220"/>
+     <WindowState Visible="True" X="440" Y="40" Width="140" Height="220"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6073,7 +6384,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Activity PIX - Static" ID="33" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="40" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6087,7 +6398,7 @@
       <Input Universe="0" Channel="187" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="14" MonitorParams="6"/>
      </Button>
      <Button Caption="Activity PIX - Slow" ID="45" Icon="">
-      <WindowState Visible="False" X="5" Y="85" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="85" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6101,7 +6412,7 @@
       <Input Universe="0" Channel="179" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="14" MonitorParams="6"/>
      </Button>
      <Button Caption="White Strobing" ID="59" Icon="">
-      <WindowState Visible="False" X="5" Y="130" Width="125" Height="35"/>
+      <WindowState Visible="True" X="5" Y="130" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6115,7 +6426,7 @@
       <Input Universe="0" Channel="155" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="9" UpperParams="12" MonitorParams="6"/>
      </Button>
      <Button Caption="Activity PIX - Mute" ID="80" Icon="">
-      <WindowState Visible="False" X="50" Y="180" Width="25" Height="25"/>
+      <WindowState Visible="True" X="50" Y="180" Width="25" Height="25"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6137,7 +6448,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="440" Y="265" Width="140" Height="205"/>
+     <WindowState Visible="True" X="440" Y="265" Width="140" Height="205"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6145,7 +6456,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Activity PIX - Intense" ID="47" Icon="">
-      <WindowState Visible="False" X="5" Y="80" Width="125" Height="35"/>
+      <WindowState Visible="True" X="5" Y="80" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6159,7 +6470,7 @@
       <Input Universe="0" Channel="163" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="10" UpperParams="14" MonitorParams="15"/>
      </Button>
      <Button Caption="Activity PIX - Medium" ID="64" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="125" Height="35"/>
+      <WindowState Visible="True" X="5" Y="40" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6181,7 +6492,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="440" Y="685" Width="140" Height="80"/>
+     <WindowState Visible="True" X="440" Y="685" Width="140" Height="80"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6190,7 +6501,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Activity PIX - Mute" ID="41" Icon="">
-      <WindowState Visible="False" X="110" Y="50" Width="25" Height="25"/>
+      <WindowState Visible="True" X="110" Y="50" Width="25" Height="25"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6204,7 +6515,7 @@
       <Input Universe="0" Channel="231" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="Activity PIX - Medium" ID="78" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="100" Height="35"/>
+      <WindowState Visible="True" X="5" Y="40" Width="100" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6226,7 +6537,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="440" Y="770" Width="140" Height="85"/>
+     <WindowState Visible="True" X="440" Y="770" Width="140" Height="85"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6235,7 +6546,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Activity PIX - Intense" ID="79" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="100" Height="35"/>
+      <WindowState Visible="True" X="5" Y="40" Width="100" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6249,7 +6560,7 @@
       <Input Universe="0" Channel="163" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="10" UpperParams="14" MonitorParams="15"/>
      </Button>
      <Button Caption="Activity PIX - Mute" ID="84" Icon="">
-      <WindowState Visible="False" X="110" Y="50" Width="25" Height="25"/>
+      <WindowState Visible="True" X="110" Y="50" Width="25" Height="25"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6271,7 +6582,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="0" Y="800" Width="140" Height="280"/>
+     <WindowState Visible="True" X="0" Y="800" Width="140" Height="280"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6279,7 +6590,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Slider Caption="Fogger" ID="74" WidgetStyle="Slider" InvertedAppearance="false" CatchValues="true">
-      <WindowState Visible="False" X="35" Y="60" Width="60" Height="200"/>
+      <WindowState Visible="True" X="35" Y="60" Width="60" Height="200"/>
       <Appearance>
        <FrameStyle>Sunken</FrameStyle>
        <ForegroundColor>4294967295</ForegroundColor>
@@ -6305,7 +6616,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="585" Y="40" Width="140" Height="430"/>
+     <WindowState Visible="True" X="585" Y="40" Width="140" Height="430"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6314,7 +6625,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Activity Derbies Slow Red" ID="90" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="40" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6328,7 +6639,7 @@
       <Input Universe="0" Channel="188" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="6" UpperParams="14" MonitorParams="15"/>
      </Button>
      <Button Caption="Activity Techno Derbies - Mute" ID="28" Icon="">
-      <WindowState Visible="False" X="55" Y="390" Width="25" Height="25"/>
+      <WindowState Visible="True" X="55" Y="390" Width="25" Height="25"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6342,7 +6653,7 @@
       <Input Universe="0" Channel="232" LowerValue="1" UpperValue="3"/>
      </Button>
      <Button Caption="Activity Derbies Slow Green" ID="91" Icon="">
-      <WindowState Visible="False" X="5" Y="85" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="85" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6356,7 +6667,7 @@
       <Input Universe="0" Channel="180" LowerValue="34" UpperValue="34" MonitorValue="34" LowerParams="6" UpperParams="14" MonitorParams="15"/>
      </Button>
      <Button Caption="Activity Derbies Slow Blue" ID="92" Icon="">
-      <WindowState Visible="False" X="5" Y="130" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="130" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6370,7 +6681,7 @@
       <Input Universe="0" Channel="172" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="14" MonitorParams="15"/>
      </Button>
      <Button Caption="Activity Derbies Slow Multicolor" ID="93" Icon="">
-      <WindowState Visible="False" X="5" Y="175" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="175" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6384,7 +6695,7 @@
       <Input Universe="0" Channel="164" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="14" MonitorParams="15"/>
      </Button>
      <Button Caption="Activity Derbies White Strobe" ID="94" Icon="">
-      <WindowState Visible="False" X="5" Y="340" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="340" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6398,7 +6709,7 @@
       <Input Universe="0" Channel="132" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="9" UpperParams="12" MonitorParams="12"/>
      </Button>
      <Button Caption="Activity Derbies Red Strobe Every Other" ID="95" Icon="">
-      <WindowState Visible="False" X="5" Y="220" Width="125" Height="40"/>
+      <WindowState Visible="True" X="5" Y="220" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6420,7 +6731,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="0" Y="225" Width="145" Height="245"/>
+     <WindowState Visible="True" X="0" Y="225" Width="145" Height="245"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6429,7 +6740,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Global Cycle Reds" ID="11" Icon="">
-      <WindowState Visible="False" X="10" Y="45" Width="125" Height="35"/>
+      <WindowState Visible="True" X="10" Y="45" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6440,10 +6751,10 @@
       <Function ID="707"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="144" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="15" MonitorParams="15"/>
+      <Input Universe="0" Channel="144" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="10" MonitorParams="10"/>
      </Button>
      <Button Caption="Global Cycle Greens" ID="0" Icon="">
-      <WindowState Visible="False" X="10" Y="90" Width="125" Height="35"/>
+      <WindowState Visible="True" X="10" Y="90" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6454,10 +6765,10 @@
       <Function ID="715"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="136" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="15" MonitorParams="15"/>
+      <Input Universe="0" Channel="136" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="10" MonitorParams="10"/>
      </Button>
      <Button Caption="Global Cycle Blues" ID="2" Icon="">
-      <WindowState Visible="False" X="10" Y="130" Width="125" Height="35"/>
+      <WindowState Visible="True" X="10" Y="130" Width="125" Height="35"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6468,11 +6779,11 @@
       <Function ID="720"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="128" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="15" MonitorParams="15"/>
+      <Input Universe="0" Channel="128" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="10" MonitorParams="10"/>
      </Button>
     </SoloFrame>
     <Button Caption="Global Cycle Colors" ID="14" Icon="">
-     <WindowState Visible="False" X="10" Y="185" Width="125" Height="35"/>
+     <WindowState Visible="True" X="10" Y="185" Width="125" Height="35"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
       <ForegroundColor>4278190080</ForegroundColor>
@@ -6483,9 +6794,9 @@
      <Function ID="714"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="152" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="15" MonitorParams="15"/>
+     <Input Universe="0" Channel="152" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="10" MonitorParams="10"/>
     </Button>
-    <SoloFrame Caption="BEYE" ID="3">
+    <SoloFrame Caption="BEYE Positional" ID="3">
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6493,7 +6804,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="730" Y="40" Width="145" Height="430"/>
+     <WindowState Visible="True" X="740" Y="365" Width="145" Height="185"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6501,8 +6812,66 @@
      <Mixing>False</Mixing>
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
-     <Button Caption="BEYE Static Wash" ID="4" Icon="">
-      <WindowState Visible="False" X="5" Y="40" Width="125" Height="40"/>
+     <Button Caption="BEYE Static Position" ID="19" Icon="">
+      <WindowState Visible="True" X="10" Y="135" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="727"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="135" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="2" MonitorParams="2"/>
+     </Button>
+     <Button Caption="BEYE Slow Movement" ID="4" Icon="">
+      <WindowState Visible="True" X="10" Y="90" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="726"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="143" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="1" MonitorParams="1"/>
+     </Button>
+     <Button Caption="BEYE Wild Movement" ID="8" Icon="">
+      <WindowState Visible="True" X="10" Y="45" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="737"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="151" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="2" MonitorParams="2"/>
+     </Button>
+    </SoloFrame>
+    <Frame Caption="BEYE Dimmers" ID="15">
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>4278190080</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <WindowState Visible="True" X="730" Y="40" Width="150" Height="290"/>
+     <AllowChildren>True</AllowChildren>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>True</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Collapsed>False</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="BEYE Wash" ID="20" Icon="">
+      <WindowState Visible="True" X="10" Y="220" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6513,10 +6882,10 @@
       <Function ID="725"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="191" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+      <Input Universe="0" Channel="159" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Button>
-     <Button Caption="BEYE Slow Wash" ID="8" Icon="">
-      <WindowState Visible="False" X="5" Y="85" Width="125" Height="40"/>
+     <Button Caption="BEYE Flash 16" ID="22" Icon="">
+      <WindowState Visible="True" X="10" Y="130" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6524,13 +6893,41 @@
        <BackgroundImage>None</BackgroundImage>
        <Font>Default</Font>
       </Appearance>
-      <Function ID="729"/>
+      <Function ID="739"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="183" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+      <Input Universe="0" Channel="175" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Button>
-     <Button Caption="BEYE Barrel Roll" ID="15" Icon="">
-      <WindowState Visible="False" X="10" Y="340" Width="125" Height="40"/>
+     <Button Caption="BEYE Heartbeat 16" ID="30" Icon="">
+      <WindowState Visible="True" X="10" Y="175" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="742"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="167" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Button>
+     <Button Caption="BEYE Strobe" ID="23" Icon="">
+      <WindowState Visible="True" X="10" Y="40" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="748"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="191" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="12" MonitorParams="12"/>
+     </Button>
+     <Button Caption="BEYE Kaleidos" ID="35" Icon="">
+      <WindowState Visible="True" X="10" Y="85" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6541,10 +6938,27 @@
       <Function ID="734"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="143" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="12" MonitorParams="6"/>
+      <Input Universe="0" Channel="183" LowerValue="1" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Button>
-     <Button Caption="BEYE Effect On Object" ID="16" Icon="">
-      <WindowState Visible="False" X="10" Y="290" Width="125" Height="40"/>
+    </Frame>
+    <SoloFrame Caption="MUTE1" ID="81">
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>4278190080</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <WindowState Visible="True" X="740" Y="580" Width="150" Height="160"/>
+     <AllowChildren>True</AllowChildren>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>True</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Mixing>False</Mixing>
+     <Collapsed>True</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="BEYE Flash 16" ID="96" Icon="">
+      <WindowState Visible="True" X="10" Y="50" Width="125" Height="40"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6552,12 +6966,152 @@
        <BackgroundImage>None</BackgroundImage>
        <Font>Default</Font>
       </Appearance>
-      <Function ID="734"/>
+      <Function ID="739"/>
       <Action>Toggle</Action>
       <Intensity Adjust="False">100</Intensity>
-      <Input Universe="0" Channel="143" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="12" MonitorParams="6"/>
+      <Input Universe="0" Channel="175" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Button>
+     <Button Caption="BEYE MUTE" ID="97" Icon="">
+      <WindowState Visible="True" X="10" Y="100" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="281"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="235" LowerValue="1" UpperValue="3"/>
      </Button>
     </SoloFrame>
+    <SoloFrame Caption="MUTE2" ID="100">
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>4278190080</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <WindowState Visible="True" X="740" Y="620" Width="150" Height="160"/>
+     <AllowChildren>True</AllowChildren>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>True</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Mixing>False</Mixing>
+     <Collapsed>True</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="BEYE MUTE" ID="99" Icon="">
+      <WindowState Visible="True" X="10" Y="100" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="281"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="235" LowerValue="1" UpperValue="3"/>
+     </Button>
+     <Button Caption="BEYE Heartbeat 16" ID="101" Icon="">
+      <WindowState Visible="True" X="10" Y="50" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="742"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="167" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Button>
+    </SoloFrame>
+    <SoloFrame Caption="MUTE3" ID="104">
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>4278190080</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <WindowState Visible="True" X="740" Y="660" Width="150" Height="160"/>
+     <AllowChildren>True</AllowChildren>
+     <AllowResize>True</AllowResize>
+     <ShowHeader>True</ShowHeader>
+     <ShowEnableButton>True</ShowEnableButton>
+     <Mixing>False</Mixing>
+     <Collapsed>True</Collapsed>
+     <Disabled>False</Disabled>
+     <Button Caption="BEYE MUTE" ID="102" Icon="">
+      <WindowState Visible="True" X="10" Y="100" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="281"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="235" LowerValue="1" UpperValue="3"/>
+     </Button>
+     <Button Caption="BEYE Wash" ID="105" Icon="">
+      <WindowState Visible="True" X="10" Y="50" Width="125" Height="40"/>
+      <Appearance>
+       <FrameStyle>None</FrameStyle>
+       <ForegroundColor>Default</ForegroundColor>
+       <BackgroundColor>4291611852</BackgroundColor>
+       <BackgroundImage>None</BackgroundImage>
+       <Font>Default</Font>
+      </Appearance>
+      <Function ID="725"/>
+      <Action>Toggle</Action>
+      <Intensity Adjust="False">100</Intensity>
+      <Input Universe="0" Channel="159" LowerValue="1" UpperValue="6" MonitorValue="6" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Button>
+    </SoloFrame>
+    <Slider Caption="Dynamic BEYE" ID="36" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="760" Y="715" Width="60" Height="200"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>4294967295</ForegroundColor>
+      <BackgroundColor>4278190080</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Input Universe="0" Channel="54"/>
+     <SliderMode ValueDisplayStyle="Exact" ClickAndGoType="None" Monitor="false">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="4">18</Channel>
+     </Level>
+     <Playback>
+      <Function>4294967295</Function>
+     </Playback>
+    </Slider>
+    <Slider Caption="Dynamic BEYE Speed" ID="38" WidgetStyle="Slider" InvertedAppearance="false">
+     <WindowState Visible="True" X="820" Y="715" Width="60" Height="200"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>4294967295</ForegroundColor>
+      <BackgroundColor>4278190080</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Input Universe="0" Channel="55"/>
+     <SliderMode ValueDisplayStyle="Exact" ClickAndGoType="None" Monitor="false">Level</SliderMode>
+     <Level LowLimit="0" HighLimit="255" Value="0">
+      <Channel Fixture="4">19</Channel>
+     </Level>
+     <Playback>
+      <Function>4294967295</Function>
+     </Playback>
+    </Slider>
    </Frame>
    <Frame Caption="Virtual Buttons" ID="17">
     <Appearance>
@@ -6567,7 +7121,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="False" X="1310" Y="15" Width="710" Height="1065"/>
+    <WindowState Visible="True" X="1310" Y="15" Width="710" Height="1065"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -6582,7 +7136,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <WindowState Visible="False" X="240" Y="855" Width="360" Height="160"/>
+     <WindowState Visible="True" X="240" Y="855" Width="360" Height="160"/>
      <AllowChildren>True</AllowChildren>
      <AllowResize>True</AllowResize>
      <ShowHeader>True</ShowHeader>
@@ -6591,7 +7145,7 @@
      <Collapsed>False</Collapsed>
      <Disabled>False</Disabled>
      <Button Caption="Techno Derby Blue Wash" ID="49" Icon="">
-      <WindowState Visible="False" X="10" Y="45" Width="110" Height="30"/>
+      <WindowState Visible="True" X="10" Y="45" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>4278190080</ForegroundColor>
@@ -6604,7 +7158,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Blue Wash 2" ID="50" Icon="">
-      <WindowState Visible="False" X="125" Y="45" Width="110" Height="30"/>
+      <WindowState Visible="True" X="125" Y="45" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6617,7 +7171,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Green Wash" ID="51" Icon="">
-      <WindowState Visible="False" X="10" Y="80" Width="110" Height="30"/>
+      <WindowState Visible="True" X="10" Y="80" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6630,7 +7184,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Green Wash" ID="52" Icon="">
-      <WindowState Visible="False" X="125" Y="80" Width="110" Height="30"/>
+      <WindowState Visible="True" X="125" Y="80" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6643,7 +7197,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red Wash" ID="53" Icon="">
-      <WindowState Visible="False" X="10" Y="115" Width="110" Height="30"/>
+      <WindowState Visible="True" X="10" Y="115" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>4278190080</ForegroundColor>
@@ -6656,7 +7210,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red Wash 2" ID="54" Icon="">
-      <WindowState Visible="False" X="125" Y="115" Width="110" Height="30"/>
+      <WindowState Visible="True" X="125" Y="115" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6669,7 +7223,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red-Blue Wash" ID="55" Icon="">
-      <WindowState Visible="False" X="240" Y="115" Width="110" Height="30"/>
+      <WindowState Visible="True" X="240" Y="115" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6682,7 +7236,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Green-Blue Wash" ID="56" Icon="">
-      <WindowState Visible="False" X="240" Y="45" Width="110" Height="30"/>
+      <WindowState Visible="True" X="240" Y="45" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6695,7 +7249,7 @@
       <Intensity Adjust="False">100</Intensity>
      </Button>
      <Button Caption="Techno Derby Red-Green Wash" ID="58" Icon="">
-      <WindowState Visible="False" X="240" Y="80" Width="110" Height="30"/>
+      <WindowState Visible="True" X="240" Y="80" Width="110" Height="30"/>
       <Appearance>
        <FrameStyle>None</FrameStyle>
        <ForegroundColor>Default</ForegroundColor>
@@ -6709,7 +7263,7 @@
      </Button>
     </SoloFrame>
     <SpeedDial Caption="Duration" ID="10">
-     <WindowState Visible="False" X="15" Y="855" Width="200" Height="175"/>
+     <WindowState Visible="True" X="15" Y="855" Width="200" Height="175"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6732,6 +7286,8 @@
      <Function FadeIn="0" FadeOut="0" Duration="9">724</Function>
      <Function FadeIn="0" FadeOut="0" Duration="9">719</Function>
      <Function FadeIn="0" FadeOut="0" Duration="9">712</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">740</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">741</Function>
      <Function FadeIn="0" FadeOut="0" Duration="7">212</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">266</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">271</Function>
@@ -6796,23 +7352,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="10">139</Function>
     </SpeedDial>
     <CueList Caption="Cue list" ID="44">
-     <WindowState Visible="False" X="15" Y="210" Width="515" Height="195"/>
-     <Appearance>
-      <FrameStyle>Sunken</FrameStyle>
-      <ForegroundColor>Default</ForegroundColor>
-      <BackgroundColor>Default</BackgroundColor>
-      <BackgroundImage>None</BackgroundImage>
-      <Font>Default</Font>
-     </Appearance>
-     <Chaser>717</Chaser>
-     <NextPrevBehavior>0</NextPrevBehavior>
-     <Next/>
-     <Previous/>
-     <Playback/>
-     <Stop/>
-    </CueList>
-    <CueList Caption="Cue list" ID="72">
-     <WindowState Visible="False" X="10" Y="40" Width="505" Height="175"/>
+     <WindowState Visible="True" X="15" Y="210" Width="515" Height="195"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6827,8 +7367,8 @@
      <Playback/>
      <Stop/>
     </CueList>
-    <CueList Caption="Cue list" ID="5">
-     <WindowState Visible="False" X="20" Y="405" Width="515" Height="195"/>
+    <CueList Caption="Cue list" ID="72">
+     <WindowState Visible="True" X="10" Y="40" Width="505" Height="175"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6836,7 +7376,23 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Chaser>722</Chaser>
+     <Chaser>740</Chaser>
+     <NextPrevBehavior>0</NextPrevBehavior>
+     <Next/>
+     <Previous/>
+     <Playback/>
+     <Stop/>
+    </CueList>
+    <CueList Caption="Cue list" ID="5">
+     <WindowState Visible="True" X="20" Y="405" Width="515" Height="195"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Chaser>712</Chaser>
      <NextPrevBehavior>0</NextPrevBehavior>
      <Next/>
      <Previous/>
@@ -6844,7 +7400,7 @@
      <Stop/>
     </CueList>
     <CueList Caption="Cue list" ID="6">
-     <WindowState Visible="False" X="20" Y="640" Width="515" Height="195"/>
+     <WindowState Visible="True" X="20" Y="600" Width="515" Height="195"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6852,7 +7408,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Chaser>714</Chaser>
+     <Chaser>733</Chaser>
      <NextPrevBehavior>0</NextPrevBehavior>
      <Next/>
      <Previous/>
@@ -6863,8 +7419,8 @@
   </Frame>
   <Properties>
    <Size Width="1920" Height="1080"/>
-   <GrandMaster ChannelMode="Intensity" ValueMode="Reduce" SliderMode="Normal">
-    <Input Universe="0" Channel="55"/>
+   <GrandMaster ChannelMode="Intensity" ValueMode="Limit" SliderMode="Normal">
+    <Input Universe="0" Channel="56"/>
    </GrandMaster>
   </Properties>
  </VirtualConsole>
