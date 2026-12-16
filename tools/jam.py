@@ -14,6 +14,7 @@ from lxml import etree
 from qlcws import NS, load, save, grid_frame, pad_channel, set_script_lines
 from palettes import PALETTES, DEFAULT
 
+ACTIVE = "14"            # APC pad param: blinking 1/4 (Stephan: active pads always blink)
 INFINITE = 4294967294   # QLC+ Speed::infiniteValue(): the step never ends
 import sync_stop_scripts
 
@@ -103,7 +104,7 @@ class Show:
                 fn.set("ID", str(fid))
                 for k in ("Lower", "Upper", "Monitor"):
                     inp.set(k + "Value", str(color))
-                inp.set("LowerParams", "0"); inp.set("UpperParams", "6"); inp.set("MonitorParams", "6")
+                inp.set("LowerParams", "0"); inp.set("UpperParams", ACTIVE); inp.set("MonitorParams", ACTIVE)
                 # drop the pad's empty placeholder
                 for f in self._funcs():
                     if f.get("ID") == old and f.get("Path") == "APC grid/Empty pads":
@@ -216,8 +217,8 @@ class Show:
         """Animation widget for RGB matrix `fid` with one preset per palette, each mapped to its palette pad.
 
         with_color2=False for looks whose second color is fixed (white): only Color1 follows the palette.
-        Pad LED: bright palette color when active, the "Dark" table entry (+4) when idle.
-        QLC+ sends this feedback with the Upper params in both states, so dimming must come from the value.
+        Pad LED: palette color blinking when active, dark when idle. QLC+ sends this feedback with the
+        Upper params in both states, so a lit idle value would blink too.
         """
         fr = self._palette_frame()
         name = next(f.get("Name") for f in self._funcs() if f.get("ID") == str(fid))
@@ -243,8 +244,8 @@ class Show:
                 etree.SubElement(c, NS + "Type").text = ty
                 etree.SubElement(c, NS + "Color").text = col
                 etree.SubElement(c, NS + "Input", Universe="0", Channel=ch,
-                                 LowerValue=str(p["led"] + 4), UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
-                                 LowerParams="6", UpperParams="6", MonitorParams="6")
+                                 LowerValue="0", UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
+                                 LowerParams=ACTIVE, UpperParams=ACTIVE, MonitorParams=ACTIVE)
         etree.indent(fr, space=" ", level=3)
         self._release_palette_pads()
         return m.get("ID")

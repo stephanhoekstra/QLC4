@@ -3,7 +3,7 @@ from test_shapes_runs import _pads, _by_name
 
 COMBOS = ["Combo 1 Washes", "Combo 2 Calm colors", "Combo 3 Slow shapes", "Combo 4 Runs",
           "Combo 5 Shapes and mirrors", "Combo 6 Fast runs", "Combo 7 Flashes", "Combo 8 Contrast"]
-TIMERS = {"Combo timer 4 bars": 1, "Combo timer 8 bars": 2, "Combo timer 16 bars": 4}
+TIMERS = {f"Combo timer {b} bars": b // 4 for b in (4, 8, 16, 32, 64)}
 FLASHY_DISCO = {"Discospot Flash White Half beat", "Discospot Flash Palette color Half beat",
                 "Discospot Flash White-palette Half beat", "Discospot Hardware strobe White",
                 "Discospot Strobe burst White 1 bar in 4"}
@@ -93,13 +93,14 @@ def test_wilder_changes_faster(built):
     root = load(built).getroot()
     named = _by_name(root)
     funcs = {f.get("ID"): f for f in named.values()}
-    bars = {"Combo timer 4 bars": 4, "Combo timer 8 bars": 8, "Combo timer 16 bars": 16}
+    bars = {f"Combo timer {b} bars": b for b in (4, 8, 16, 32, 64)}
     avg = []
     for name in COMBOS:
         looks = _looks(named[name], funcs)
         avg.append(sum(bars[t] for _, t in looks) / len(looks))
     assert avg[0] > avg[3] > avg[7]
-    assert avg[7] == 4
+    assert avg[0] >= 48          # calm looks run for minutes (Stephan: "fine if a pattern runs a few minutes")
+    assert avg[7] >= 4
 
 
 def test_dark_look_is_all_dimmers_zero(built):
@@ -107,3 +108,12 @@ def test_dark_look_is_all_dimmers_zero(built):
     for fv in f.findall(NS + "FixtureVal"):
         v = fv.text.split(",")
         assert set(v[1::2]) == {"0"} and len(v) == 16
+
+
+def test_combo_pads_white(built):
+    pads, _ = _pads(load(built).getroot())
+    root = load(built).getroot()
+    for b in root.find(NS + "VirtualConsole").iter(NS + "Button"):
+        inp = b.find(NS + "Input")
+        if inp is not None and 128 <= int(inp.get("Channel")) < 192 and (int(inp.get("Channel")) - 128) % 8 == 0:
+            assert inp.get("UpperValue") == "6", b.get("Caption")

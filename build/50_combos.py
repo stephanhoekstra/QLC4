@@ -2,7 +2,7 @@
 building blocks.
 
 A combo is a Script that plays a pre-shuffled list of looks and loops. A look is a Collection of building
-blocks (color or wash + optional shape/run + optional discospot part). Each look lasts 4, 8 or 16 bars,
+blocks (color or wash + optional shape/run + optional discospot part). Each look lasts 4 to 64 bars (calm combos long, wild ones short),
 counted by a "timer" chaser on the speed dial (16 beats per step), so lengths follow the Shift tap.
 Design approved by Stephan 2026-12-16 (thread "Build 8 combos for the APC grid").
 Usage: python build/50_combos.py [Hidden-Workspace.qxw]
@@ -37,22 +37,22 @@ BLOCKS = {**WASH, **COLOR, **SHAPE, **{"d" + k: v for k, v in DISCO.items()}, "d
 
 # name, pad LED, look recipes (block keys), look lengths in bars to draw from
 COMBOS = [
-    ("Combo 1 Washes", 90,
-     ["T", "I", "PF", "B", "T don", "I dwhite", "B don", "PF dwhite"], [16, 16, 16, 8]),
-    ("Combo 2 Calm colors", 74,
-     ["T", "M", "A", "I don", "A dwhite", "PF", "M don", "B"], [16, 16, 8]),
-    ("Combo 3 Slow shapes", 42,
-     ["H half", "P bar", "A half", "M bar", "H", "P", "B don"], [16, 8, 8]),
-    ("Combo 4 Runs", 24,
-     ["M right", "A left", "H atob", "P btoa", "M don", "A right dwhite"], [8, 8, 16, 4]),
-    ("Combo 5 Shapes and mirrors", 18,
-     ["A oddeven", "H outin", "M build", "P mirin", "A mirout", "R don"], [8, 4, 8]),
-    ("Combo 6 Fast runs", 10,
-     ["S bounce", "R comet", "S build dfp", "H bounce dfw", "P oddeven", "R mirout dfwp"], [4, 8, 4]),
-    ("Combo 7 Flashes", 106,
-     ["M flash", "A sparkle", "S comet", "W", "dark dfw", "H flash dfp", "dark", "P sparkle"], [4, 4, 4, 8]),
+    ("Combo 1 Washes", 6,
+     ["T", "I", "PF", "B", "T don", "I dwhite", "B don", "PF dwhite"], [64, 64, 32]),
+    ("Combo 2 Calm colors", 6,
+     ["T", "M", "A", "I don", "A dwhite", "PF", "M don", "B"], [64, 32, 32]),
+    ("Combo 3 Slow shapes", 6,
+     ["H half", "P bar", "A half", "M bar", "H", "P", "B don"], [32, 32, 16]),
+    ("Combo 4 Runs", 6,
+     ["M right", "A left", "H atob", "P btoa", "M don", "A right dwhite"], [32, 16, 16]),
+    ("Combo 5 Shapes and mirrors", 6,
+     ["A oddeven", "H outin", "M build", "P mirin", "A mirout", "R don"], [16, 16, 8]),
+    ("Combo 6 Fast runs", 6,
+     ["S bounce", "R comet", "S build dfp", "H bounce dfw", "P oddeven", "R mirout dfwp"], [16, 8, 8]),
+    ("Combo 7 Flashes", 6,
+     ["M flash", "A sparkle", "S comet", "W", "dark dfw", "H flash dfp", "dark", "P sparkle"], [8, 8, 4]),
     ("Combo 8 Contrast", 6,
-     ["M flash dfw", "dark", "S oddeven", "W flash", "dark dburst", "A comet dfwp", "H sparkle dfp"], [4]),
+     ["M flash dfw", "dark", "S oddeven", "W flash", "dark dburst", "A comet dfwp", "H sparkle dfp"], [8, 4, 4]),
 ]
 LOOKS_PER_COMBO = 24
 
@@ -84,7 +84,7 @@ def main(path):
 
     tick = show.add_scene("Combo timer tick", {5: {0: 0}}, "Combos/Timers")
     timers = {}
-    for bars in (4, 8, 16):
+    for bars in (4, 8, 16, 32, 64):
         t = show.add_chaser(f"Combo timer {bars} bars", [tick] * (bars // 4), path="Combos/Timers", run_order="SingleShot")
         show.follow_bpm(t, SIXTEEN_BEATS)
         timers[bars] = t
@@ -98,7 +98,7 @@ def main(path):
         looks = {}
         for i, r in enumerate(recipes, 1):
             looks[r] = show.add_collection(f"{name} Look {i}", [fid(BLOCKS[k]) for k in r.split()], f"Combos/{name}")
-        lines = ["// " + name + ": pre-shuffled looks, each 4, 8 or 16 bars by the tapped tempo"]
+        lines = ["// " + name + ": pre-shuffled looks, each 4-64 bars by the tapped tempo"]
         lines = [f"stopfunction:{combo_ids[o]}" for o in combo_ids if o != name] + lines + ["label:loop"]
         for r in shuffled(recipes, LOOKS_PER_COMBO, rnd):
             t = timers[rnd.choice(lengths)]

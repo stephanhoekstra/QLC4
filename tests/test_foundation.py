@@ -83,14 +83,23 @@ def test_workspace_checks_clean(built):
     assert check_workspace.check(built) == []
 
 
-def test_palette_idle_led_is_darker_color(built):
-    """QLC+ sends Animation preset feedback with the Upper params for both states, so 'dim' must be a
-    darker color-table entry (Dark = bright + 4), not a lower brightness param."""
+def test_palette_active_blinks_idle_dark(built):
+    """Active pads blink (Stephan 2026-12-16). QLC+ sends Animation preset feedback with the Upper params in
+    both states, so the idle value must be 0 (dark) or the idle pads would blink too."""
     vc = _root(built).find(NS + "VirtualConsole")
     for c in vc.iter(NS + "Control"):
         inp = c.find(NS + "Input")
-        assert int(inp.get("LowerValue")) == int(inp.get("UpperValue")) + 4
-        assert inp.get("LowerParams") == inp.get("UpperParams") == "6"
+        assert inp.get("LowerValue") == "0"
+        assert inp.get("UpperParams") == "14"
+
+
+def test_active_pads_blink(built):
+    from test_shapes_runs import _pads
+    root = _root(built)
+    for b in root.find(NS + "VirtualConsole").iter(NS + "Button"):
+        inp = b.find(NS + "Input")
+        if inp is not None and 128 <= int(inp.get("Channel")) < 192 and inp.get("UpperValue") != "0":
+            assert inp.get("UpperParams") == inp.get("MonitorParams") == "14", b.get("Caption")
 
 
 def test_no_preset_uses_control_id_0(built):
