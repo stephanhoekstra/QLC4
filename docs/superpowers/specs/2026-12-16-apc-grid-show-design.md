@@ -42,7 +42,7 @@ What that means for the build:
 | Fixture | DMX address | Mode | Grid columns |
 |---|---|---|---|
 | 2x Eurolite LED PIX-144 (A and B, always used together) | 68 and 301 | 48CH | 2, 3, 4, 5 |
-| beamZ PS10W discoball spot | 141 | 7CH | 6 |
+| beamZ PS10W "discospot" (always aimed at the disco ball) | 141 | 7CH | 6 |
 | Betopper L1015 moving beam bar | 148 | 43CH | 7 (column 8 becomes the metronome, see below) |
 
 Controller: Akai APC mini mk2. DMX: FT232R USB dongle (Pro Rx/Tx mode). One universe. PR 1 already removed the fixtures he no longer owns.
