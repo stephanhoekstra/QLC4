@@ -112,6 +112,9 @@ C1 Combos · C2-C3 Palettes · C4 PIX Shapes · C5 PIX Runs · C6 PIX Colors · 
 
 - 2026-12-16: column 8 was briefly reserved for a metronome. Replaced by the revised layout: the metronome goes back to the right-hand buttons, and column 8 is the discospot.
 
+- 2026-12-16: faders under columns 4-8 stay unused (QLC+ can't change speed from a fader and keep the tapped BPM). Each sub pad has one fixed speed that follows the tap: colors 2 beats, flash shapes 1 beat, runs and discospot flashes half a beat, pair fade and breathing 4 beats.
+- 2026-12-16: built columns 2-8 (plan: docs/superpowers/plans/2026-12-16-palettes-and-sub-columns.md). PIX head dimmers are forced LTP over a full-dimmer base that starts on load with the metronome, so shapes mask colors; the grand master acts on all channels. Palettes drive hidden Animation widgets ("Palette engine" frame). Roll and White accent need _RGBScripts/install.bat.
+
 ## Open, to decide while programming together
 
 - Can more than one pad run at once within a column, or within one fixture's columns?
