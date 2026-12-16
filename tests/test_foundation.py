@@ -85,9 +85,17 @@ def test_workspace_checks_clean(built):
 
 def test_palette_idle_led_is_darker_color(built):
     """QLC+ sends Animation preset feedback with the Upper params for both states, so 'dim' must be a
-    darker color-table entry (Medium = bright + 2), not a lower brightness param."""
+    darker color-table entry (Dark = bright + 4), not a lower brightness param."""
     vc = _root(built).find(NS + "VirtualConsole")
     for c in vc.iter(NS + "Control"):
         inp = c.find(NS + "Input")
-        assert int(inp.get("LowerValue")) == int(inp.get("UpperValue")) + 2
+        assert int(inp.get("LowerValue")) == int(inp.get("UpperValue")) + 4
         assert inp.get("LowerParams") == inp.get("UpperParams") == "6"
+
+
+def test_no_preset_uses_control_id_0(built):
+    """Control ID 0 shares input slot 0 with the widget's own intensity slider: pressing that preset's pad
+    would start the matrix (seen on C2R1)."""
+    vc = _root(built).find(NS + "VirtualConsole")
+    for m in vc.iter(NS + "Matrix"):
+        assert all(c.get("ID") != "0" for c in m.findall(NS + "Control"))
