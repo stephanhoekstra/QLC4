@@ -66,6 +66,31 @@ class Show:
             st.text = str(s)
         return self._finish(f)
 
+    def add_sequence(self, name, scene_values, steps, duration_ms=500, path=""):
+        """A QLC+ Sequence: one hidden bound scene plus per-step values (lighter than one scene per step).
+
+        scene_values: {fixture_id: {channel: value}} - every channel the steps may touch.
+        steps: list of {fixture_id: {channel: value}}; channels left out are 0.
+        """
+        scene = self.add_scene(name + " (scene)", scene_values, path)
+        self.func_by_name(name + " (scene)").set("Hidden", "True")
+        nvals = sum(len(c) for c in scene_values.values())
+        f = self._new("Sequence", name, path)
+        f.set("BoundScene", scene)
+        etree.SubElement(f, NS + "Speed", FadeIn="0", FadeOut="0", Duration=str(duration_ms))
+        etree.SubElement(f, NS + "Direction").text = "Forward"
+        etree.SubElement(f, NS + "RunOrder").text = "Loop"
+        etree.SubElement(f, NS + "SpeedModes", FadeIn="Common", FadeOut="Common", Duration="Common")
+        for i, st in enumerate(steps):
+            parts = []
+            for fx in sorted(st):
+                nz = [(c, v) for c, v in sorted(st[fx].items()) if v]
+                if nz:
+                    parts.append(f"{fx}:" + ",".join(f"{c},{v}" for c, v in nz))
+            e = etree.SubElement(f, NS + "Step", Number=str(i), FadeIn="0", Hold="0", FadeOut="0", Values=str(nvals))
+            e.text = ":".join(parts)
+        return self._finish(f)
+
     def assign_pad(self, col, row, fid, color):
         ch = str(pad_channel(col, row))
         for b in grid_frame(self.root).findall(NS + "Button"):

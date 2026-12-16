@@ -135,7 +135,7 @@
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%202.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A400</Command>
    <Command>stopfunction%3A408</Command>
-   <Command>stopfunction%3A416</Command>
+   <Command>stopfunction%3A473</Command>
    <Command>stopfunction%3A471</Command>
    <Command>stopfunction%3A432</Command>
    <Command>stopfunction%3A440</Command>
@@ -291,10 +291,6 @@
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="415" Type="Scene" Name="Empty C1R6" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="416" Type="Scene" Name="Empty C2R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -531,6 +527,33 @@
    <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">468</Step>
    <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">469</Step>
    <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">470</Step>
+  </Function>
+  <Function ID="472" Type="Scene" Name="PIX red run 16 (scene)" Path="PIX" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="473" Type="Sequence" Name="PIX red run 16" Path="PIX" BoundScene="472">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,2,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,8,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,14,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,20,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,26,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,32,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,38,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255,44,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,2,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,8,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,14,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,20,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,26,255,30,255,36,255,42,255</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,32,255,36,255,42,255</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,38,255,42,255</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="96">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255,44,255</Step>
   </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -959,10 +982,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="416"/>
+     <Function ID="473"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="169" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="169" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="1" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C3R6" ID="104" Icon="">
      <WindowState Visible="True" X="135" Y="160" Width="60" Height="60"/>
@@ -1755,6 +1778,7 @@
      <Time>500</Time>
      <Function FadeIn="0" FadeOut="0" Duration="6">17</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">471</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">473</Function>
      </SpeedDial>
     </Frame>
   </Frame>
