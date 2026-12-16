@@ -136,7 +136,7 @@
    <Command>stopfunction%3A400</Command>
    <Command>stopfunction%3A408</Command>
    <Command>stopfunction%3A416</Command>
-   <Command>stopfunction%3A424</Command>
+   <Command>stopfunction%3A471</Command>
    <Command>stopfunction%3A432</Command>
    <Command>stopfunction%3A440</Command>
    <Command>stopfunction%3A448</Command>
@@ -326,10 +326,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="424" Type="Scene" Name="Empty C2R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="425" Type="Scene" Name="Empty C3R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -481,6 +477,60 @@
   <Function ID="462" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="463" Type="Scene" Name="PIX chase blue step 1" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,255,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,255,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="464" Type="Scene" Name="PIX chase blue step 2" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,255,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,255,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="465" Type="Scene" Name="PIX chase blue step 3" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,255,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,255,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="466" Type="Scene" Name="PIX chase blue step 4" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,255,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,255,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="467" Type="Scene" Name="PIX chase blue step 5" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,255,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,255,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="468" Type="Scene" Name="PIX chase blue step 6" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,255,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,255,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="469" Type="Scene" Name="PIX chase blue step 7" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,255,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,255,41,0,42,255,43,0,44,0,45,0,46,0,47,0</FixtureVal>
+  </Function>
+  <Function ID="470" Type="Scene" Name="PIX chase blue step 8" Path="PIX/Beat chase blue">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,255,47,0</FixtureVal>
+   <FixtureVal ID="6">0,255,1,0,2,0,3,0,4,0,5,0,6,255,7,0,8,0,9,0,10,0,11,0,12,255,13,0,14,0,15,0,16,0,17,0,18,255,19,0,20,0,21,0,22,0,23,0,24,255,25,0,26,0,27,0,28,0,29,0,30,255,31,0,32,0,33,0,34,0,35,0,36,255,37,0,38,0,39,0,40,0,41,0,42,255,43,0,44,0,45,0,46,255,47,0</FixtureVal>
+  </Function>
+  <Function ID="471" Type="Chaser" Name="PIX beat chase blue" Path="PIX">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">463</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">464</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">465</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">466</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">467</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">468</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">469</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">470</Step>
   </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -1021,10 +1071,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="424"/>
+     <Function ID="471"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="161" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="161" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="1" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C3R5" ID="112" Icon="">
      <WindowState Visible="True" X="135" Y="225" Width="60" Height="60"/>
@@ -1704,6 +1754,7 @@
      </Tap>
      <Time>500</Time>
      <Function FadeIn="0" FadeOut="0" Duration="6">17</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">471</Function>
      </SpeedDial>
     </Frame>
   </Frame>
