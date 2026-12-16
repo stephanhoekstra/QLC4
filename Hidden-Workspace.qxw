@@ -89,6 +89,11 @@
   <Head X="14" Y="0" Fixture="6">6</Head>
   <Head X="15" Y="0" Fixture="6">7</Head>
  </FixtureGroup>
+  <FixtureGroup ID="1">
+  <Name>Discospot</Name>
+  <Size X="1" Y="1"/>
+  <Head X="0" Y="0" Fixture="0">0</Head>
+ </FixtureGroup>
   <ChannelsGroup ID="0" Name="Reset State Channels (Strobes and Autos)" Value="0">0,5,0,6,3,5,3,11,3,17,3,23,3,29,3,35,3,41,3,47</ChannelsGroup>
   <Function ID="13" Type="Scene" Name="Metronome State 1" Path="Metronome">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -227,14 +232,14 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%208.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A406</Command>
+   <Command>stopfunction%3A531</Command>
    <Command>stopfunction%3A414</Command>
    <Command>stopfunction%3A422</Command>
-   <Command>stopfunction%3A430</Command>
-   <Command>stopfunction%3A438</Command>
-   <Command>stopfunction%3A446</Command>
-   <Command>stopfunction%3A454</Command>
-   <Command>stopfunction%3A462</Command>
+   <Command>stopfunction%3A530</Command>
+   <Command>stopfunction%3A527</Command>
+   <Command>stopfunction%3A523</Command>
+   <Command>stopfunction%3A521</Command>
+   <Command>stopfunction%3A518</Command>
   </Function>
   <Function ID="399" Type="Scene" Name="Empty C1R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -253,10 +258,6 @@
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="405" Type="Scene" Name="Empty C7R8" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="406" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -296,23 +297,11 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="430" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="431" Type="Scene" Name="Empty C1R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="438" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="439" Type="Scene" Name="Empty C1R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="446" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -324,15 +313,7 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="454" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="455" Type="Scene" Name="Empty C1R1" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="462" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -852,6 +833,90 @@
    <Step Number="28" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:12,255,18,128,24,51</Step>
    <Step Number="29" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:6,255,12,128,18,51</Step>
   </Function>
+  <Function ID="518" Type="Scene" Name="Discospot On White" Path="Discospot">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255</FixtureVal>
+  </Function>
+  <Function ID="519" Type="Scene" Name="Discospot On Palette color (dimmer)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="520" Type="RGBMatrix" Name="Discospot On Palette color (color)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="521" Type="Collection" Name="Discospot On Palette color" Path="Discospot">
+   <Step Number="0">520</Step>
+   <Step Number="1">519</Step>
+  </Function>
+  <Function ID="522" Type="Scene" Name="Discospot Flash White Half beat (scene)" Path="Discospot/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255</FixtureVal>
+  </Function>
+  <Function ID="523" Type="Sequence" Name="Discospot Flash White Half beat" Path="Discospot" BoundScene="522">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="2">0:0,255,4,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="2"/>
+  </Function>
+  <Function ID="524" Type="Scene" Name="Discospot Flash Palette color Half beat (dimmer) (scene)" Path="Discospot/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="525" Type="Sequence" Name="Discospot Flash Palette color Half beat (dimmer)" Path="Discospot/Parts" BoundScene="524">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="1">0:0,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="1"/>
+  </Function>
+  <Function ID="526" Type="RGBMatrix" Name="Discospot Flash Palette color Half beat (color)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="527" Type="Collection" Name="Discospot Flash Palette color Half beat" Path="Discospot">
+   <Step Number="0">526</Step>
+   <Step Number="1">525</Step>
+  </Function>
+  <Function ID="528" Type="Scene" Name="Discospot Flash White-palette Half beat (dimmer)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="529" Type="RGBMatrix" Name="Discospot Flash White-palette Half beat (color)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4294967295</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="1"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="530" Type="Collection" Name="Discospot Flash White-palette Half beat" Path="Discospot">
+   <Step Number="0">529</Step>
+   <Step Number="1">528</Step>
+  </Function>
+  <Function ID="531" Type="Scene" Name="Discospot Hardware strobe White" Path="Discospot">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
+  </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -1138,10 +1203,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="406"/>
+     <Function ID="531"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="191" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="191" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C1R7" ID="94" Icon="">
      <WindowState Visible="True" X="5" Y="95" Width="60" Height="60"/>
@@ -1470,10 +1535,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="430"/>
+     <Function ID="530"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="167" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="167" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C1R4" ID="118" Icon="">
      <WindowState Visible="True" X="5" Y="290" Width="60" Height="60"/>
@@ -1580,10 +1645,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="438"/>
+     <Function ID="527"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="159" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="159" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C1R3" ID="126" Icon="">
      <WindowState Visible="True" X="5" Y="355" Width="60" Height="60"/>
@@ -1690,10 +1755,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="446"/>
+     <Function ID="523"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="151" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="151" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C1R2" ID="134" Icon="">
      <WindowState Visible="True" X="5" Y="420" Width="60" Height="60"/>
@@ -1801,10 +1866,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="454"/>
+     <Function ID="521"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="143" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="143" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="C1R1" ID="142" Icon="">
      <WindowState Visible="True" X="5" Y="485" Width="60" Height="60"/>
@@ -1911,10 +1976,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="462"/>
+     <Function ID="518"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="135" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="135" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="6" MonitorParams="6"/>
     </Button>
     <Button Caption="Stop 1" ID="150" Icon="">
      <WindowState Visible="True" X="5" Y="550" Width="60" Height="60"/>
@@ -2084,6 +2149,9 @@
      <Function FadeIn="0" FadeOut="0" Duration="5">494</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">496</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">498</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">523</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">525</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
@@ -2101,8 +2169,8 @@
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Matrix Caption="PIX Color Mono" ID="159">
-     <WindowState Visible="True" X="10" Y="30" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color Mono" ID="170">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2232,8 +2300,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Color Halves 2 beats" ID="160">
-     <WindowState Visible="True" X="240" Y="30" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color Halves 2 beats" ID="171">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2363,8 +2431,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Color Alternating" ID="161">
-     <WindowState Visible="True" X="470" Y="30" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color Alternating" ID="172">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2494,8 +2562,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Color Per bar 2 beats" ID="162">
-     <WindowState Visible="True" X="700" Y="30" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color Per bar 2 beats" ID="173">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2625,8 +2693,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Color Roll 1 beat" ID="163">
-     <WindowState Visible="True" X="930" Y="30" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color Roll 1 beat" ID="174">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2756,8 +2824,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Color Swap 2 beats" ID="164">
-     <WindowState Visible="True" X="1160" Y="30" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color Swap 2 beats" ID="175">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2887,8 +2955,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Color White accent 1 beat" ID="165">
-     <WindowState Visible="True" X="10" Y="200" Width="220" Height="160"/>
+    <Matrix Caption="PIX Color White accent 1 beat" ID="176">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -2958,8 +3026,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Wash Together" ID="166">
-     <WindowState Visible="True" X="240" Y="200" Width="220" Height="160"/>
+    <Matrix Caption="PIX Wash Together" ID="177">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -3089,8 +3157,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Wash Independent" ID="167">
-     <WindowState Visible="True" X="470" Y="200" Width="220" Height="160"/>
+    <Matrix Caption="PIX Wash Independent" ID="178">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -3220,8 +3288,8 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Wash Pair fade 4 beats" ID="168">
-     <WindowState Visible="True" X="700" Y="200" Width="220" Height="160"/>
+    <Matrix Caption="PIX Wash Pair fade 4 beats" ID="179">
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -3351,7 +3419,7 @@
       <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Wash Breathing 4 beats" ID="169">
+    <Matrix Caption="PIX Wash Breathing 4 beats" ID="180">
      <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
@@ -3361,6 +3429,219 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="508" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="Discospot On Palette color (color)" ID="181">
+     <WindowState Visible="True" X="1160" Y="200" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="520" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="Discospot Flash Palette color Half beat (color)" ID="182">
+     <WindowState Visible="True" X="10" Y="370" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="526" InstantApply="true"/>
+     <Control ID="0">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#fe0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#fec000</Color>
+      <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#00fe00</Color>
+      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#0000fe</Color>
+      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="6" MonitorParams="6"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="Discospot Flash White-palette Half beat (color)" ID="183">
+     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="529" InstantApply="true"/>
      <Control ID="0">
       <Type>Color1</Type>
       <Color>#ff0000</Color>
