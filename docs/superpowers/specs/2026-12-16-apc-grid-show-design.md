@@ -14,6 +14,18 @@ The old show was built for a bigger rig (Phantoms, Derbies, Bee Eye, fogger) and
 - Most chasers follow the BPM tapped on Shift. Slow, mood-type chasers may run on their own timing.
 - Keep what works today: the right-hand scene buttons as a visual BPM metronome and Shift as the BPM tap.
 
+## Where it runs
+
+- **Now:** the skeleton is built and jammed on Stephan's Windows PC (checkout at C:\QLC4), with QLC+ 4.14.
+- **Eventually:** a **Raspberry Pi 3 B** (1 GB RAM, 4x 1.2 GHz) runs the show at gigs, with the APC and the DMX dongle plugged into it.
+
+What that means for the build:
+- Keep CPU use low. Prefer simple chasers and scenes; use few RGB Matrix scripts running at once, and test the busiest set piece on the Pi early.
+- Nothing in the show may depend on Windows: no Windows paths, no Windows-only plugins. Custom fixture files must be installable on Linux too (in QLC+'s user fixtures folder).
+- The Pi must run the same QLC+ version as the PC (4.14), or the show file must be checked on the Pi's version.
+- The Pi likely runs without a screen, so the APC must be enough to run the whole show. QLC+'s web interface can serve as a backup.
+- Input/output names (APC, FT232R) may differ on Linux, so the universe patch will need redoing on the Pi.
+
 ## Non-goals (for now)
 
 - No use for the 9 faders. They stay free as room to grow.
