@@ -2426,91 +2426,271 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="646" Type="Scene" Name="Palette driver primary 1 lap 1" Path="Palette/Driver">
+  <Function ID="696" Type="Scene" Name="Empty C6R13" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="697" Type="Scene" Name="Palette driver primary 1 on" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">0,255</FixtureVal>
   </Function>
-  <Function ID="647" Type="Scene" Name="Palette driver primary 2 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">1,255</FixtureVal>
-  </Function>
-  <Function ID="648" Type="Scene" Name="Palette driver primary 3 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">2,255</FixtureVal>
-  </Function>
-  <Function ID="649" Type="Scene" Name="Palette driver primary 4 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">3,255</FixtureVal>
-  </Function>
-  <Function ID="650" Type="Scene" Name="Palette driver primary 5 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">4,255</FixtureVal>
-  </Function>
-  <Function ID="651" Type="Scene" Name="Palette driver primary 6 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">5,255</FixtureVal>
-  </Function>
-  <Function ID="652" Type="Scene" Name="Palette driver primary 7 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">6,255</FixtureVal>
-  </Function>
-  <Function ID="653" Type="Scene" Name="Palette driver primary 8 lap 1" Path="Palette/Driver">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="8">7,255</FixtureVal>
-  </Function>
-  <Function ID="654" Type="Scene" Name="Palette driver primary 1 lap 2" Path="Palette/Driver">
+  <Function ID="698" Type="Scene" Name="Palette driver primary 1 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">0,0</FixtureVal>
   </Function>
-  <Function ID="655" Type="Scene" Name="Palette driver primary 2 lap 2" Path="Palette/Driver">
+  <Function ID="699" Type="Scene" Name="Palette driver primary 2 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">1,255</FixtureVal>
+  </Function>
+  <Function ID="700" Type="Scene" Name="Palette driver primary 2 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">1,0</FixtureVal>
   </Function>
-  <Function ID="656" Type="Scene" Name="Palette driver primary 3 lap 2" Path="Palette/Driver">
+  <Function ID="701" Type="Scene" Name="Palette driver primary 3 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">2,255</FixtureVal>
+  </Function>
+  <Function ID="702" Type="Scene" Name="Palette driver primary 3 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">2,0</FixtureVal>
   </Function>
-  <Function ID="657" Type="Scene" Name="Palette driver primary 4 lap 2" Path="Palette/Driver">
+  <Function ID="703" Type="Scene" Name="Palette driver primary 4 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">3,255</FixtureVal>
+  </Function>
+  <Function ID="704" Type="Scene" Name="Palette driver primary 4 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">3,0</FixtureVal>
   </Function>
-  <Function ID="658" Type="Scene" Name="Palette driver primary 5 lap 2" Path="Palette/Driver">
+  <Function ID="705" Type="Scene" Name="Palette driver primary 5 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">4,255</FixtureVal>
+  </Function>
+  <Function ID="706" Type="Scene" Name="Palette driver primary 5 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">4,0</FixtureVal>
   </Function>
-  <Function ID="659" Type="Scene" Name="Palette driver primary 6 lap 2" Path="Palette/Driver">
+  <Function ID="707" Type="Scene" Name="Palette driver primary 6 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">5,255</FixtureVal>
+  </Function>
+  <Function ID="708" Type="Scene" Name="Palette driver primary 6 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">5,0</FixtureVal>
   </Function>
-  <Function ID="660" Type="Scene" Name="Palette driver primary 7 lap 2" Path="Palette/Driver">
+  <Function ID="709" Type="Scene" Name="Palette driver primary 7 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">6,255</FixtureVal>
+  </Function>
+  <Function ID="710" Type="Scene" Name="Palette driver primary 7 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">6,0</FixtureVal>
   </Function>
-  <Function ID="661" Type="Scene" Name="Palette driver primary 8 lap 2" Path="Palette/Driver">
+  <Function ID="711" Type="Scene" Name="Palette driver primary 8 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">7,255</FixtureVal>
+  </Function>
+  <Function ID="712" Type="Scene" Name="Palette driver primary 8 off" Path="Palette/Driver">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">7,0</FixtureVal>
   </Function>
-  <Function ID="662" Type="Chaser" Name="Palette Primary Step up 1 bar" Path="Palette">
+  <Function ID="713" Type="Chaser" Name="Palette Primary Random 1 bar" Path="Palette">
    <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">646</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">647</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">648</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">649</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">650</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">651</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">652</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">653</Step>
-   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">654</Step>
-   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">655</Step>
-   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">656</Step>
-   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">657</Step>
-   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">658</Step>
-   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">659</Step>
-   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">660</Step>
-   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">661</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="30" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="31" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="32" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="33" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="34" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="35" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="36" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="37" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="38" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="39" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="40" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="41" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="42" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="43" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="44" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="45" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="46" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="47" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="48" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="49" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="50" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="51" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="52" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="53" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="54" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="55" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="56" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="57" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="58" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="59" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="60" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="61" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="62" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="63" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="64" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="65" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="66" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="67" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="68" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="69" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="70" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="71" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="72" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="73" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="74" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="75" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="76" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="77" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="78" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="79" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="80" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="81" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="82" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="83" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="84" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="85" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="86" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="87" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="88" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="89" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="90" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="91" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="92" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="93" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="94" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="95" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="96" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="97" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="98" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="99" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="100" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="101" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="102" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="103" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="104" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="105" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="106" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="107" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="108" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="109" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="110" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="111" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="112" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="113" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="114" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="115" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="116" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="117" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="118" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="119" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="120" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="121" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="122" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="123" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="124" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="125" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="126" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="127" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="128" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="129" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="130" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="131" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="132" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="133" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="134" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="135" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="136" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="137" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="138" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="139" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="140" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="141" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="142" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="143" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="144" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="145" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="146" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="147" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="148" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="149" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="150" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="151" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="152" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="153" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="154" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="155" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="156" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="157" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="158" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="159" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="160" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="161" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="162" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="163" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="164" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="165" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="166" FadeIn="0" Hold="0" FadeOut="0">697</Step>
+   <Step Number="167" FadeIn="0" Hold="0" FadeOut="0">707</Step>
+   <Step Number="168" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="169" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="170" FadeIn="0" Hold="0" FadeOut="0">698</Step>
+   <Step Number="171" FadeIn="0" Hold="0" FadeOut="0">699</Step>
+   <Step Number="172" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="173" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="174" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="175" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="176" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="177" FadeIn="0" Hold="0" FadeOut="0">704</Step>
+   <Step Number="178" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="179" FadeIn="0" Hold="0" FadeOut="0">701</Step>
+   <Step Number="180" FadeIn="0" Hold="0" FadeOut="0">705</Step>
+   <Step Number="181" FadeIn="0" Hold="0" FadeOut="0">711</Step>
+   <Step Number="182" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="183" FadeIn="0" Hold="0" FadeOut="0">702</Step>
+   <Step Number="184" FadeIn="0" Hold="0" FadeOut="0">708</Step>
+   <Step Number="185" FadeIn="0" Hold="0" FadeOut="0">706</Step>
+   <Step Number="186" FadeIn="0" Hold="0" FadeOut="0">709</Step>
+   <Step Number="187" FadeIn="0" Hold="0" FadeOut="0">712</Step>
+   <Step Number="188" FadeIn="0" Hold="0" FadeOut="0">700</Step>
+   <Step Number="189" FadeIn="0" Hold="0" FadeOut="0">703</Step>
+   <Step Number="190" FadeIn="0" Hold="0" FadeOut="0">710</Step>
+   <Step Number="191" FadeIn="0" Hold="0" FadeOut="0">704</Step>
   </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -3595,10 +3775,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="662"/>
+     <Function ID="713"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="229" LowerValue="0" UpperValue="5" MonitorValue="5"/>
+     <Input Universe="0" Channel="229" LowerValue="0" UpperValue="5" MonitorValue="5" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Stop 3" ID="152" Icon="">
      <WindowState Visible="True" X="135" Y="550" Width="60" Height="60"/>
@@ -3749,7 +3929,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="4">523</Function>
      <Function FadeIn="0" FadeOut="0" Duration="4">525</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">662</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">713</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">

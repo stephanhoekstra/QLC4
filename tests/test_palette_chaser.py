@@ -24,19 +24,22 @@ def test_chaser_changes_one_channel_per_step(built):
     root = load(built).getroot()
     named = _by_name(root)
     funcs = {f.get("ID"): f for f in named.values()}
-    ch = named["Palette Primary Step up 1 bar"]
+    ch = named["Palette Primary Random 1 bar"]
     steps = [funcs[s.text] for s in ch.findall(NS + "Step")]
-    assert len(steps) == 16
+    assert len(steps) >= 128
     state = [0] * 8
     order = []
-    for sc in steps:
-        fv = sc.findall(NS + "FixtureVal")
-        assert len(fv) == 1
-        c, v = map(int, fv[0].text.split(","))
-        assert state[c] != v
-        state[c] = v
-        order.append(c)
-    assert order == list(range(8)) * 2
+    for lap in range(2):                     # looping must keep working: flips stay valid on the 2nd lap
+        for sc in steps:
+            fv = sc.findall(NS + "FixtureVal")
+            assert len(fv) == 1
+            c, v = map(int, fv[0].text.split(","))
+            assert state[c] != v
+            state[c] = v
+            order.append(c)
+    assert all(a != b for a, b in zip(order, order[1:])), "same color twice in a row"
+    assert set(order) == set(range(8))
+    assert order[:16] != [k % 8 for k in range(16)], "should not be ascending"
     dial = {f.text.strip(): f.get("Duration") for f in root.iter(NS + "SpeedDial") for f in f.findall(NS + "Function")}
     assert dial[ch.get("ID")] == "8"   # 4 beats = 1 bar per step
 
@@ -54,7 +57,7 @@ def test_pan_button_starts_chaser_and_blinks(built):
     named = _by_name(root)
     b = [b for b in root.iter(NS + "Button")
          if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == PAN][0]
-    assert b.find(NS + "Function").get("ID") == named["Palette Primary Step up 1 bar"].get("ID")
+    assert b.find(NS + "Function").get("ID") == named["Palette Primary Random 1 bar"].get("ID")
     inp = b.find(NS + "Input")
     assert (inp.get("LowerValue"), inp.get("UpperValue"), inp.get("MonitorValue")) == ("0", "5", "5")
 
