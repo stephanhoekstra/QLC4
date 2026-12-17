@@ -146,14 +146,14 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%201.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A539</Command>
+   <Command>stopfunction%3A612</Command>
+   <Command>stopfunction%3A611</Command>
+   <Command>stopfunction%3A610</Command>
+   <Command>stopfunction%3A609</Command>
+   <Command>stopfunction%3A608</Command>
+   <Command>stopfunction%3A607</Command>
+   <Command>stopfunction%3A606</Command>
+   <Command>stopfunction%3A605</Command>
   </Function>
   <Function ID="392" Type="Script" Name="Stop column 2" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -173,19 +173,6 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%204.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A402</Command>
-   <Command>stopfunction%3A611</Command>
-   <Command>stopfunction%3A610</Command>
-   <Command>stopfunction%3A609</Command>
-   <Command>stopfunction%3A608</Command>
-   <Command>stopfunction%3A607</Command>
-   <Command>stopfunction%3A606</Command>
-   <Command>stopfunction%3A605</Command>
-  </Function>
-  <Function ID="395" Type="Script" Name="Stop column 5" Path="APC grid">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%205.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A619</Command>
    <Command>stopfunction%3A618</Command>
    <Command>stopfunction%3A617</Command>
@@ -193,14 +180,13 @@
    <Command>stopfunction%3A615</Command>
    <Command>stopfunction%3A614</Command>
    <Command>stopfunction%3A613</Command>
-   <Command>stopfunction%3A612</Command>
   </Function>
-  <Function ID="396" Type="Script" Name="Stop column 6" Path="APC grid">
+  <Function ID="395" Type="Script" Name="Stop column 5" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
-   <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%206.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A404</Command>
+   <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%205.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
+   <Command>stopfunction%3A627</Command>
    <Command>stopfunction%3A626</Command>
    <Command>stopfunction%3A625</Command>
    <Command>stopfunction%3A624</Command>
@@ -208,6 +194,20 @@
    <Command>stopfunction%3A622</Command>
    <Command>stopfunction%3A621</Command>
    <Command>stopfunction%3A620</Command>
+  </Function>
+  <Function ID="396" Type="Script" Name="Stop column 6" Path="APC grid">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%206.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
+   <Command>stopfunction%3A404</Command>
+   <Command>stopfunction%3A634</Command>
+   <Command>stopfunction%3A633</Command>
+   <Command>stopfunction%3A632</Command>
+   <Command>stopfunction%3A631</Command>
+   <Command>stopfunction%3A630</Command>
+   <Command>stopfunction%3A629</Command>
+   <Command>stopfunction%3A628</Command>
   </Function>
   <Function ID="397" Type="Script" Name="Stop column 7" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -217,25 +217,25 @@
    <Command>stopfunction%3A405</Command>
    <Command>stopfunction%3A413</Command>
    <Command>stopfunction%3A421</Command>
-   <Command>stopfunction%3A631</Command>
-   <Command>stopfunction%3A630</Command>
-   <Command>stopfunction%3A629</Command>
-   <Command>stopfunction%3A628</Command>
-   <Command>stopfunction%3A627</Command>
+   <Command>stopfunction%3A639</Command>
+   <Command>stopfunction%3A638</Command>
+   <Command>stopfunction%3A637</Command>
+   <Command>stopfunction%3A636</Command>
+   <Command>stopfunction%3A635</Command>
   </Function>
   <Function ID="398" Type="Script" Name="Stop column 8" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%208.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A637</Command>
+   <Command>stopfunction%3A645</Command>
    <Command>stopfunction%3A414</Command>
    <Command>stopfunction%3A422</Command>
-   <Command>stopfunction%3A636</Command>
-   <Command>stopfunction%3A635</Command>
-   <Command>stopfunction%3A634</Command>
-   <Command>stopfunction%3A633</Command>
-   <Command>stopfunction%3A632</Command>
+   <Command>stopfunction%3A644</Command>
+   <Command>stopfunction%3A643</Command>
+   <Command>stopfunction%3A642</Command>
+   <Command>stopfunction%3A641</Command>
+   <Command>stopfunction%3A640</Command>
   </Function>
   <Function ID="402" Type="Scene" Name="Empty C4R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -264,606 +264,6 @@
   <Function ID="422" Type="Scene" Name="Empty C8R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="466" Type="Scene" Name="PIX Base Dimmers Full" Path="PIX">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="467" Type="Collection" Name="Start on load" Path="System">
-   <Step Number="0">17</Step>
-   <Step Number="1">466</Step>
-  </Function>
-  <Function ID="468" Type="RGBMatrix" Name="PIX Color Mono" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Plain"/>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-  </Function>
-  <Function ID="499" Type="RGBMatrix" Name="PIX Color Halves 2 beats" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="4"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="500" Type="RGBMatrix" Name="PIX Color Alternating" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="1"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="501" Type="RGBMatrix" Name="PIX Color Per bar 2 beats" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="8"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="502" Type="RGBMatrix" Name="PIX Color Roll 1 beat" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">APC Patterns</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="pattern" Value="Roll"/>
-  </Function>
-  <Function ID="503" Type="RGBMatrix" Name="PIX Color Swap 2 beats" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="16"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="504" Type="RGBMatrix" Name="PIX Color White accent 1 beat" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">APC Patterns</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4294967295</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="pattern" Value="White accent"/>
-  </Function>
-  <Function ID="505" Type="RGBMatrix" Name="PIX Wash Together" Path="PIX/Washes">
-   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Plain"/>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-  </Function>
-  <Function ID="506" Type="RGBMatrix" Name="PIX Wash Independent" Path="PIX/Washes">
-   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="8"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="507" Type="RGBMatrix" Name="PIX Wash Pair fade 4 beats" Path="PIX/Washes">
-   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4283170816</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="16"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="508" Type="RGBMatrix" Name="PIX Wash Breathing 4 beats" Path="PIX/Washes">
-   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4278190080</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>0</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="16"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="509" Type="Scene" Name="PIX Wash Journey #ff0000" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,255,3,0,4,0,8,255,9,0,10,0,14,255,15,0,16,0,20,255,21,0,22,0,26,255,27,0,28,0,32,255,33,0,34,0,38,255,39,0,40,0,44,255,45,0,46,0</FixtureVal>
-   <FixtureVal ID="6">2,255,3,0,4,0,8,255,9,0,10,0,14,255,15,0,16,0,20,255,21,0,22,0,26,255,27,0,28,0,32,255,33,0,34,0,38,255,39,0,40,0,44,255,45,0,46,0</FixtureVal>
-  </Function>
-  <Function ID="510" Type="Scene" Name="PIX Wash Journey #ff6000" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,255,3,96,4,0,8,255,9,96,10,0,14,255,15,96,16,0,20,255,21,96,22,0,26,255,27,96,28,0,32,255,33,96,34,0,38,255,39,96,40,0,44,255,45,96,46,0</FixtureVal>
-   <FixtureVal ID="6">2,255,3,96,4,0,8,255,9,96,10,0,14,255,15,96,16,0,20,255,21,96,22,0,26,255,27,96,28,0,32,255,33,96,34,0,38,255,39,96,40,0,44,255,45,96,46,0</FixtureVal>
-  </Function>
-  <Function ID="511" Type="Scene" Name="PIX Wash Journey #ffc000" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,255,3,192,4,0,8,255,9,192,10,0,14,255,15,192,16,0,20,255,21,192,22,0,26,255,27,192,28,0,32,255,33,192,34,0,38,255,39,192,40,0,44,255,45,192,46,0</FixtureVal>
-   <FixtureVal ID="6">2,255,3,192,4,0,8,255,9,192,10,0,14,255,15,192,16,0,20,255,21,192,22,0,26,255,27,192,28,0,32,255,33,192,34,0,38,255,39,192,40,0,44,255,45,192,46,0</FixtureVal>
-  </Function>
-  <Function ID="512" Type="Scene" Name="PIX Wash Journey #00ff00" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,0,3,255,4,0,8,0,9,255,10,0,14,0,15,255,16,0,20,0,21,255,22,0,26,0,27,255,28,0,32,0,33,255,34,0,38,0,39,255,40,0,44,0,45,255,46,0</FixtureVal>
-   <FixtureVal ID="6">2,0,3,255,4,0,8,0,9,255,10,0,14,0,15,255,16,0,20,0,21,255,22,0,26,0,27,255,28,0,32,0,33,255,34,0,38,0,39,255,40,0,44,0,45,255,46,0</FixtureVal>
-  </Function>
-  <Function ID="513" Type="Scene" Name="PIX Wash Journey #00ffff" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,0,3,255,4,255,8,0,9,255,10,255,14,0,15,255,16,255,20,0,21,255,22,255,26,0,27,255,28,255,32,0,33,255,34,255,38,0,39,255,40,255,44,0,45,255,46,255</FixtureVal>
-   <FixtureVal ID="6">2,0,3,255,4,255,8,0,9,255,10,255,14,0,15,255,16,255,20,0,21,255,22,255,26,0,27,255,28,255,32,0,33,255,34,255,38,0,39,255,40,255,44,0,45,255,46,255</FixtureVal>
-  </Function>
-  <Function ID="514" Type="Scene" Name="PIX Wash Journey #0000ff" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,0,3,0,4,255,8,0,9,0,10,255,14,0,15,0,16,255,20,0,21,0,22,255,26,0,27,0,28,255,32,0,33,0,34,255,38,0,39,0,40,255,44,0,45,0,46,255</FixtureVal>
-   <FixtureVal ID="6">2,0,3,0,4,255,8,0,9,0,10,255,14,0,15,0,16,255,20,0,21,0,22,255,26,0,27,0,28,255,32,0,33,0,34,255,38,0,39,0,40,255,44,0,45,0,46,255</FixtureVal>
-  </Function>
-  <Function ID="515" Type="Scene" Name="PIX Wash Journey #8000ff" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,128,3,0,4,255,8,128,9,0,10,255,14,128,15,0,16,255,20,128,21,0,22,255,26,128,27,0,28,255,32,128,33,0,34,255,38,128,39,0,40,255,44,128,45,0,46,255</FixtureVal>
-   <FixtureVal ID="6">2,128,3,0,4,255,8,128,9,0,10,255,14,128,15,0,16,255,20,128,21,0,22,255,26,128,27,0,28,255,32,128,33,0,34,255,38,128,39,0,40,255,44,128,45,0,46,255</FixtureVal>
-  </Function>
-  <Function ID="516" Type="Scene" Name="PIX Wash Journey #ff00ff" Path="PIX/Washes/Journey">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">2,255,3,0,4,255,8,255,9,0,10,255,14,255,15,0,16,255,20,255,21,0,22,255,26,255,27,0,28,255,32,255,33,0,34,255,38,255,39,0,40,255,44,255,45,0,46,255</FixtureVal>
-   <FixtureVal ID="6">2,255,3,0,4,255,8,255,9,0,10,255,14,255,15,0,16,255,20,255,21,0,22,255,26,255,27,0,28,255,32,255,33,0,34,255,38,255,39,0,40,255,44,255,45,0,46,255</FixtureVal>
-  </Function>
-  <Function ID="517" Type="Chaser" Name="PIX Wash Journey Free" Path="PIX/Washes">
-   <Speed FadeIn="6000" FadeOut="0" Duration="8000"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">509</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">510</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">511</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">512</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">513</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">514</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">515</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">516</Step>
-  </Function>
-  <Function ID="471" Type="Scene" Name="PIX Shape Half swap 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="472" Type="Sequence" Name="PIX Shape Half swap 1 beat" Path="PIX/Shapes" BoundScene="471">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,0,30,0,36,0,42,0:6:0,255,6,255,12,255,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,255,36,255,42,255:6:0,0,6,0,12,0,18,0,24,255,30,255,36,255,42,255</Step>
-  </Function>
-  <Function ID="473" Type="Scene" Name="PIX Shape Bar swap 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="474" Type="Sequence" Name="PIX Shape Bar swap 1 beat" Path="PIX/Shapes" BoundScene="473">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
-  </Function>
-  <Function ID="475" Type="Scene" Name="PIX Shape Outside-in 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="476" Type="Sequence" Name="PIX Shape Outside-in 1 beat" Path="PIX/Shapes" BoundScene="475">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,255,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="477" Type="Scene" Name="PIX Shape Build-up 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="478" Type="Sequence" Name="PIX Shape Build-up 1 beat" Path="PIX/Shapes" BoundScene="477">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,0,18,0,24,0,30,0,36,255,42,255:6:0,255,6,255,12,0,18,0,24,0,30,0,36,255,42,255</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,0,24,0,30,255,36,255,42,255:6:0,255,6,255,12,255,18,0,24,0,30,255,36,255,42,255</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
-  </Function>
-  <Function ID="479" Type="Scene" Name="PIX Shape Odd-even 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="480" Type="Sequence" Name="PIX Shape Odd-even 1 beat" Path="PIX/Shapes" BoundScene="479">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,255,18,0,24,255,30,0,36,255,42,0:6:0,255,6,0,12,255,18,0,24,255,30,0,36,255,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,255,24,0,30,255,36,0,42,255:6:0,0,6,255,12,0,18,255,24,0,30,255,36,0,42,255</Step>
-  </Function>
-  <Function ID="469" Type="Scene" Name="PIX Shape Full flash 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="470" Type="Sequence" Name="PIX Shape Full flash 1 beat" Path="PIX/Shapes" BoundScene="469">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="481" Type="Scene" Name="PIX Shape Sparkle 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="482" Type="Sequence" Name="PIX Shape Sparkle 1 beat" Path="PIX/Shapes" BoundScene="481">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,255,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,255,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,255</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,255,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,255,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="483" Type="Scene" Name="PIX Run Each bar rightward Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="484" Type="Sequence" Name="PIX Run Each bar rightward Half beat" Path="PIX/Runs" BoundScene="483">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-  </Function>
-  <Function ID="485" Type="Scene" Name="PIX Run Each bar leftward Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="486" Type="Sequence" Name="PIX Run Each bar leftward Half beat" Path="PIX/Runs" BoundScene="485">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="487" Type="Scene" Name="PIX Run A to B Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="488" Type="Sequence" Name="PIX Run A to B Half beat" Path="PIX/Runs" BoundScene="487">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-  </Function>
-  <Function ID="489" Type="Scene" Name="PIX Run B to A Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="490" Type="Sequence" Name="PIX Run B to A Half beat" Path="PIX/Runs" BoundScene="489">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="491" Type="Scene" Name="PIX Run Mirror in Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="492" Type="Sequence" Name="PIX Run Mirror in Half beat" Path="PIX/Runs" BoundScene="491">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="493" Type="Scene" Name="PIX Run Mirror out Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="494" Type="Sequence" Name="PIX Run Mirror out Half beat" Path="PIX/Runs" BoundScene="493">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-  </Function>
-  <Function ID="495" Type="Scene" Name="PIX Run Bounce Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="496" Type="Sequence" Name="PIX Run Bounce Half beat" Path="PIX/Runs" BoundScene="495">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
-   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
-   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
-   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
-   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="497" Type="Scene" Name="PIX Run Comet bounce Half beat (scene)" Path="PIX/Runs" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
-  </Function>
-  <Function ID="498" Type="Sequence" Name="PIX Run Comet bounce Half beat" Path="PIX/Runs" BoundScene="497">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,128,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,51,6,128,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,51,12,128,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,51,18,128,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,51,24,128,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,51,30,128,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,51,36,128,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,51,42,128:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,51:6:0,128,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,51,6,128,12,255,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,51,12,128,18,255,24,0,30,0,36,0,42,0</Step>
-   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,51,18,128,24,255,30,0,36,0,42,0</Step>
-   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,51,24,128,30,255,36,0,42,0</Step>
-   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,51,30,128,36,255,42,0</Step>
-   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,51,36,128,42,255</Step>
-   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,128</Step>
-   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,128,42,51</Step>
-   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,128,36,51,42,0</Step>
-   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,128,30,51,36,0,42,0</Step>
-   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,128,24,51,30,0,36,0,42,0</Step>
-   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,128,18,51,24,0,30,0,36,0,42,0</Step>
-   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,128,12,51,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,128,6,51,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,128:6:0,51,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,128,42,51:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,128,36,51,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,128,30,51,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,128,24,51,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,128,18,51,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
-  </Function>
-  <Function ID="518" Type="Scene" Name="Discospot On White" Path="Discospot">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255</FixtureVal>
-  </Function>
-  <Function ID="519" Type="Scene" Name="Discospot On Palette color (dimmer)" Path="Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255</FixtureVal>
-  </Function>
-  <Function ID="520" Type="RGBMatrix" Name="Discospot On Palette color (color)" Path="Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Plain"/>
-   <Color Index="0">4294901760</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>1</FixtureGroup>
-  </Function>
-  <Function ID="521" Type="Collection" Name="Discospot On Palette color" Path="Discospot">
-   <Step Number="0">520</Step>
-   <Step Number="1">519</Step>
-  </Function>
-  <Function ID="522" Type="Scene" Name="Discospot Flash White Half beat (scene)" Path="Discospot/Parts" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255</FixtureVal>
-  </Function>
-  <Function ID="523" Type="Sequence" Name="Discospot Flash White Half beat" Path="Discospot" BoundScene="522">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="2">0:0,255,4,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="2">0:0,0,4,0</Step>
-  </Function>
-  <Function ID="524" Type="Scene" Name="Discospot Flash Palette color Half beat (dimmer) (scene)" Path="Discospot/Parts" Hidden="True">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255</FixtureVal>
-  </Function>
-  <Function ID="525" Type="Sequence" Name="Discospot Flash Palette color Half beat (dimmer)" Path="Discospot/Parts" BoundScene="524">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="1">0:0,255</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="1">0:0,0</Step>
-  </Function>
-  <Function ID="526" Type="RGBMatrix" Name="Discospot Flash Palette color Half beat (color)" Path="Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Plain"/>
-   <Color Index="0">4294901760</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>1</FixtureGroup>
-  </Function>
-  <Function ID="527" Type="Collection" Name="Discospot Flash Palette color Half beat" Path="Discospot">
-   <Step Number="0">526</Step>
-   <Step Number="1">525</Step>
-  </Function>
-  <Function ID="528" Type="Scene" Name="Discospot Flash White-palette Half beat (dimmer)" Path="Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255</FixtureVal>
-  </Function>
-  <Function ID="529" Type="RGBMatrix" Name="Discospot Flash White-palette Half beat (color)" Path="Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
-   <Direction>Forward</Direction>
-   <RunOrder>Loop</RunOrder>
-   <Algorithm Type="Script">Alternate</Algorithm>
-   <Color Index="0">4294901760</Color>
-   <Color Index="1">4294967295</Color>
-   <ControlMode>RGB</ControlMode>
-   <FixtureGroup>1</FixtureGroup>
-   <Property Name="orientation" Value="Horizontal"/>
-   <Property Name="align" Value="Left"/>
-   <Property Name="blockSize" Value="1"/>
-   <Property Name="offset" Value="0"/>
-  </Function>
-  <Function ID="530" Type="Collection" Name="Discospot Flash White-palette Half beat" Path="Discospot">
-   <Step Number="0">529</Step>
-   <Step Number="1">528</Step>
-  </Function>
-  <Function ID="531" Type="Scene" Name="Discospot Hardware strobe White" Path="Discospot">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
   <Function ID="532" Type="Scene" Name="PIX Dark" Path="PIX">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -2247,135 +1647,767 @@
    <Command>stopfunction%3A602</Command>
    <Command>jump%3Aloop</Command>
   </Function>
-  <Function ID="605" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
+  <Function ID="466" Type="Scene" Name="PIX Base Dimmers Full" Path="PIX">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="467" Type="Collection" Name="Start on load" Path="System">
+   <Step Number="0">17</Step>
+   <Step Number="1">466</Step>
+  </Function>
+  <Function ID="468" Type="RGBMatrix" Name="PIX Color Mono" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="499" Type="RGBMatrix" Name="PIX Color Halves 2 beats" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="4"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="500" Type="RGBMatrix" Name="PIX Color Alternating" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="1"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="501" Type="RGBMatrix" Name="PIX Color Per bar 2 beats" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="8"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="502" Type="RGBMatrix" Name="PIX Color Roll 1 beat" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">APC Patterns</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="pattern" Value="Roll"/>
+  </Function>
+  <Function ID="503" Type="RGBMatrix" Name="PIX Color Swap 2 beats" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="16"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="504" Type="RGBMatrix" Name="PIX Color White accent 1 beat" Path="PIX/Colors">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">APC Patterns</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4294967295</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="pattern" Value="White accent"/>
+  </Function>
+  <Function ID="505" Type="RGBMatrix" Name="PIX Wash Together" Path="PIX/Washes">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="506" Type="RGBMatrix" Name="PIX Wash Independent" Path="PIX/Washes">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="8"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="507" Type="RGBMatrix" Name="PIX Wash Pair fade 4 beats" Path="PIX/Washes">
+   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4283170816</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="16"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="508" Type="RGBMatrix" Name="PIX Wash Breathing 4 beats" Path="PIX/Washes">
+   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4278190080</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="16"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="509" Type="Scene" Name="PIX Wash Journey #ff0000" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,0,4,0,8,255,9,0,10,0,14,255,15,0,16,0,20,255,21,0,22,0,26,255,27,0,28,0,32,255,33,0,34,0,38,255,39,0,40,0,44,255,45,0,46,0</FixtureVal>
+   <FixtureVal ID="6">2,255,3,0,4,0,8,255,9,0,10,0,14,255,15,0,16,0,20,255,21,0,22,0,26,255,27,0,28,0,32,255,33,0,34,0,38,255,39,0,40,0,44,255,45,0,46,0</FixtureVal>
+  </Function>
+  <Function ID="510" Type="Scene" Name="PIX Wash Journey #ff6000" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,96,4,0,8,255,9,96,10,0,14,255,15,96,16,0,20,255,21,96,22,0,26,255,27,96,28,0,32,255,33,96,34,0,38,255,39,96,40,0,44,255,45,96,46,0</FixtureVal>
+   <FixtureVal ID="6">2,255,3,96,4,0,8,255,9,96,10,0,14,255,15,96,16,0,20,255,21,96,22,0,26,255,27,96,28,0,32,255,33,96,34,0,38,255,39,96,40,0,44,255,45,96,46,0</FixtureVal>
+  </Function>
+  <Function ID="511" Type="Scene" Name="PIX Wash Journey #ffc000" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,192,4,0,8,255,9,192,10,0,14,255,15,192,16,0,20,255,21,192,22,0,26,255,27,192,28,0,32,255,33,192,34,0,38,255,39,192,40,0,44,255,45,192,46,0</FixtureVal>
+   <FixtureVal ID="6">2,255,3,192,4,0,8,255,9,192,10,0,14,255,15,192,16,0,20,255,21,192,22,0,26,255,27,192,28,0,32,255,33,192,34,0,38,255,39,192,40,0,44,255,45,192,46,0</FixtureVal>
+  </Function>
+  <Function ID="512" Type="Scene" Name="PIX Wash Journey #00ff00" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,255,4,0,8,0,9,255,10,0,14,0,15,255,16,0,20,0,21,255,22,0,26,0,27,255,28,0,32,0,33,255,34,0,38,0,39,255,40,0,44,0,45,255,46,0</FixtureVal>
+   <FixtureVal ID="6">2,0,3,255,4,0,8,0,9,255,10,0,14,0,15,255,16,0,20,0,21,255,22,0,26,0,27,255,28,0,32,0,33,255,34,0,38,0,39,255,40,0,44,0,45,255,46,0</FixtureVal>
+  </Function>
+  <Function ID="513" Type="Scene" Name="PIX Wash Journey #00ffff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,255,4,255,8,0,9,255,10,255,14,0,15,255,16,255,20,0,21,255,22,255,26,0,27,255,28,255,32,0,33,255,34,255,38,0,39,255,40,255,44,0,45,255,46,255</FixtureVal>
+   <FixtureVal ID="6">2,0,3,255,4,255,8,0,9,255,10,255,14,0,15,255,16,255,20,0,21,255,22,255,26,0,27,255,28,255,32,0,33,255,34,255,38,0,39,255,40,255,44,0,45,255,46,255</FixtureVal>
+  </Function>
+  <Function ID="514" Type="Scene" Name="PIX Wash Journey #0000ff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,0,4,255,8,0,9,0,10,255,14,0,15,0,16,255,20,0,21,0,22,255,26,0,27,0,28,255,32,0,33,0,34,255,38,0,39,0,40,255,44,0,45,0,46,255</FixtureVal>
+   <FixtureVal ID="6">2,0,3,0,4,255,8,0,9,0,10,255,14,0,15,0,16,255,20,0,21,0,22,255,26,0,27,0,28,255,32,0,33,0,34,255,38,0,39,0,40,255,44,0,45,0,46,255</FixtureVal>
+  </Function>
+  <Function ID="515" Type="Scene" Name="PIX Wash Journey #8000ff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,128,3,0,4,255,8,128,9,0,10,255,14,128,15,0,16,255,20,128,21,0,22,255,26,128,27,0,28,255,32,128,33,0,34,255,38,128,39,0,40,255,44,128,45,0,46,255</FixtureVal>
+   <FixtureVal ID="6">2,128,3,0,4,255,8,128,9,0,10,255,14,128,15,0,16,255,20,128,21,0,22,255,26,128,27,0,28,255,32,128,33,0,34,255,38,128,39,0,40,255,44,128,45,0,46,255</FixtureVal>
+  </Function>
+  <Function ID="516" Type="Scene" Name="PIX Wash Journey #ff00ff" Path="PIX/Washes/Journey">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,255,3,0,4,255,8,255,9,0,10,255,14,255,15,0,16,255,20,255,21,0,22,255,26,255,27,0,28,255,32,255,33,0,34,255,38,255,39,0,40,255,44,255,45,0,46,255</FixtureVal>
+   <FixtureVal ID="6">2,255,3,0,4,255,8,255,9,0,10,255,14,255,15,0,16,255,20,255,21,0,22,255,26,255,27,0,28,255,32,255,33,0,34,255,38,255,39,0,40,255,44,255,45,0,46,255</FixtureVal>
+  </Function>
+  <Function ID="517" Type="Chaser" Name="PIX Wash Journey Free" Path="PIX/Washes">
+   <Speed FadeIn="6000" FadeOut="0" Duration="8000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">509</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">510</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">511</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">512</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">513</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">514</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">515</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">516</Step>
+  </Function>
+  <Function ID="471" Type="Scene" Name="PIX Shape Half swap 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="472" Type="Sequence" Name="PIX Shape Half swap 1 beat" Path="PIX/Shapes" BoundScene="471">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,0,30,0,36,0,42,0:6:0,255,6,255,12,255,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,255,36,255,42,255:6:0,0,6,0,12,0,18,0,24,255,30,255,36,255,42,255</Step>
+  </Function>
+  <Function ID="473" Type="Scene" Name="PIX Shape Bar swap 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="474" Type="Sequence" Name="PIX Shape Bar swap 1 beat" Path="PIX/Shapes" BoundScene="473">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+  </Function>
+  <Function ID="475" Type="Scene" Name="PIX Shape Outside-in 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="476" Type="Sequence" Name="PIX Shape Outside-in 1 beat" Path="PIX/Shapes" BoundScene="475">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,255,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="477" Type="Scene" Name="PIX Shape Build-up 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="478" Type="Sequence" Name="PIX Shape Build-up 1 beat" Path="PIX/Shapes" BoundScene="477">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,0,18,0,24,0,30,0,36,255,42,255:6:0,255,6,255,12,0,18,0,24,0,30,0,36,255,42,255</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,0,24,0,30,255,36,255,42,255:6:0,255,6,255,12,255,18,0,24,0,30,255,36,255,42,255</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+  </Function>
+  <Function ID="479" Type="Scene" Name="PIX Shape Odd-even 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="480" Type="Sequence" Name="PIX Shape Odd-even 1 beat" Path="PIX/Shapes" BoundScene="479">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,255,18,0,24,255,30,0,36,255,42,0:6:0,255,6,0,12,255,18,0,24,255,30,0,36,255,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,255,24,0,30,255,36,0,42,255:6:0,0,6,255,12,0,18,255,24,0,30,255,36,0,42,255</Step>
+  </Function>
+  <Function ID="469" Type="Scene" Name="PIX Shape Full flash 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="470" Type="Sequence" Name="PIX Shape Full flash 1 beat" Path="PIX/Shapes" BoundScene="469">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255:6:0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="481" Type="Scene" Name="PIX Shape Sparkle 1 beat (scene)" Path="PIX/Shapes" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="482" Type="Sequence" Name="PIX Shape Sparkle 1 beat" Path="PIX/Shapes" BoundScene="481">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,255,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,255,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,255</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,255,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,255,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="483" Type="Scene" Name="PIX Run Each bar rightward Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="484" Type="Sequence" Name="PIX Run Each bar rightward Half beat" Path="PIX/Runs" BoundScene="483">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+  </Function>
+  <Function ID="485" Type="Scene" Name="PIX Run Each bar leftward Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="486" Type="Sequence" Name="PIX Run Each bar leftward Half beat" Path="PIX/Runs" BoundScene="485">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="487" Type="Scene" Name="PIX Run A to B Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="488" Type="Sequence" Name="PIX Run A to B Half beat" Path="PIX/Runs" BoundScene="487">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+  </Function>
+  <Function ID="489" Type="Scene" Name="PIX Run B to A Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="490" Type="Sequence" Name="PIX Run B to A Half beat" Path="PIX/Runs" BoundScene="489">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="491" Type="Scene" Name="PIX Run Mirror in Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="492" Type="Sequence" Name="PIX Run Mirror in Half beat" Path="PIX/Runs" BoundScene="491">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="493" Type="Scene" Name="PIX Run Mirror out Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="494" Type="Sequence" Name="PIX Run Mirror out Half beat" Path="PIX/Runs" BoundScene="493">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+  </Function>
+  <Function ID="495" Type="Scene" Name="PIX Run Bounce Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="496" Type="Sequence" Name="PIX Run Bounce Half beat" Path="PIX/Runs" BoundScene="495">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="497" Type="Scene" Name="PIX Run Comet bounce Half beat (scene)" Path="PIX/Runs" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="498" Type="Sequence" Name="PIX Run Comet bounce Half beat" Path="PIX/Runs" BoundScene="497">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,128,6,255,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,51,6,128,12,255,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,51,12,128,18,255,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,51,18,128,24,255,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,51,24,128,30,255,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,51,30,128,36,255,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,51,36,128,42,255:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,51,42,128:6:0,255,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,51:6:0,128,6,255,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,51,6,128,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,51,12,128,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,51,18,128,24,255,30,0,36,0,42,0</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,51,24,128,30,255,36,0,42,0</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,51,30,128,36,255,42,0</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,51,36,128,42,255</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,128</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,128,42,51</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,128,36,51,42,0</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,128,30,51,36,0,42,0</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,128,24,51,30,0,36,0,42,0</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,128,18,51,24,0,30,0,36,0,42,0</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,128,12,51,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,128,6,51,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,128:6:0,51,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,128,42,51:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,128,36,51,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,128,30,51,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,128,24,51,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,128,18,51,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="518" Type="Scene" Name="Discospot On White" Path="Discospot">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255</FixtureVal>
+  </Function>
+  <Function ID="519" Type="Scene" Name="Discospot On Palette color (dimmer)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="520" Type="RGBMatrix" Name="Discospot On Palette color (color)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="521" Type="Collection" Name="Discospot On Palette color" Path="Discospot">
+   <Step Number="0">520</Step>
+   <Step Number="1">519</Step>
+  </Function>
+  <Function ID="522" Type="Scene" Name="Discospot Flash White Half beat (scene)" Path="Discospot/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255</FixtureVal>
+  </Function>
+  <Function ID="523" Type="Sequence" Name="Discospot Flash White Half beat" Path="Discospot" BoundScene="522">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="2">0:0,255,4,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="2">0:0,0,4,0</Step>
+  </Function>
+  <Function ID="524" Type="Scene" Name="Discospot Flash Palette color Half beat (dimmer) (scene)" Path="Discospot/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="525" Type="Sequence" Name="Discospot Flash Palette color Half beat (dimmer)" Path="Discospot/Parts" BoundScene="524">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="1">0:0,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="1">0:0,0</Step>
+  </Function>
+  <Function ID="526" Type="RGBMatrix" Name="Discospot Flash Palette color Half beat (color)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+  </Function>
+  <Function ID="527" Type="Collection" Name="Discospot Flash Palette color Half beat" Path="Discospot">
+   <Step Number="0">526</Step>
+   <Step Number="1">525</Step>
+  </Function>
+  <Function ID="528" Type="Scene" Name="Discospot Flash White-palette Half beat (dimmer)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255</FixtureVal>
+  </Function>
+  <Function ID="529" Type="RGBMatrix" Name="Discospot Flash White-palette Half beat (color)" Path="Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Alternate</Algorithm>
+   <Color Index="0">4294901760</Color>
+   <Color Index="1">4294967295</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>1</FixtureGroup>
+   <Property Name="orientation" Value="Horizontal"/>
+   <Property Name="align" Value="Left"/>
+   <Property Name="blockSize" Value="1"/>
+   <Property Name="offset" Value="0"/>
+  </Function>
+  <Function ID="530" Type="Collection" Name="Discospot Flash White-palette Half beat" Path="Discospot">
+   <Step Number="0">529</Step>
+   <Step Number="1">528</Step>
+  </Function>
+  <Function ID="531" Type="Scene" Name="Discospot Hardware strobe White" Path="Discospot">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
+  </Function>
+  <Function ID="605" Type="Scene" Name="Empty C1R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="606" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
+  <Function ID="606" Type="Scene" Name="Empty C1R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="607" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
+  <Function ID="607" Type="Scene" Name="Empty C1R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="608" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
+  <Function ID="608" Type="Scene" Name="Empty C1R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="609" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
+  <Function ID="609" Type="Scene" Name="Empty C1R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="610" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
+  <Function ID="610" Type="Scene" Name="Empty C1R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="611" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
+  <Function ID="611" Type="Scene" Name="Empty C1R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="612" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
+  <Function ID="612" Type="Scene" Name="Empty C1R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="613" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
+  <Function ID="613" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="614" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
+  <Function ID="614" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="615" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
+  <Function ID="615" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="616" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
+  <Function ID="616" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="617" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
+  <Function ID="617" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="618" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
+  <Function ID="618" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="619" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
+  <Function ID="619" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="620" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
+  <Function ID="620" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="621" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
+  <Function ID="621" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="622" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
+  <Function ID="622" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="623" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
+  <Function ID="623" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="624" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
+  <Function ID="624" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="625" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
+  <Function ID="625" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="626" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
+  <Function ID="626" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="627" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
+  <Function ID="627" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="628" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
+  <Function ID="628" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="629" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
+  <Function ID="629" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="630" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
+  <Function ID="630" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="631" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
+  <Function ID="631" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="632" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
+  <Function ID="632" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="633" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
+  <Function ID="633" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="634" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
+  <Function ID="634" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="635" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
+  <Function ID="635" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="636" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
+  <Function ID="636" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="637" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
+  <Function ID="637" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="638" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="639" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="640" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="641" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="642" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="643" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="644" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="645" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -2568,10 +2600,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="546"/>
+     <Function ID="612"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="184" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="184" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Magenta" ID="87" Icon="">
      <WindowState Visible="True" X="70" Y="30" Width="60" Height="60"/>
@@ -2622,7 +2654,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="619"/>
+     <Function ID="627"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="188" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2664,7 +2696,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="637"/>
+     <Function ID="645"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="191" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2678,10 +2710,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="545"/>
+     <Function ID="611"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="176" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="176" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Purple" ID="95" Icon="">
      <WindowState Visible="True" X="70" Y="95" Width="60" Height="60"/>
@@ -2718,7 +2750,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="611"/>
+     <Function ID="619"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="179" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2732,7 +2764,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="618"/>
+     <Function ID="626"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="180" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2746,7 +2778,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="626"/>
+     <Function ID="634"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="181" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2788,10 +2820,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="544"/>
+     <Function ID="610"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="168" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="168" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Blue" ID="103" Icon="">
      <WindowState Visible="True" X="70" Y="160" Width="60" Height="60"/>
@@ -2828,7 +2860,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="610"/>
+     <Function ID="618"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="171" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2842,7 +2874,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="617"/>
+     <Function ID="625"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="172" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2856,7 +2888,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="625"/>
+     <Function ID="633"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="173" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2898,10 +2930,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="543"/>
+     <Function ID="609"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="160" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="160" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Cyan" ID="111" Icon="">
      <WindowState Visible="True" X="70" Y="225" Width="60" Height="60"/>
@@ -2938,7 +2970,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="609"/>
+     <Function ID="617"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="163" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2952,7 +2984,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="616"/>
+     <Function ID="624"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="164" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2966,7 +2998,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="624"/>
+     <Function ID="632"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="165" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2980,7 +3012,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="631"/>
+     <Function ID="639"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="166" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2994,7 +3026,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="636"/>
+     <Function ID="644"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="167" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3008,10 +3040,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="542"/>
+     <Function ID="608"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="152" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="152" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Green" ID="119" Icon="">
      <WindowState Visible="True" X="70" Y="290" Width="60" Height="60"/>
@@ -3048,7 +3080,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="608"/>
+     <Function ID="616"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="155" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3062,7 +3094,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="615"/>
+     <Function ID="623"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="156" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3076,7 +3108,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="623"/>
+     <Function ID="631"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="157" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3090,7 +3122,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="630"/>
+     <Function ID="638"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="158" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3104,7 +3136,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="635"/>
+     <Function ID="643"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="159" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3118,10 +3150,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="541"/>
+     <Function ID="607"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="144" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="144" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Yellow" ID="127" Icon="">
      <WindowState Visible="True" X="70" Y="355" Width="60" Height="60"/>
@@ -3158,7 +3190,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="607"/>
+     <Function ID="615"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="147" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3172,7 +3204,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="614"/>
+     <Function ID="622"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="148" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3186,7 +3218,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="622"/>
+     <Function ID="630"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="149" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3200,7 +3232,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="629"/>
+     <Function ID="637"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="150" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3214,7 +3246,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="634"/>
+     <Function ID="642"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="151" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3228,10 +3260,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="540"/>
+     <Function ID="606"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="136" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="136" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Orange" ID="135" Icon="">
      <WindowState Visible="True" X="70" Y="420" Width="60" Height="60"/>
@@ -3268,7 +3300,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="606"/>
+     <Function ID="614"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="139" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3282,7 +3314,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="613"/>
+     <Function ID="621"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="140" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3296,7 +3328,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="621"/>
+     <Function ID="629"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="141" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3310,7 +3342,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="628"/>
+     <Function ID="636"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="142" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3324,7 +3356,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="633"/>
+     <Function ID="641"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="143" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3338,10 +3370,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="539"/>
+     <Function ID="605"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="128" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
+     <Input Universe="0" Channel="128" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
     <Button Caption="Palette Red" ID="143" Icon="">
      <WindowState Visible="True" X="70" Y="485" Width="60" Height="60"/>
@@ -3378,7 +3410,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="605"/>
+     <Function ID="613"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="131" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3392,7 +3424,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="612"/>
+     <Function ID="620"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="132" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3406,7 +3438,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="620"/>
+     <Function ID="628"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="133" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3420,7 +3452,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="627"/>
+     <Function ID="635"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="134" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3434,7 +3466,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="632"/>
+     <Function ID="640"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="135" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3585,6 +3617,12 @@
      </Tap>
      <Time>500</Time>
      <Function FadeIn="0" FadeOut="0" Duration="6">17</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">534</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">536</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">537</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">538</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">603</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">604</Function>
      <Function FadeIn="0" FadeOut="0" Duration="7">499</Function>
      <Function FadeIn="0" FadeOut="0" Duration="7">501</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">502</Function>
@@ -3610,12 +3648,6 @@
      <Function FadeIn="0" FadeOut="0" Duration="4">523</Function>
      <Function FadeIn="0" FadeOut="0" Duration="4">525</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">534</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">536</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">537</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">538</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">603</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">604</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
