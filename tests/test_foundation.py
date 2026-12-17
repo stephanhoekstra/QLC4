@@ -84,14 +84,14 @@ def test_workspace_checks_clean(built):
     assert check_workspace.check(built) == []
 
 
-def test_palette_active_blinks_idle_dark(built):
-    """Active pads blink (Stephan 2026-12-16). QLC+ sends Animation preset feedback with the Upper params in
-    both states, so the idle value must be 0 (dark) or the idle pads would blink too."""
+def test_palette_idle_dim_selected_bright(built):
+    """Stephan 2026-12-17: palette pads dim when off, bright and steady when selected. QLC+ sends preset
+    feedback with the Upper params in both states, so 'dim' is the darkest table shade (+4) at full brightness."""
     vc = _root(built).find(NS + "VirtualConsole")
     for c in vc.iter(NS + "Control"):
         inp = c.find(NS + "Input")
-        assert inp.get("LowerValue") == "0"
-        assert inp.get("UpperParams") == "14"
+        assert int(inp.get("LowerValue")) == int(inp.get("UpperValue")) + 4
+        assert inp.get("UpperParams") == "6"
 
 
 def test_active_pads_blink(built):
