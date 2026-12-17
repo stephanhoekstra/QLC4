@@ -76,13 +76,13 @@
   <Fixture>
   <Manufacturer>Generic</Manufacturer>
   <Model>Generic</Model>
-  <Mode>8 Channel</Mode>
+  <Mode>16 Channel</Mode>
   <ID>8</ID>
   <Name>Palette driver</Name>
   <Universe>1</Universe>
   <Address>0</Address>
-  <Channels>8</Channels>
-  <ForcedLTP>0,1,2,3,4,5,6,7</ForcedLTP>
+  <Channels>16</Channels>
+  <ForcedLTP>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15</ForcedLTP>
  </Fixture>
   <FixtureGroup ID="0">
   <Name>PIX bars</Name>
@@ -188,27 +188,27 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%204.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A402</Command>
-   <Command>stopfunction%3A669</Command>
-   <Command>stopfunction%3A668</Command>
-   <Command>stopfunction%3A667</Command>
-   <Command>stopfunction%3A666</Command>
-   <Command>stopfunction%3A665</Command>
-   <Command>stopfunction%3A664</Command>
-   <Command>stopfunction%3A663</Command>
+   <Command>stopfunction%3A720</Command>
+   <Command>stopfunction%3A719</Command>
+   <Command>stopfunction%3A718</Command>
+   <Command>stopfunction%3A717</Command>
+   <Command>stopfunction%3A716</Command>
+   <Command>stopfunction%3A715</Command>
+   <Command>stopfunction%3A714</Command>
   </Function>
   <Function ID="395" Type="Script" Name="Stop column 5" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%205.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A677</Command>
-   <Command>stopfunction%3A676</Command>
-   <Command>stopfunction%3A675</Command>
-   <Command>stopfunction%3A674</Command>
-   <Command>stopfunction%3A673</Command>
-   <Command>stopfunction%3A672</Command>
-   <Command>stopfunction%3A671</Command>
-   <Command>stopfunction%3A670</Command>
+   <Command>stopfunction%3A728</Command>
+   <Command>stopfunction%3A727</Command>
+   <Command>stopfunction%3A726</Command>
+   <Command>stopfunction%3A725</Command>
+   <Command>stopfunction%3A724</Command>
+   <Command>stopfunction%3A723</Command>
+   <Command>stopfunction%3A722</Command>
+   <Command>stopfunction%3A721</Command>
   </Function>
   <Function ID="396" Type="Script" Name="Stop column 6" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -216,13 +216,13 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%206.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A404</Command>
-   <Command>stopfunction%3A684</Command>
-   <Command>stopfunction%3A683</Command>
-   <Command>stopfunction%3A682</Command>
-   <Command>stopfunction%3A681</Command>
-   <Command>stopfunction%3A680</Command>
-   <Command>stopfunction%3A679</Command>
-   <Command>stopfunction%3A678</Command>
+   <Command>stopfunction%3A735</Command>
+   <Command>stopfunction%3A734</Command>
+   <Command>stopfunction%3A733</Command>
+   <Command>stopfunction%3A732</Command>
+   <Command>stopfunction%3A731</Command>
+   <Command>stopfunction%3A730</Command>
+   <Command>stopfunction%3A729</Command>
   </Function>
   <Function ID="397" Type="Script" Name="Stop column 7" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -232,25 +232,25 @@
    <Command>stopfunction%3A405</Command>
    <Command>stopfunction%3A413</Command>
    <Command>stopfunction%3A421</Command>
-   <Command>stopfunction%3A689</Command>
-   <Command>stopfunction%3A688</Command>
-   <Command>stopfunction%3A687</Command>
-   <Command>stopfunction%3A686</Command>
-   <Command>stopfunction%3A685</Command>
+   <Command>stopfunction%3A740</Command>
+   <Command>stopfunction%3A739</Command>
+   <Command>stopfunction%3A738</Command>
+   <Command>stopfunction%3A737</Command>
+   <Command>stopfunction%3A736</Command>
   </Function>
   <Function ID="398" Type="Script" Name="Stop column 8" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%208.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A695</Command>
+   <Command>stopfunction%3A746</Command>
    <Command>stopfunction%3A414</Command>
    <Command>stopfunction%3A422</Command>
-   <Command>stopfunction%3A694</Command>
-   <Command>stopfunction%3A693</Command>
-   <Command>stopfunction%3A692</Command>
-   <Command>stopfunction%3A691</Command>
-   <Command>stopfunction%3A690</Command>
+   <Command>stopfunction%3A745</Command>
+   <Command>stopfunction%3A744</Command>
+   <Command>stopfunction%3A743</Command>
+   <Command>stopfunction%3A742</Command>
+   <Command>stopfunction%3A741</Command>
   </Function>
   <Function ID="402" Type="Scene" Name="Empty C4R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -1694,6 +1694,10 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
+  <Function ID="696" Type="Scene" Name="Empty C6R13" Path="APC grid/Empty pads">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
   <Function ID="466" Type="Scene" Name="PIX Base Dimmers Full" Path="PIX">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
@@ -2294,139 +2298,135 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
-  <Function ID="663" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
+  <Function ID="714" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="664" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
+  <Function ID="715" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="665" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
+  <Function ID="716" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="666" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
+  <Function ID="717" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="667" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
+  <Function ID="718" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="668" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
+  <Function ID="719" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="669" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
+  <Function ID="720" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="670" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
+  <Function ID="721" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="671" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
+  <Function ID="722" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="672" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
+  <Function ID="723" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="673" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
+  <Function ID="724" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="674" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
+  <Function ID="725" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="675" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
+  <Function ID="726" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="676" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
+  <Function ID="727" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="677" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
+  <Function ID="728" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="678" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
+  <Function ID="729" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="679" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
+  <Function ID="730" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="680" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
+  <Function ID="731" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="681" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
+  <Function ID="732" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="682" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
+  <Function ID="733" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="683" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
+  <Function ID="734" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="684" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
+  <Function ID="735" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="685" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
+  <Function ID="736" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="686" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
+  <Function ID="737" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="687" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
+  <Function ID="738" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="688" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
+  <Function ID="739" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="689" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
+  <Function ID="740" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="690" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
+  <Function ID="741" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="691" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
+  <Function ID="742" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="692" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
+  <Function ID="743" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="693" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
+  <Function ID="744" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="694" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
+  <Function ID="745" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="695" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="696" Type="Scene" Name="Empty C6R13" Path="APC grid/Empty pads">
+  <Function ID="746" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -2692,6 +2692,268 @@
    <Step Number="190" FadeIn="0" Hold="0" FadeOut="0">710</Step>
    <Step Number="191" FadeIn="0" Hold="0" FadeOut="0">704</Step>
   </Function>
+  <Function ID="747" Type="Scene" Name="Palette driver secondary 1 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">8,255</FixtureVal>
+  </Function>
+  <Function ID="748" Type="Scene" Name="Palette driver secondary 1 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">8,0</FixtureVal>
+  </Function>
+  <Function ID="749" Type="Scene" Name="Palette driver secondary 2 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">9,255</FixtureVal>
+  </Function>
+  <Function ID="750" Type="Scene" Name="Palette driver secondary 2 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">9,0</FixtureVal>
+  </Function>
+  <Function ID="751" Type="Scene" Name="Palette driver secondary 3 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">10,255</FixtureVal>
+  </Function>
+  <Function ID="752" Type="Scene" Name="Palette driver secondary 3 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">10,0</FixtureVal>
+  </Function>
+  <Function ID="753" Type="Scene" Name="Palette driver secondary 4 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">11,255</FixtureVal>
+  </Function>
+  <Function ID="754" Type="Scene" Name="Palette driver secondary 4 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">11,0</FixtureVal>
+  </Function>
+  <Function ID="755" Type="Scene" Name="Palette driver secondary 5 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">12,255</FixtureVal>
+  </Function>
+  <Function ID="756" Type="Scene" Name="Palette driver secondary 5 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">12,0</FixtureVal>
+  </Function>
+  <Function ID="757" Type="Scene" Name="Palette driver secondary 6 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">13,255</FixtureVal>
+  </Function>
+  <Function ID="758" Type="Scene" Name="Palette driver secondary 6 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">13,0</FixtureVal>
+  </Function>
+  <Function ID="759" Type="Scene" Name="Palette driver secondary 7 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">14,255</FixtureVal>
+  </Function>
+  <Function ID="760" Type="Scene" Name="Palette driver secondary 7 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">14,0</FixtureVal>
+  </Function>
+  <Function ID="761" Type="Scene" Name="Palette driver secondary 8 on" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">15,255</FixtureVal>
+  </Function>
+  <Function ID="762" Type="Scene" Name="Palette driver secondary 8 off" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">15,0</FixtureVal>
+  </Function>
+  <Function ID="763" Type="Chaser" Name="Palette Secondary Random 1 bar" Path="Palette">
+   <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="30" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="31" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="32" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="33" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="34" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="35" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="36" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="37" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="38" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="39" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="40" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="41" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="42" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="43" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="44" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="45" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="46" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="47" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="48" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="49" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="50" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="51" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="52" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="53" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="54" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="55" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="56" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="57" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="58" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="59" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="60" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="61" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="62" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="63" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="64" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="65" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="66" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="67" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="68" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="69" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="70" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="71" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="72" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="73" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="74" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="75" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="76" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="77" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="78" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="79" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="80" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="81" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="82" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="83" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="84" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="85" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="86" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="87" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="88" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="89" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="90" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="91" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="92" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="93" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="94" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="95" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="96" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="97" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="98" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="99" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="100" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="101" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="102" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="103" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="104" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="105" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="106" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="107" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="108" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="109" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="110" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="111" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="112" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="113" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="114" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="115" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="116" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="117" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="118" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="119" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="120" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="121" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="122" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="123" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="124" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="125" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="126" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="127" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="128" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="129" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="130" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="131" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="132" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="133" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="134" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="135" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="136" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="137" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="138" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="139" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="140" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="141" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="142" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="143" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="144" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="145" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="146" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="147" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="148" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="149" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="150" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="151" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="152" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="153" FadeIn="0" Hold="0" FadeOut="0">753</Step>
+   <Step Number="154" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="155" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="156" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="157" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="158" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="159" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="160" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="161" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="162" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="163" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="164" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="165" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="166" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="167" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="168" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="169" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="170" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="171" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="172" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="173" FadeIn="0" Hold="0" FadeOut="0">754</Step>
+   <Step Number="174" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="175" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="176" FadeIn="0" Hold="0" FadeOut="0">747</Step>
+   <Step Number="177" FadeIn="0" Hold="0" FadeOut="0">759</Step>
+   <Step Number="178" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+   <Step Number="179" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="180" FadeIn="0" Hold="0" FadeOut="0">748</Step>
+   <Step Number="181" FadeIn="0" Hold="0" FadeOut="0">757</Step>
+   <Step Number="182" FadeIn="0" Hold="0" FadeOut="0">760</Step>
+   <Step Number="183" FadeIn="0" Hold="0" FadeOut="0">749</Step>
+   <Step Number="184" FadeIn="0" Hold="0" FadeOut="0">755</Step>
+   <Step Number="185" FadeIn="0" Hold="0" FadeOut="0">751</Step>
+   <Step Number="186" FadeIn="0" Hold="0" FadeOut="0">761</Step>
+   <Step Number="187" FadeIn="0" Hold="0" FadeOut="0">752</Step>
+   <Step Number="188" FadeIn="0" Hold="0" FadeOut="0">762</Step>
+   <Step Number="189" FadeIn="0" Hold="0" FadeOut="0">750</Step>
+   <Step Number="190" FadeIn="0" Hold="0" FadeOut="0">758</Step>
+   <Step Number="191" FadeIn="0" Hold="0" FadeOut="0">756</Step>
+  </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -2935,7 +3197,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="677"/>
+     <Function ID="728"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="188" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2977,7 +3239,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="695"/>
+     <Function ID="746"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="191" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3031,7 +3293,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="669"/>
+     <Function ID="720"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="179" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3045,7 +3307,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="676"/>
+     <Function ID="727"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="180" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3059,7 +3321,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="684"/>
+     <Function ID="735"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="181" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3141,7 +3403,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="668"/>
+     <Function ID="719"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="171" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3155,7 +3417,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="675"/>
+     <Function ID="726"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="172" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3169,7 +3431,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="683"/>
+     <Function ID="734"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="173" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3251,7 +3513,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="667"/>
+     <Function ID="718"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="163" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3265,7 +3527,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="674"/>
+     <Function ID="725"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="164" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3279,7 +3541,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="682"/>
+     <Function ID="733"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="165" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3293,7 +3555,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="689"/>
+     <Function ID="740"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="166" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3307,7 +3569,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="694"/>
+     <Function ID="745"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="167" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3361,7 +3623,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="666"/>
+     <Function ID="717"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="155" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3375,7 +3637,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="673"/>
+     <Function ID="724"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="156" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3389,7 +3651,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="681"/>
+     <Function ID="732"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="157" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3403,7 +3665,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="688"/>
+     <Function ID="739"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="158" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3417,7 +3679,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="693"/>
+     <Function ID="744"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="159" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3471,7 +3733,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="665"/>
+     <Function ID="716"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="147" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3485,7 +3747,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="672"/>
+     <Function ID="723"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="148" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3499,7 +3761,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="680"/>
+     <Function ID="731"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="149" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3513,7 +3775,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="687"/>
+     <Function ID="738"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="150" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3527,7 +3789,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="692"/>
+     <Function ID="743"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="151" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3581,7 +3843,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="664"/>
+     <Function ID="715"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="139" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3595,7 +3857,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="671"/>
+     <Function ID="722"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="140" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3609,7 +3871,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="679"/>
+     <Function ID="730"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="141" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3623,7 +3885,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="686"/>
+     <Function ID="737"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="142" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3637,7 +3899,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="691"/>
+     <Function ID="742"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="143" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3691,7 +3953,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="663"/>
+     <Function ID="714"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="131" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3705,7 +3967,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="670"/>
+     <Function ID="721"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="132" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3719,7 +3981,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="678"/>
+     <Function ID="729"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="133" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3733,7 +3995,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="685"/>
+     <Function ID="736"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="134" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3747,7 +4009,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="690"/>
+     <Function ID="741"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="135" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3789,10 +4051,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="393"/>
+     <Function ID="763"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="230" LowerValue="0" UpperValue="3" MonitorValue="3"/>
+     <Input Universe="0" Channel="230" LowerValue="0" UpperValue="5" MonitorValue="5"/>
     </Button>
     <Button Caption="Stop 4" ID="153" Icon="">
      <WindowState Visible="True" X="200" Y="550" Width="60" Height="60"/>
@@ -3930,6 +4192,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="4">525</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
      <Function FadeIn="0" FadeOut="0" Duration="8">713</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">763</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
@@ -4077,6 +4340,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
      </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color Halves 2 beats" ID="241">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4207,6 +4510,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
+     </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Alternating" ID="242">
@@ -4339,6 +4682,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
      </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color Per bar 2 beats" ID="243">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4469,6 +4852,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
+     </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Roll 1 beat" ID="244">
@@ -4601,6 +5024,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
      </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color Swap 2 beats" ID="245">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4731,6 +5194,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
+     </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color White accent 1 beat" ID="246">
@@ -4954,6 +5457,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
      </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Independent" ID="248">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -5085,6 +5628,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
      </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Pair fade 4 beats" ID="249">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -5215,6 +5798,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="1" Channel="7"/>
+     </Control>
+     <Control ID="25">
+      <Type>Color2</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="26">
+      <Type>Color2</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="27">
+      <Type>Color2</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="28">
+      <Type>Color2</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="29">
+      <Type>Color2</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="30">
+      <Type>Color2</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="31">
+      <Type>Color2</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="32">
+      <Type>Color2</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Breathing 4 beats" ID="250">

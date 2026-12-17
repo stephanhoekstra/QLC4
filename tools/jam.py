@@ -257,11 +257,13 @@ class Show:
                                  LowerValue=str(p["led"] + 4), UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
                                  LowerParams="6", UpperParams="6", MonitorParams="6")
         # palette driver: a chaser on the loopback universe "presses" these (see build/70_palette_chaser.py)
-        for k, (_, color, _) in enumerate(PRIMARY_DRIVER):
-            c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
-            etree.SubElement(c, NS + "Type").text = "Color1"
-            etree.SubElement(c, NS + "Color").text = color
-            etree.SubElement(c, NS + "Input", Universe=DRIVER_UNIVERSE, Channel=str(k))
+        # channels 0-7 press primary presets, 8-15 secondary presets
+        for slot in ((1, 2) if with_color2 else (1,)):
+            for k, (_, color, _) in enumerate(PRIMARY_DRIVER):
+                c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
+                etree.SubElement(c, NS + "Type").text = f"Color{slot}"
+                etree.SubElement(c, NS + "Color").text = color
+                etree.SubElement(c, NS + "Input", Universe=DRIVER_UNIVERSE, Channel=str((slot - 1) * 8 + k))
         etree.indent(fr, space=" ", level=3)
         self._release_palette_pads()
         return m.get("ID")
