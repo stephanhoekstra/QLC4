@@ -65,10 +65,11 @@ def test_palette_feedback_identical(built):
     assert all(len(v) == 1 for v in fb.values())
 
 
-def test_palette_color1_unique():
-    """Feedback marks a preset active by exact color match, so no two palettes share Color1 or Color2."""
-    assert len({p["color1"] for p in PALETTES}) == len(PALETTES)
-    assert len({p["color2"] for p in PALETTES}) == len(PALETTES)
+def test_palette_colors_unique_per_column():
+    """QLC+ marks a preset active by exact color match: within one column no two pads may share a color."""
+    for slot in (1, 2):
+        colors = [p["color"] for p in PALETTES if p["slot"] == slot]
+        assert len(set(colors)) == len(colors) == 8
 
 
 def test_palette_pads_have_no_button_input(built):
@@ -110,10 +111,20 @@ def test_no_preset_uses_control_id_0(built):
         assert all(c.get("ID") != "0" for c in m.findall(NS + "Control"))
 
 
-def test_sixteen_palettes_on_columns_2_and_3():
-    assert len(PALETTES) == 16
+def test_primary_on_c2_secondary_on_c3_same_order():
+    """Stephan 2026-12-17: C2 picks the primary color, C3 the secondary, same 8 colors in the same order."""
     assert {(p["col"], p["row"]) for p in PALETTES} == {(c, r) for c in (2, 3) for r in range(1, 9)}
-    for r in range(1, 9):   # column 3 row r starts with the same color as column 2 row r
-        c2 = next(p for p in PALETTES if (p["col"], p["row"]) == (2, r))
-        c3 = next(p for p in PALETTES if (p["col"], p["row"]) == (3, r))
-        assert c3["name"].startswith(c2["name"]) and c3["led"] == c2["led"]
+    for r in range(1, 9):
+        a = next(p for p in PALETTES if (p["col"], p["row"]) == (2, r))
+        b = next(p for p in PALETTES if (p["col"], p["row"]) == (3, r))
+        assert (a["slot"], b["slot"]) == (1, 2)
+        assert a["name"] == b["name"] and a["color"] == b["color"] and a["led"] == b["led"]
+
+
+def test_matrix_presets_by_column(built):
+    """C2 notes drive only Color1 presets, C3 notes only Color2 presets."""
+    vc = _root(built).find(NS + "VirtualConsole")
+    c2 = {str(pad_channel(2, r)) for r in range(1, 9)}
+    for c in vc.iter(NS + "Control"):
+        ch = c.find(NS + "Input").get("Channel")
+        assert c.findtext(NS + "Type") == ("Color1" if ch in c2 else "Color2")

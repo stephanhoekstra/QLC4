@@ -214,7 +214,7 @@ class Show:
         return fr
 
     def add_palette_matrix_widget(self, fid, with_color2=True):
-        """Animation widget for RGB matrix `fid` with one preset per palette, each mapped to its palette pad.
+        """Animation widget for RGB matrix `fid`: column 2 pads set Color1, column 3 pads set Color2.
 
         with_color2=False for looks whose second color is fixed (white): only Color1 follows the palette.
         Pad LED: palette color blinking when active, dark when idle. QLC+ sends this feedback with the
@@ -238,8 +238,9 @@ class Show:
         cid = 1   # ID 0 is the input slot of the widget's own slider: a preset there would start the matrix
         for p in PALETTES:
             ch = str(pad_channel(p["col"], p["row"]))
-            types = [("Color1", p["color1"])] + ([("Color2", p["color2"])] if with_color2 else [])
-            for ty, col in types:
+            if p["slot"] == 2 and not with_color2:
+                continue
+            for ty, col in [("Color%d" % p["slot"], p["color"])]:
                 c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
                 etree.SubElement(c, NS + "Type").text = ty
                 etree.SubElement(c, NS + "Color").text = col
@@ -258,7 +259,7 @@ class Show:
             if inp is not None and inp.get("Channel") in chans:
                 p = chans[inp.get("Channel")]
                 b.remove(inp)
-                b.set("Caption", "Palette " + p["name"])
+                b.set("Caption", ("Primary " if p["slot"] == 1 else "Secondary ") + p["name"])
                 fn = b.find(NS + "Function")
                 old = fn.get("ID")
                 fn.set("ID", "4294967295")

@@ -29,8 +29,8 @@ def test_color_and_wash_pads(built):
         assert (f.get("ID") in widgets) == widget, name
         if widget:
             types = [c.findtext(NS + "Type") for c in widgets[f.get("ID")].findall(NS + "Control")]
-            assert types.count("Color1") == len(PALETTES)
-            assert types.count("Color2") == (len(PALETTES) if c2 else 0), name
+            assert types.count("Color1") == 8
+            assert types.count("Color2") == (8 if c2 else 0), name
 
 
 def test_static_looks_never_step(built):
