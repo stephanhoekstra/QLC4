@@ -16,6 +16,10 @@
     </Output>
     <Feedback Plugin="MIDI" UID="APC mini mk2" Line="1"/>
    </Universe>
+   <Universe Name="Palette driver (loopback)" ID="1">
+    <Input Plugin="Loopback" UID="Loopback 2" Line="1"/>
+    <Output Plugin="Loopback" UID="Loopback 2" Line="1"/>
+   </Universe>
   </InputOutputMap>
   <Fixture>
    <Manufacturer>beamZ</Manufacturer>
@@ -69,6 +73,17 @@
    <Address>147</Address>
    <Channels>43</Channels>
   </Fixture>
+  <Fixture>
+  <Manufacturer>Generic</Manufacturer>
+  <Model>Generic</Model>
+  <Mode>8 Channel</Mode>
+  <ID>8</ID>
+  <Name>Palette driver</Name>
+  <Universe>1</Universe>
+  <Address>0</Address>
+  <Channels>8</Channels>
+  <ForcedLTP>0,1,2,3,4,5,6,7</ForcedLTP>
+ </Fixture>
   <FixtureGroup ID="0">
   <Name>PIX bars</Name>
   <Size X="16" Y="1"/>
@@ -2411,6 +2426,92 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
+  <Function ID="646" Type="Scene" Name="Palette driver primary 1 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">0,255</FixtureVal>
+  </Function>
+  <Function ID="647" Type="Scene" Name="Palette driver primary 2 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">1,255</FixtureVal>
+  </Function>
+  <Function ID="648" Type="Scene" Name="Palette driver primary 3 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">2,255</FixtureVal>
+  </Function>
+  <Function ID="649" Type="Scene" Name="Palette driver primary 4 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">3,255</FixtureVal>
+  </Function>
+  <Function ID="650" Type="Scene" Name="Palette driver primary 5 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">4,255</FixtureVal>
+  </Function>
+  <Function ID="651" Type="Scene" Name="Palette driver primary 6 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">5,255</FixtureVal>
+  </Function>
+  <Function ID="652" Type="Scene" Name="Palette driver primary 7 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">6,255</FixtureVal>
+  </Function>
+  <Function ID="653" Type="Scene" Name="Palette driver primary 8 lap 1" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">7,255</FixtureVal>
+  </Function>
+  <Function ID="654" Type="Scene" Name="Palette driver primary 1 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">0,0</FixtureVal>
+  </Function>
+  <Function ID="655" Type="Scene" Name="Palette driver primary 2 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">1,0</FixtureVal>
+  </Function>
+  <Function ID="656" Type="Scene" Name="Palette driver primary 3 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">2,0</FixtureVal>
+  </Function>
+  <Function ID="657" Type="Scene" Name="Palette driver primary 4 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">3,0</FixtureVal>
+  </Function>
+  <Function ID="658" Type="Scene" Name="Palette driver primary 5 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">4,0</FixtureVal>
+  </Function>
+  <Function ID="659" Type="Scene" Name="Palette driver primary 6 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">5,0</FixtureVal>
+  </Function>
+  <Function ID="660" Type="Scene" Name="Palette driver primary 7 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">6,0</FixtureVal>
+  </Function>
+  <Function ID="661" Type="Scene" Name="Palette driver primary 8 lap 2" Path="Palette/Driver">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="8">7,0</FixtureVal>
+  </Function>
+  <Function ID="662" Type="Chaser" Name="Palette Primary Step up 1 bar" Path="Palette">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">646</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">647</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">648</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">649</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">650</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">651</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">652</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">653</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">654</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">655</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">656</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">657</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">658</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">659</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">660</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">661</Step>
+  </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -3494,10 +3595,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="392"/>
+     <Function ID="662"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="229" LowerValue="0" UpperValue="3" MonitorValue="3"/>
+     <Input Universe="0" Channel="229" LowerValue="0" UpperValue="5" MonitorValue="5"/>
     </Button>
     <Button Caption="Stop 3" ID="152" Icon="">
      <WindowState Visible="True" X="135" Y="550" Width="60" Height="60"/>
@@ -3648,6 +3749,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="4">523</Function>
      <Function FadeIn="0" FadeOut="0" Duration="4">525</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="8">662</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
@@ -3755,6 +3857,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color Halves 2 beats" ID="241">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -3845,6 +3987,46 @@
       <Type>Color2</Type>
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Alternating" ID="242">
@@ -3937,6 +4119,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color Per bar 2 beats" ID="243">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4027,6 +4249,46 @@
       <Type>Color2</Type>
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Roll 1 beat" ID="244">
@@ -4119,6 +4381,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color Swap 2 beats" ID="245">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4210,6 +4512,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Color White accent 1 beat" ID="246">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4260,6 +4602,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Together" ID="247">
@@ -4352,6 +4734,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Independent" ID="248">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4442,6 +4864,46 @@
       <Type>Color2</Type>
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Pair fade 4 beats" ID="249">
@@ -4534,6 +4996,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Breathing 4 beats" ID="250">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4584,6 +5086,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
      </Control>
     </Matrix>
     <Matrix Caption="Discospot On Palette color (color)" ID="251">
@@ -4636,6 +5178,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="Discospot Flash Palette color Half beat (color)" ID="252">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4687,6 +5269,46 @@
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
      </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
     </Matrix>
     <Matrix Caption="Discospot Flash White-palette Half beat (color)" ID="253">
      <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
@@ -4737,6 +5359,46 @@
       <Type>Color1</Type>
       <Color>#ff00ff</Color>
       <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
      </Control>
     </Matrix>
    </Frame></Frame>

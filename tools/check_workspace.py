@@ -65,6 +65,8 @@ def check(path):
             key = (w.get("Universe"), w.get("Channel"))
             if tag(owner) == "Control":          # palette presets share their pad note on purpose
                 owner = palette_owner
+                if key[0] == "1":                # loopback palette driver
+                    continue
                 if int(key[1]) not in palette_notes:
                     probs.append(f"Animation preset on note {key[1]} is not a palette pad")
             if key in seen and seen[key] is not owner:

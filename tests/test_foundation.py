@@ -56,6 +56,8 @@ def test_palette_feedback_identical(built):
     fb = {}
     for c in vc.iter(NS + "Control"):
         inp = c.find(NS + "Input")
+        if inp.get("Universe") != "0":      # loopback palette driver presets have no pad light
+            continue
         if inp is None:
             continue
         key = inp.get("Channel")
@@ -90,6 +92,8 @@ def test_palette_idle_dim_selected_bright(built):
     vc = _root(built).find(NS + "VirtualConsole")
     for c in vc.iter(NS + "Control"):
         inp = c.find(NS + "Input")
+        if inp.get("Universe") != "0":      # loopback palette driver presets have no pad light
+            continue
         assert int(inp.get("LowerValue")) == int(inp.get("UpperValue")) + 4
         assert inp.get("UpperParams") == "6"
 
@@ -126,5 +130,7 @@ def test_matrix_presets_by_column(built):
     vc = _root(built).find(NS + "VirtualConsole")
     c2 = {str(pad_channel(2, r)) for r in range(1, 9)}
     for c in vc.iter(NS + "Control"):
+        if c.find(NS + "Input").get("Universe") != "0":
+            continue
         ch = c.find(NS + "Input").get("Channel")
         assert c.findtext(NS + "Type") == ("Color1" if ch in c2 else "Color2")

@@ -28,7 +28,7 @@ def test_color_and_wash_pads(built):
         assert f is not None and f.get("Name") == name and f.get("Type") == ty, pos
         assert (f.get("ID") in widgets) == widget, name
         if widget:
-            types = [c.findtext(NS + "Type") for c in widgets[f.get("ID")].findall(NS + "Control")]
+            types = [c.findtext(NS + "Type") for c in widgets[f.get("ID")].findall(NS + "Control") if c.find(NS + "Input").get("Universe") == "0"]
             assert types.count("Color1") == 8
             assert types.count("Color2") == (8 if c2 else 0), name
 

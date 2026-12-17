@@ -12,7 +12,9 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lxml import etree
 from qlcws import NS, load, save, grid_frame, pad_channel, set_script_lines
-from palettes import PALETTES, DEFAULT
+from palettes import PALETTES, DEFAULT, COLORS as PRIMARY_DRIVER
+
+DRIVER_UNIVERSE = "1"   # loopback universe: functions there act as palette pad presses
 
 ACTIVE = "14"            # APC pad param: blinking 1/4 (Stephan: active pads always blink)
 INFINITE = 4294967294   # QLC+ Speed::infiniteValue(): the step never ends
@@ -247,6 +249,12 @@ class Show:
                 etree.SubElement(c, NS + "Input", Universe="0", Channel=ch,
                                  LowerValue=str(p["led"] + 4), UpperValue=str(p["led"]), MonitorValue=str(p["led"]),
                                  LowerParams="6", UpperParams="6", MonitorParams="6")
+        # palette driver: a chaser on the loopback universe "presses" these (see build/70_palette_chaser.py)
+        for k, (_, color, _) in enumerate(PRIMARY_DRIVER):
+            c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
+            etree.SubElement(c, NS + "Type").text = "Color1"
+            etree.SubElement(c, NS + "Color").text = color
+            etree.SubElement(c, NS + "Input", Universe=DRIVER_UNIVERSE, Channel=str(k))
         etree.indent(fr, space=" ", level=3)
         self._release_palette_pads()
         return m.get("ID")
@@ -311,6 +319,41 @@ class Show:
                     inp.set(k + "Value", "0"); inp.set(k + "Params", "0")
                 return
         raise ValueError(f"no pad at column {col}, row {row}")
+
+    def add_loopback_universe(self, uid, name):
+        """Universe whose output feeds straight back in as input (QLC+ Loopback plugin, line = uid)."""
+        iom = self.eng.find(NS + "InputOutputMap")
+        for u in iom.findall(NS + "Universe"):
+            if u.get("ID") == str(uid):
+                iom.remove(u)
+        u = etree.SubElement(iom, NS + "Universe", Name=name, ID=str(uid))
+        etree.SubElement(u, NS + "Input", Plugin="Loopback", UID=f"Loopback {int(uid) + 1}", Line=str(uid))
+        etree.SubElement(u, NS + "Output", Plugin="Loopback", UID=f"Loopback {int(uid) + 1}", Line=str(uid))
+        etree.indent(iom, space=" ", level=2)
+
+    def add_fixture(self, fid, name, universe, address, channels, manufacturer="Generic", model="Generic"):
+        for fx in self.eng.findall(NS + "Fixture"):
+            if fx.findtext(NS + "ID") == str(fid):
+                prev = fx.getprevious(); prev.tail = fx.tail; self.eng.remove(fx)
+        fx = etree.Element(NS + "Fixture")
+        for k, v in (("Manufacturer", manufacturer), ("Model", model), ("Mode", f"{channels} Channel"),
+                     ("ID", fid), ("Name", name), ("Universe", universe), ("Address", address),
+                     ("Channels", channels)):
+            etree.SubElement(fx, NS + k).text = str(v)
+        last = self.eng.findall(NS + "Fixture")[-1]
+        last.addnext(fx)
+        etree.indent(fx, space=" ", level=1)
+        fx.tail = last.tail
+
+    def assign_button(self, channel, fid, lower="0", upper="5"):
+        """Map a single-color APC button (bottom row or right column) to a function; upper 5 = blink."""
+        for b in self.root.find(NS + "VirtualConsole").iter(NS + "Button"):
+            inp = b.find(NS + "Input")
+            if inp is not None and inp.get("Channel") == str(channel):
+                b.find(NS + "Function").set("ID", str(fid))
+                inp.set("LowerValue", lower); inp.set("UpperValue", upper); inp.set("MonitorValue", upper)
+                return b
+        raise ValueError(f"no button on input {channel}")
 
     def save(self):
         save(self.tree, self.path)
