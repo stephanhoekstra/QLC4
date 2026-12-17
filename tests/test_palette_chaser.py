@@ -57,3 +57,18 @@ def test_pan_button_starts_chaser_and_blinks(built):
     assert b.find(NS + "Function").get("ID") == named["Palette Primary Step up 1 bar"].get("ID")
     inp = b.find(NS + "Input")
     assert (inp.get("LowerValue"), inp.get("UpperValue"), inp.get("MonitorValue")) == ("0", "5", "5")
+
+
+def test_bpm_functions_start_at_120_bpm(built):
+    """The speed dial only pushes its time when you tap, so each function's own duration must already match
+    its multiplier at 120 BPM (500 ms per beat). Seen on hardware: Pan ran one color per beat before a tap."""
+    root = load(built).getroot()
+    funcs = {f.get("ID"): f for f in root.find(NS + "Engine").findall(NS + "Function")}
+    factor = {4: 0.25, 5: 0.5, 6: 1, 7: 2, 8: 4, 9: 8, 10: 16}
+    for f in root.iter(NS + "SpeedDial"):
+        for e in f.findall(NS + "Function"):
+            fn = funcs[e.text.strip()]
+            m = int(e.get("Duration"))
+            if fn.get("Name") == "Metronome Lights" or m not in factor:
+                continue
+            assert fn.find(NS + "Speed").get("Duration") == str(int(500 * factor[m])), fn.get("Name")

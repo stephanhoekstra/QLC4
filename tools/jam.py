@@ -121,6 +121,13 @@ class Show:
             if fn.text.strip() == str(fid):
                 dial.remove(fn)
         last = dial.findall(NS + "Function")[-1]
+        # the dial only pushes its time on a tap, so start the function at 120 BPM (500 ms per beat)
+        factor = {4: 0.25, 5: 0.5, 6: 1, 7: 2, 8: 4, 9: 8, 10: 16}
+        fn = next(f for f in self._funcs() if f.get("ID") == str(fid))
+        sp = fn.find(NS + "Speed")
+        sp.set("Duration", str(int(500 * factor[multiplier_index])))
+        if fade_index:
+            sp.set("FadeIn", str(int(500 * factor[fade_index])))
         e = etree.Element(NS + "Function", FadeIn=str(fade_index), FadeOut="0", Duration=str(multiplier_index))
         e.text = str(fid); e.tail = last.tail; last.tail = "\n     "
         last.addnext(e)
@@ -355,6 +362,16 @@ class Show:
                 return b
         raise ValueError(f"no button on input {channel}")
 
+    def sync_bpm_defaults(self):
+        """Every function on the speed dial starts at its multiplier x 500 ms (120 BPM) until the first tap."""
+        factor = {4: 0.25, 5: 0.5, 6: 1, 7: 2, 8: 4, 9: 8, 10: 16}
+        funcs = {f.get("ID"): f for f in self._funcs()}
+        for e in self.root.find(".//" + NS + "SpeedDial").findall(NS + "Function"):
+            fn, m = funcs.get(e.text.strip()), int(e.get("Duration"))
+            if fn is not None and m in factor and fn.get("Name") != "Metronome Lights":
+                fn.find(NS + "Speed").set("Duration", str(int(500 * factor[m])))
+
     def save(self):
+        self.sync_bpm_defaults()
         save(self.tree, self.path)
         sync_stop_scripts.sync(self.path)

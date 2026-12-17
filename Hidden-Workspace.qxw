@@ -188,27 +188,27 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%204.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A402</Command>
-   <Command>stopfunction%3A619</Command>
-   <Command>stopfunction%3A618</Command>
-   <Command>stopfunction%3A617</Command>
-   <Command>stopfunction%3A616</Command>
-   <Command>stopfunction%3A615</Command>
-   <Command>stopfunction%3A614</Command>
-   <Command>stopfunction%3A613</Command>
+   <Command>stopfunction%3A669</Command>
+   <Command>stopfunction%3A668</Command>
+   <Command>stopfunction%3A667</Command>
+   <Command>stopfunction%3A666</Command>
+   <Command>stopfunction%3A665</Command>
+   <Command>stopfunction%3A664</Command>
+   <Command>stopfunction%3A663</Command>
   </Function>
   <Function ID="395" Type="Script" Name="Stop column 5" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%205.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A627</Command>
-   <Command>stopfunction%3A626</Command>
-   <Command>stopfunction%3A625</Command>
-   <Command>stopfunction%3A624</Command>
-   <Command>stopfunction%3A623</Command>
-   <Command>stopfunction%3A622</Command>
-   <Command>stopfunction%3A621</Command>
-   <Command>stopfunction%3A620</Command>
+   <Command>stopfunction%3A677</Command>
+   <Command>stopfunction%3A676</Command>
+   <Command>stopfunction%3A675</Command>
+   <Command>stopfunction%3A674</Command>
+   <Command>stopfunction%3A673</Command>
+   <Command>stopfunction%3A672</Command>
+   <Command>stopfunction%3A671</Command>
+   <Command>stopfunction%3A670</Command>
   </Function>
   <Function ID="396" Type="Script" Name="Stop column 6" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -216,13 +216,13 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%206.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A404</Command>
-   <Command>stopfunction%3A634</Command>
-   <Command>stopfunction%3A633</Command>
-   <Command>stopfunction%3A632</Command>
-   <Command>stopfunction%3A631</Command>
-   <Command>stopfunction%3A630</Command>
-   <Command>stopfunction%3A629</Command>
-   <Command>stopfunction%3A628</Command>
+   <Command>stopfunction%3A684</Command>
+   <Command>stopfunction%3A683</Command>
+   <Command>stopfunction%3A682</Command>
+   <Command>stopfunction%3A681</Command>
+   <Command>stopfunction%3A680</Command>
+   <Command>stopfunction%3A679</Command>
+   <Command>stopfunction%3A678</Command>
   </Function>
   <Function ID="397" Type="Script" Name="Stop column 7" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -232,25 +232,25 @@
    <Command>stopfunction%3A405</Command>
    <Command>stopfunction%3A413</Command>
    <Command>stopfunction%3A421</Command>
-   <Command>stopfunction%3A639</Command>
-   <Command>stopfunction%3A638</Command>
-   <Command>stopfunction%3A637</Command>
-   <Command>stopfunction%3A636</Command>
-   <Command>stopfunction%3A635</Command>
+   <Command>stopfunction%3A689</Command>
+   <Command>stopfunction%3A688</Command>
+   <Command>stopfunction%3A687</Command>
+   <Command>stopfunction%3A686</Command>
+   <Command>stopfunction%3A685</Command>
   </Function>
   <Function ID="398" Type="Script" Name="Stop column 8" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%208.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A645</Command>
+   <Command>stopfunction%3A695</Command>
    <Command>stopfunction%3A414</Command>
    <Command>stopfunction%3A422</Command>
-   <Command>stopfunction%3A644</Command>
-   <Command>stopfunction%3A643</Command>
-   <Command>stopfunction%3A642</Command>
-   <Command>stopfunction%3A641</Command>
-   <Command>stopfunction%3A640</Command>
+   <Command>stopfunction%3A694</Command>
+   <Command>stopfunction%3A693</Command>
+   <Command>stopfunction%3A692</Command>
+   <Command>stopfunction%3A691</Command>
+   <Command>stopfunction%3A690</Command>
   </Function>
   <Function ID="402" Type="Scene" Name="Empty C4R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -290,7 +290,7 @@
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
   <Function ID="534" Type="Sequence" Name="Discospot Strobe burst White 1 bar in 4" Path="Discospot" BoundScene="533">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -304,14 +304,14 @@
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="536" Type="Chaser" Name="Combo timer 4 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
    <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">535</Step>
   </Function>
   <Function ID="537" Type="Chaser" Name="Combo timer 8 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -319,7 +319,7 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">535</Step>
   </Function>
   <Function ID="538" Type="Chaser" Name="Combo timer 16 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -329,7 +329,7 @@
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">535</Step>
   </Function>
   <Function ID="603" Type="Chaser" Name="Combo timer 32 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -343,7 +343,7 @@
    <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">535</Step>
   </Function>
   <Function ID="604" Type="Chaser" Name="Combo timer 64 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -1714,7 +1714,7 @@
    <FixtureGroup>0</FixtureGroup>
   </Function>
   <Function ID="499" Type="RGBMatrix" Name="PIX Color Halves 2 beats" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="1000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -1742,7 +1742,7 @@
    <Property Name="offset" Value="0"/>
   </Function>
   <Function ID="501" Type="RGBMatrix" Name="PIX Color Per bar 2 beats" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="1000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -1767,7 +1767,7 @@
    <Property Name="pattern" Value="Roll"/>
   </Function>
   <Function ID="503" Type="RGBMatrix" Name="PIX Color Swap 2 beats" Path="PIX/Colors">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="1000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -1816,7 +1816,7 @@
    <Property Name="offset" Value="0"/>
   </Function>
   <Function ID="507" Type="RGBMatrix" Name="PIX Wash Pair fade 4 beats" Path="PIX/Washes">
-   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="2000" FadeOut="0" Duration="2000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -1830,7 +1830,7 @@
    <Property Name="offset" Value="0"/>
   </Function>
   <Function ID="508" Type="RGBMatrix" Name="PIX Wash Breathing 4 beats" Path="PIX/Washes">
-   <Speed FadeIn="500" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="2000" FadeOut="0" Duration="2000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -1972,7 +1972,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="470" Type="Sequence" Name="PIX Shape Full flash 1 beat" Path="PIX/Shapes" BoundScene="469">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2004,7 +2004,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="484" Type="Sequence" Name="PIX Run Each bar rightward Half beat" Path="PIX/Runs" BoundScene="483">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2023,7 +2023,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="486" Type="Sequence" Name="PIX Run Each bar leftward Half beat" Path="PIX/Runs" BoundScene="485">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2042,7 +2042,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="488" Type="Sequence" Name="PIX Run A to B Half beat" Path="PIX/Runs" BoundScene="487">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2069,7 +2069,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="490" Type="Sequence" Name="PIX Run B to A Half beat" Path="PIX/Runs" BoundScene="489">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2096,7 +2096,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="492" Type="Sequence" Name="PIX Run Mirror in Half beat" Path="PIX/Runs" BoundScene="491">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2115,7 +2115,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="494" Type="Sequence" Name="PIX Run Mirror out Half beat" Path="PIX/Runs" BoundScene="493">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2134,7 +2134,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="496" Type="Sequence" Name="PIX Run Bounce Half beat" Path="PIX/Runs" BoundScene="495">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2175,7 +2175,7 @@
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
   <Function ID="498" Type="Sequence" Name="PIX Run Comet bounce Half beat" Path="PIX/Runs" BoundScene="497">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2236,7 +2236,7 @@
    <FixtureVal ID="0">0,255,4,255</FixtureVal>
   </Function>
   <Function ID="523" Type="Sequence" Name="Discospot Flash White Half beat" Path="Discospot" BoundScene="522">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="125"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2248,7 +2248,7 @@
    <FixtureVal ID="0">0,255</FixtureVal>
   </Function>
   <Function ID="525" Type="Sequence" Name="Discospot Flash Palette color Half beat (dimmer)" Path="Discospot/Parts" BoundScene="524">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="125"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2273,7 +2273,7 @@
    <FixtureVal ID="0">0,255</FixtureVal>
   </Function>
   <Function ID="529" Type="RGBMatrix" Name="Discospot Flash White-palette Half beat (color)" Path="Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="250"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <Algorithm Type="Script">Alternate</Algorithm>
@@ -2294,135 +2294,135 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
-  <Function ID="613" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
+  <Function ID="663" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="614" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
+  <Function ID="664" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="615" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
+  <Function ID="665" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="616" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
+  <Function ID="666" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="617" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
+  <Function ID="667" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="618" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
+  <Function ID="668" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="619" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
+  <Function ID="669" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="620" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
+  <Function ID="670" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="621" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
+  <Function ID="671" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="622" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
+  <Function ID="672" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="623" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
+  <Function ID="673" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="624" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
+  <Function ID="674" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="625" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
+  <Function ID="675" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="626" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
+  <Function ID="676" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="627" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
+  <Function ID="677" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="628" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
+  <Function ID="678" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="629" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
+  <Function ID="679" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="630" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
+  <Function ID="680" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="631" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
+  <Function ID="681" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="632" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
+  <Function ID="682" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="633" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
+  <Function ID="683" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="634" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
+  <Function ID="684" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="635" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
+  <Function ID="685" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="636" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
+  <Function ID="686" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="637" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
+  <Function ID="687" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="638" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
+  <Function ID="688" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="639" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
+  <Function ID="689" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="640" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
+  <Function ID="690" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="641" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
+  <Function ID="691" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="642" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
+  <Function ID="692" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="643" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
+  <Function ID="693" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="644" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
+  <Function ID="694" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="645" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
+  <Function ID="695" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -2491,7 +2491,7 @@
    <FixtureVal ID="8">7,0</FixtureVal>
   </Function>
   <Function ID="662" Type="Chaser" Name="Palette Primary Step up 1 bar" Path="Palette">
-   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -2755,7 +2755,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="627"/>
+     <Function ID="677"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="188" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2797,7 +2797,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="645"/>
+     <Function ID="695"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="191" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2851,7 +2851,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="619"/>
+     <Function ID="669"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="179" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2865,7 +2865,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="626"/>
+     <Function ID="676"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="180" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2879,7 +2879,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="634"/>
+     <Function ID="684"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="181" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2961,7 +2961,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="618"/>
+     <Function ID="668"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="171" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2975,7 +2975,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="625"/>
+     <Function ID="675"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="172" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -2989,7 +2989,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="633"/>
+     <Function ID="683"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="173" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3071,7 +3071,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="617"/>
+     <Function ID="667"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="163" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3085,7 +3085,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="624"/>
+     <Function ID="674"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="164" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3099,7 +3099,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="632"/>
+     <Function ID="682"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="165" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3113,7 +3113,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="639"/>
+     <Function ID="689"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="166" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3127,7 +3127,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="644"/>
+     <Function ID="694"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="167" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3181,7 +3181,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="616"/>
+     <Function ID="666"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="155" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3195,7 +3195,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="623"/>
+     <Function ID="673"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="156" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3209,7 +3209,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="631"/>
+     <Function ID="681"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="157" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3223,7 +3223,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="638"/>
+     <Function ID="688"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="158" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3237,7 +3237,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="643"/>
+     <Function ID="693"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="159" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3291,7 +3291,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="615"/>
+     <Function ID="665"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="147" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3305,7 +3305,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="622"/>
+     <Function ID="672"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="148" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3319,7 +3319,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="630"/>
+     <Function ID="680"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="149" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3333,7 +3333,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="637"/>
+     <Function ID="687"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="150" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3347,7 +3347,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="642"/>
+     <Function ID="692"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="151" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3401,7 +3401,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="614"/>
+     <Function ID="664"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="139" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3415,7 +3415,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="621"/>
+     <Function ID="671"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="140" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3429,7 +3429,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="629"/>
+     <Function ID="679"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="141" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3443,7 +3443,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="636"/>
+     <Function ID="686"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="142" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3457,7 +3457,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="641"/>
+     <Function ID="691"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="143" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3511,7 +3511,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="613"/>
+     <Function ID="663"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="131" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3525,7 +3525,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="620"/>
+     <Function ID="670"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="132" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3539,7 +3539,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="628"/>
+     <Function ID="678"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="133" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3553,7 +3553,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="635"/>
+     <Function ID="685"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="134" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3567,7 +3567,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="640"/>
+     <Function ID="690"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="135" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
