@@ -175,12 +175,28 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%202.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
   </Function>
   <Function ID="393" Type="Script" Name="Stop column 3" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%203.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
+   <Command>stopfunction%3A797</Command>
   </Function>
   <Function ID="394" Type="Script" Name="Stop column 4" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -188,27 +204,27 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%204.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A402</Command>
-   <Command>stopfunction%3A720</Command>
-   <Command>stopfunction%3A719</Command>
-   <Command>stopfunction%3A718</Command>
-   <Command>stopfunction%3A717</Command>
-   <Command>stopfunction%3A716</Command>
-   <Command>stopfunction%3A715</Command>
-   <Command>stopfunction%3A714</Command>
+   <Command>stopfunction%3A804</Command>
+   <Command>stopfunction%3A803</Command>
+   <Command>stopfunction%3A802</Command>
+   <Command>stopfunction%3A801</Command>
+   <Command>stopfunction%3A800</Command>
+   <Command>stopfunction%3A799</Command>
+   <Command>stopfunction%3A798</Command>
   </Function>
   <Function ID="395" Type="Script" Name="Stop column 5" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%205.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A728</Command>
-   <Command>stopfunction%3A727</Command>
-   <Command>stopfunction%3A726</Command>
-   <Command>stopfunction%3A725</Command>
-   <Command>stopfunction%3A724</Command>
-   <Command>stopfunction%3A723</Command>
-   <Command>stopfunction%3A722</Command>
-   <Command>stopfunction%3A721</Command>
+   <Command>stopfunction%3A812</Command>
+   <Command>stopfunction%3A811</Command>
+   <Command>stopfunction%3A810</Command>
+   <Command>stopfunction%3A809</Command>
+   <Command>stopfunction%3A808</Command>
+   <Command>stopfunction%3A807</Command>
+   <Command>stopfunction%3A806</Command>
+   <Command>stopfunction%3A805</Command>
   </Function>
   <Function ID="396" Type="Script" Name="Stop column 6" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -216,13 +232,13 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%206.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A404</Command>
-   <Command>stopfunction%3A735</Command>
-   <Command>stopfunction%3A734</Command>
-   <Command>stopfunction%3A733</Command>
-   <Command>stopfunction%3A732</Command>
-   <Command>stopfunction%3A731</Command>
-   <Command>stopfunction%3A730</Command>
-   <Command>stopfunction%3A729</Command>
+   <Command>stopfunction%3A819</Command>
+   <Command>stopfunction%3A818</Command>
+   <Command>stopfunction%3A817</Command>
+   <Command>stopfunction%3A816</Command>
+   <Command>stopfunction%3A815</Command>
+   <Command>stopfunction%3A814</Command>
+   <Command>stopfunction%3A813</Command>
   </Function>
   <Function ID="397" Type="Script" Name="Stop column 7" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -232,25 +248,25 @@
    <Command>stopfunction%3A405</Command>
    <Command>stopfunction%3A413</Command>
    <Command>stopfunction%3A421</Command>
-   <Command>stopfunction%3A740</Command>
-   <Command>stopfunction%3A739</Command>
-   <Command>stopfunction%3A738</Command>
-   <Command>stopfunction%3A737</Command>
-   <Command>stopfunction%3A736</Command>
+   <Command>stopfunction%3A824</Command>
+   <Command>stopfunction%3A823</Command>
+   <Command>stopfunction%3A822</Command>
+   <Command>stopfunction%3A821</Command>
+   <Command>stopfunction%3A820</Command>
   </Function>
   <Function ID="398" Type="Script" Name="Stop column 8" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%208.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A746</Command>
+   <Command>stopfunction%3A830</Command>
    <Command>stopfunction%3A414</Command>
    <Command>stopfunction%3A422</Command>
-   <Command>stopfunction%3A745</Command>
-   <Command>stopfunction%3A744</Command>
-   <Command>stopfunction%3A743</Command>
-   <Command>stopfunction%3A742</Command>
-   <Command>stopfunction%3A741</Command>
+   <Command>stopfunction%3A829</Command>
+   <Command>stopfunction%3A828</Command>
+   <Command>stopfunction%3A827</Command>
+   <Command>stopfunction%3A826</Command>
+   <Command>stopfunction%3A825</Command>
   </Function>
   <Function ID="402" Type="Scene" Name="Empty C4R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -2298,135 +2314,135 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
-  <Function ID="714" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
+  <Function ID="798" Type="Scene" Name="Empty C4R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="715" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
+  <Function ID="799" Type="Scene" Name="Empty C4R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="716" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
+  <Function ID="800" Type="Scene" Name="Empty C4R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="717" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
+  <Function ID="801" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="718" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
+  <Function ID="802" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="719" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
+  <Function ID="803" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="720" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
+  <Function ID="804" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="721" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
+  <Function ID="805" Type="Scene" Name="Empty C5R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="722" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
+  <Function ID="806" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="723" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
+  <Function ID="807" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="724" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
+  <Function ID="808" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="725" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
+  <Function ID="809" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="726" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
+  <Function ID="810" Type="Scene" Name="Empty C5R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="727" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
+  <Function ID="811" Type="Scene" Name="Empty C5R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="728" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
+  <Function ID="812" Type="Scene" Name="Empty C5R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="729" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
+  <Function ID="813" Type="Scene" Name="Empty C6R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="730" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
+  <Function ID="814" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="731" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
+  <Function ID="815" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="732" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
+  <Function ID="816" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="733" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
+  <Function ID="817" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="734" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
+  <Function ID="818" Type="Scene" Name="Empty C6R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="735" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
+  <Function ID="819" Type="Scene" Name="Empty C6R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="736" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
+  <Function ID="820" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="737" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
+  <Function ID="821" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="738" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
+  <Function ID="822" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="739" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
+  <Function ID="823" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="740" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
+  <Function ID="824" Type="Scene" Name="Empty C7R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="741" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
+  <Function ID="825" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="742" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
+  <Function ID="826" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="743" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
+  <Function ID="827" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="744" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
+  <Function ID="828" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="745" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
+  <Function ID="829" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="746" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
+  <Function ID="830" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -2954,6 +2970,13 @@
    <Step Number="190" FadeIn="0" Hold="0" FadeOut="0">758</Step>
    <Step Number="191" FadeIn="0" Hold="0" FadeOut="0">756</Step>
   </Function>
+  <Function ID="797" Type="Script" Name="Stop palette chasers" Path="Palette">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A713</Command>
+   <Command>stopfunction%3A763</Command>
+  </Function>
  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -3148,7 +3171,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="184" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Magenta" ID="87" Icon="">
+    <Button Caption="Primary Magenta" ID="87" Icon="">
      <WindowState Visible="True" X="70" Y="30" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3157,11 +3180,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Magenta-green" ID="88" Icon="">
+     <Input Universe="0" Channel="185" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Magenta" ID="88" Icon="">
      <WindowState Visible="True" X="135" Y="30" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3170,10 +3194,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="186" LowerValue="106" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R8" ID="89" Icon="">
      <WindowState Visible="True" X="200" Y="30" Width="60" Height="60"/>
      <Appearance>
@@ -3197,7 +3222,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="728"/>
+     <Function ID="812"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="188" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3239,7 +3264,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="746"/>
+     <Function ID="830"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="191" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3258,7 +3283,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="176" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Purple" ID="95" Icon="">
+    <Button Caption="Primary Purple" ID="95" Icon="">
      <WindowState Visible="True" X="70" Y="95" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3267,11 +3292,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Purple-yellow" ID="96" Icon="">
+     <Input Universe="0" Channel="177" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Purple" ID="96" Icon="">
      <WindowState Visible="True" X="135" Y="95" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3280,10 +3306,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="178" LowerValue="98" UpperValue="98" MonitorValue="98" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R7" ID="97" Icon="">
      <WindowState Visible="True" X="200" Y="95" Width="60" Height="60"/>
      <Appearance>
@@ -3293,7 +3320,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="720"/>
+     <Function ID="804"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="179" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3307,7 +3334,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="727"/>
+     <Function ID="811"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="180" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3321,7 +3348,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="735"/>
+     <Function ID="819"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="181" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3368,7 +3395,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="168" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Blue" ID="103" Icon="">
+    <Button Caption="Primary Blue" ID="103" Icon="">
      <WindowState Visible="True" X="70" Y="160" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3377,11 +3404,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Blue-orange" ID="104" Icon="">
+     <Input Universe="0" Channel="169" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Blue" ID="104" Icon="">
      <WindowState Visible="True" X="135" Y="160" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3390,10 +3418,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R6" ID="105" Icon="">
      <WindowState Visible="True" X="200" Y="160" Width="60" Height="60"/>
      <Appearance>
@@ -3403,7 +3432,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="719"/>
+     <Function ID="803"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="171" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3417,7 +3446,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="726"/>
+     <Function ID="810"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="172" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3431,7 +3460,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="734"/>
+     <Function ID="818"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="173" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3478,7 +3507,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="160" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Cyan" ID="111" Icon="">
+    <Button Caption="Primary Cyan" ID="111" Icon="">
      <WindowState Visible="True" X="70" Y="225" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3487,11 +3516,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Cyan-red" ID="112" Icon="">
+     <Input Universe="0" Channel="161" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Cyan" ID="112" Icon="">
      <WindowState Visible="True" X="135" Y="225" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3500,10 +3530,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="162" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R5" ID="113" Icon="">
      <WindowState Visible="True" X="200" Y="225" Width="60" Height="60"/>
      <Appearance>
@@ -3513,7 +3544,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="718"/>
+     <Function ID="802"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="163" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3527,7 +3558,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="725"/>
+     <Function ID="809"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="164" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3541,7 +3572,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="733"/>
+     <Function ID="817"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="165" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3555,7 +3586,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="740"/>
+     <Function ID="824"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="166" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3569,7 +3600,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="745"/>
+     <Function ID="829"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="167" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3588,7 +3619,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="152" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Green" ID="119" Icon="">
+    <Button Caption="Primary Green" ID="119" Icon="">
      <WindowState Visible="True" X="70" Y="290" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3597,11 +3628,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Green-magenta" ID="120" Icon="">
+     <Input Universe="0" Channel="153" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Green" ID="120" Icon="">
      <WindowState Visible="True" X="135" Y="290" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3610,10 +3642,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R4" ID="121" Icon="">
      <WindowState Visible="True" X="200" Y="290" Width="60" Height="60"/>
      <Appearance>
@@ -3623,7 +3656,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="717"/>
+     <Function ID="801"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="155" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3637,7 +3670,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="724"/>
+     <Function ID="808"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="156" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3651,7 +3684,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="732"/>
+     <Function ID="816"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="157" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3665,7 +3698,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="739"/>
+     <Function ID="823"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="158" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3679,7 +3712,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="744"/>
+     <Function ID="828"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="159" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3698,7 +3731,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="144" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Yellow" ID="127" Icon="">
+    <Button Caption="Primary Yellow" ID="127" Icon="">
      <WindowState Visible="True" X="70" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3707,11 +3740,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Yellow-purple" ID="128" Icon="">
+     <Input Universe="0" Channel="145" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Yellow" ID="128" Icon="">
      <WindowState Visible="True" X="135" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3720,10 +3754,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="146" LowerValue="24" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R3" ID="129" Icon="">
      <WindowState Visible="True" X="200" Y="355" Width="60" Height="60"/>
      <Appearance>
@@ -3733,7 +3768,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="716"/>
+     <Function ID="800"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="147" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3747,7 +3782,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="723"/>
+     <Function ID="807"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="148" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3761,7 +3796,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="731"/>
+     <Function ID="815"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="149" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3775,7 +3810,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="738"/>
+     <Function ID="822"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="150" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3789,7 +3824,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="743"/>
+     <Function ID="827"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="151" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3808,7 +3843,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="136" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Orange" ID="135" Icon="">
+    <Button Caption="Primary Orange" ID="135" Icon="">
      <WindowState Visible="True" X="70" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3817,11 +3852,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Orange-blue" ID="136" Icon="">
+     <Input Universe="0" Channel="137" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Orange" ID="136" Icon="">
      <WindowState Visible="True" X="135" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3830,10 +3866,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="138" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R2" ID="137" Icon="">
      <WindowState Visible="True" X="200" Y="420" Width="60" Height="60"/>
      <Appearance>
@@ -3843,7 +3880,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="715"/>
+     <Function ID="799"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="139" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3857,7 +3894,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="722"/>
+     <Function ID="806"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="140" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3871,7 +3908,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="730"/>
+     <Function ID="814"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="141" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3885,7 +3922,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="737"/>
+     <Function ID="821"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="142" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3899,7 +3936,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="742"/>
+     <Function ID="826"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="143" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3918,7 +3955,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="128" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="Palette Red" ID="143" Icon="">
+    <Button Caption="Primary Red" ID="143" Icon="">
      <WindowState Visible="True" X="70" Y="485" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3927,11 +3964,12 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
-    <Button Caption="Palette Red-cyan" ID="144" Icon="">
+     <Input Universe="0" Channel="129" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
+    <Button Caption="Secondary Red" ID="144" Icon="">
      <WindowState Visible="True" X="135" Y="485" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3940,10 +3978,11 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="4294967295"/>
+     <Function ID="797"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     </Button>
+     <Input Universe="0" Channel="130" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+    </Button>
     <Button Caption="C4R1" ID="145" Icon="">
      <WindowState Visible="True" X="200" Y="485" Width="60" Height="60"/>
      <Appearance>
@@ -3953,7 +3992,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="714"/>
+     <Function ID="798"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="131" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3967,7 +4006,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="721"/>
+     <Function ID="805"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="132" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3981,7 +4020,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="729"/>
+     <Function ID="813"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="133" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -3995,7 +4034,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="736"/>
+     <Function ID="820"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="134" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
@@ -4009,7 +4048,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="741"/>
+     <Function ID="825"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="135" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>

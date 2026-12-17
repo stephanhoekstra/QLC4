@@ -74,13 +74,25 @@ def test_palette_colors_unique_per_column():
         assert len(set(colors)) == len(colors) == 8
 
 
-def test_palette_pads_have_no_button_input(built):
+def test_palette_pads_stop_palette_chasers(built):
+    """Stephan 2026-12-17: pressing any palette pad by hand stops the Pan/Send color chasers. The pad's grid
+    button runs a stop script; its light is the bright color, because the pressed pad is the selected one
+    (the button's feedback arrives after the presets')."""
+    from qlcws import script_lines
     root = _root(built)
-    chans = {str(pad_channel(p["col"], p["row"])) for p in PALETTES}
-    for b in root.find(NS + "VirtualConsole").iter(NS + "Button"):
-        inp = b.find(NS + "Input")
-        assert inp is None or inp.get("Channel") not in chans
-
+    funcs = _funcs(root)
+    named = {f.get("Name"): f for f in funcs.values()}
+    stop = named["Stop palette chasers"]
+    assert set(script_lines(stop)) >= {f"stopfunction:{named['Palette Primary Random 1 bar'].get('ID')}",
+                                       f"stopfunction:{named['Palette Secondary Random 1 bar'].get('ID')}"}
+    for p in PALETTES:
+        ch = str(pad_channel(p["col"], p["row"]))
+        b = [b for b in root.find(NS + "VirtualConsole").iter(NS + "Button")
+             if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == ch]
+        assert len(b) == 1, ch
+        assert b[0].find(NS + "Function").get("ID") == stop.get("ID")
+        inp = b[0].find(NS + "Input")
+        assert inp.get("LowerValue") == inp.get("UpperValue") == str(p["led"])
 
 def test_workspace_checks_clean(built):
     assert check_workspace.check(built) == []
@@ -103,7 +115,8 @@ def test_active_pads_blink(built):
     root = _root(built)
     for b in root.find(NS + "VirtualConsole").iter(NS + "Button"):
         inp = b.find(NS + "Input")
-        if inp is not None and 128 <= int(inp.get("Channel")) < 192 and inp.get("UpperValue") != "0":
+        palette = (int(inp.get("Channel")) - 128) % 8 in (1, 2) if inp is not None else False
+        if inp is not None and 128 <= int(inp.get("Channel")) < 192 and inp.get("UpperValue") != "0" and not palette:
             assert inp.get("UpperParams") == inp.get("MonitorParams") == "14", b.get("Caption")
 
 

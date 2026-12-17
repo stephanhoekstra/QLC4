@@ -9,7 +9,10 @@ Usage: python build/70_palette_chaser.py [Hidden-Workspace.qxw]
 """
 import sys, os, random
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
-from jam import Show, DRIVER_UNIVERSE
+from jam import Show, DRIVER_UNIVERSE, NS
+from palettes import PALETTES
+from qlcws import grid_frame, pad_channel
+from lxml import etree
 
 DRIVER = 8              # fixture ID
 PAN, SEND = 229, 230    # bottom row buttons 2 and 3
@@ -48,6 +51,25 @@ def main(path):
         ch = show.add_chaser(f"Palette {label} Random 1 bar", steps, path="Palette")
         show.follow_bpm(ch, ONE_BAR)
         show.assign_button(button, ch)
+    # pressing a palette pad by hand stops both chasers (Stephan 2026-12-17)
+    ids = [show.func_by_name(f"Palette {l} Random 1 bar").get("ID") for l in ("Primary", "Secondary")]
+    stop = show.add_script("Stop palette chasers", [f"stopfunction:{i}" for i in ids], "Palette")
+    def at(b):   # grid button position -> (col, row); pads are 65 px apart, row 8 on top
+        ws = b.find(NS + "WindowState")
+        return (int(ws.get("X")) - 5) // 65 + 1, 8 - (int(ws.get("Y")) - 30) // 65
+    by_pos = {at(b): b for b in grid_frame(show.root).findall(NS + "Button")}
+    for p in PALETTES:
+        b = by_pos[(p["col"], p["row"])]
+        b.set("Caption", ("Primary " if p["slot"] == 1 else "Secondary ") + p["name"])
+        old_inp = b.find(NS + "Input")
+        if old_inp is not None:
+            b.remove(old_inp)
+        b.find(NS + "Function").set("ID", stop)
+        led = str(p["led"])   # pressed pad = selected color: bright
+        b.append(etree.Element(NS + "Input", Universe="0", Channel=str(pad_channel(p["col"], p["row"])),
+                               LowerValue=led, UpperValue=led, MonitorValue=led,
+                               LowerParams="6", UpperParams="6", MonitorParams="6"))
+        etree.indent(b, space=" ", level=4)
     show.save()
 
 

@@ -69,6 +69,8 @@ def check(path):
                     continue
                 if int(key[1]) not in palette_notes:
                     probs.append(f"Animation preset on note {key[1]} is not a palette pad")
+            if tag(owner) == "Button" and int(key[1]) in palette_notes and key[0] == "0":
+                owner = palette_owner            # palette pad's own button (stops the palette chasers)
             if key in seen and seen[key] is not owner:
                 probs.append(f"MIDI input {key[1]} mapped twice: '{seen[key].get('Caption', tag(seen[key]))}' and '{owner.get('Caption', tag(owner))}'")
             seen.setdefault(key, owner)
