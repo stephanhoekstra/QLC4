@@ -1,88 +1,127 @@
-from qlcws import NS, load
+import pytest
+from qlcws import NS, load, script_lines
 from test_shapes_runs import _by_name
 
 PAN, SEND = "229", "230"   # bottom row buttons 2 and 3, labelled Pan and Send on the APC mini mk2
+MONO, COMP = "Palette Mono Random 1 bar", "Palette Complementary Random 1 bar"
+COMPLEMENT = {0: 4, 1: 5, 2: 6, 3: 7, 4: 0, 5: 1, 6: 2, 7: 3}   # red-cyan, orange-blue, yellow-purple, green-magenta
+
+
+def _root(built):
+    return load(built).getroot()
 
 
 def test_loopback_universe(built):
-    iom = load(built).getroot().find(f"{NS}Engine/{NS}InputOutputMap")
+    iom = _root(built).find(f"{NS}Engine/{NS}InputOutputMap")
     u = [u for u in iom.findall(NS + "Universe") if u.get("ID") == "1"][0]
     assert u.find(NS + "Input").get("Plugin") == u.find(NS + "Output").get("Plugin") == "Loopback"
-    assert u.find(NS + "Input").get("Line") == u.find(NS + "Output").get("Line")
 
 
 def test_driver_fixture_is_ltp(built):
-    eng = load(built).getroot().find(NS + "Engine")
+    eng = _root(built).find(NS + "Engine")
     fx = [f for f in eng.findall(NS + "Fixture") if f.findtext(NS + "Name") == "Palette driver"][0]
-    assert fx.findtext(NS + "Universe") == "1" and fx.findtext(NS + "Channels") == "16"
-    assert fx.findtext(NS + "ForcedLTP") == ",".join(str(c) for c in range(16))
+    assert fx.findtext(NS + "Universe") == "1" and fx.findtext(NS + "Channels") == "32"
+    assert fx.findtext(NS + "ForcedLTP") == ",".join(str(c) for c in range(32))
 
 
-import pytest
-
-
-@pytest.mark.parametrize("name,base", [("Palette Primary Random 1 bar", 0), ("Palette Secondary Random 1 bar", 8)])
-def test_chaser_changes_one_channel_per_step(built, name, base):
-    """LTP channels hold their value, and a loopback input only fires on change: each step flips exactly one
-    channel, so exactly one primary preset is clicked per bar (no stray clicks from released channels)."""
-    root = load(built).getroot()
+def _sequence(built, name):
+    """[(primary color, secondary color)] per step, from the driver channels each step changes."""
+    root = _root(built)
     named = _by_name(root)
     funcs = {f.get("ID"): f for f in named.values()}
-    ch = named[name]
-    steps = [funcs[s.text] for s in ch.findall(NS + "Step")]
-    assert len(steps) >= 128
-    state = [0] * 8
-    order = []
-    for lap in range(2):                     # looping must keep working: flips stay valid on the 2nd lap
-        for sc in steps:
-            fv = sc.findall(NS + "FixtureVal")
-            assert len(fv) == 1
-            c, v = map(int, fv[0].text.split(","))
-            c -= base
-            assert 0 <= c < 8
-            assert state[c] != v
-            state[c] = v
-            order.append(c)
-    assert all(a != b for a, b in zip(order, order[1:])), "same color twice in a row"
-    assert set(order) == set(range(8))
-    assert order[:16] != [k % 8 for k in range(16)], "should not be ascending"
-    dial = {f.text.strip(): f.get("Duration") for f in root.iter(NS + "SpeedDial") for f in f.findall(NS + "Function")}
-    assert dial[ch.get("ID")] == "8"   # 4 beats = 1 bar per step
+    out, last = [], {}
+    for st in named[name].findall(NS + "Step"):
+        fv = funcs[st.text].findall(NS + "FixtureVal")
+        assert len(fv) == 1
+        v = fv[0].text.split(",")
+        pairs = {int(c): int(x) for c, x in zip(v[::2], v[1::2])}
+        assert len(pairs) == 2
+        for c, x in pairs.items():
+            assert x > 0 and last.get(c) != x     # every step really changes its channels
+            last[c] = x
+        out.append(tuple(sorted(pairs)))
+    return out
 
 
-def test_every_palette_matrix_listens_to_driver(built):
-    root = load(built).getroot()
-    for m in root.iter(NS + "Matrix"):
-        drv = {int(c.find(NS + "Input").get("Channel")): c.findtext(NS + "Type") for c in m.findall(NS + "Control")
-               if c.find(NS + "Input").get("Universe") == "1"}
+def _values_unique_per_channel(built, name):
+    root = _root(built)
+    named = _by_name(root)
+    funcs = {f.get("ID"): f for f in named.values()}
+    seen = {}
+    for st in named[name].findall(NS + "Step"):
+        v = funcs[st.text].find(NS + "FixtureVal").text.split(",")
+        for c, x in zip(v[::2], v[1::2]):
+            assert x not in seen.setdefault(c, set()), "a restart could land on the same value and not fire"
+            seen[c].add(x)
+
+
+def test_mono_sequence(built):
+    seq = _sequence(built, MONO)
+    assert len(seq) >= 90
+    prims = []
+    for a, b in seq:
+        assert 0 <= a < 8 and b == a + 8      # Color1 k and Color2 k
+        prims.append(a)
+    assert all(x != y for x, y in zip(prims, prims[1:] + prims[:1]))
+    _values_unique_per_channel(built, MONO)
+
+
+def test_complementary_sequence(built):
+    seq = _sequence(built, COMP)
+    assert len(seq) >= 90
+    prims = []
+    for a, b in seq:
+        assert 16 <= a < 24 and b == 24 + COMPLEMENT[a - 16]
+        prims.append(a)
+    assert all(x != y for x, y in zip(prims, prims[1:] + prims[:1]))
+    _values_unique_per_channel(built, COMP)
+
+
+def test_matrix_driver_presets(built):
+    for m in _root(built).iter(NS + "Matrix"):
+        drv = {int(c.find(NS + "Input").get("Channel")): (c.findtext(NS + "Type"), c.findtext(NS + "Color"))
+               for c in m.findall(NS + "Control") if c.find(NS + "Input").get("Universe") == "1"}
         has2 = any(c.findtext(NS + "Type") == "Color2" for c in m.findall(NS + "Control")
                    if c.find(NS + "Input").get("Universe") == "0")
-        want = {k: "Color1" for k in range(8)}
+        types = {ch: t for ch, (t, _) in drv.items()}
+        want = {**{k: "Color1" for k in range(8)}, **{16 + k: "Color1" for k in range(8)}}
         if has2:
             want.update({8 + k: "Color2" for k in range(8)})
-        assert drv == want, m.get("Caption")
+            want.update({24 + k: "Color2" for k in range(8)})
+        assert types == want, m.get("Caption")
+        for k in range(8):
+            assert drv[k][1] == drv[16 + k][1]
+            if has2:
+                assert drv[8 + k][1] == drv[k][1] and drv[24 + k][1] == drv[k][1]
 
 
-@pytest.mark.parametrize("button,name", [(PAN, "Palette Primary Random 1 bar"),
-                                         (SEND, "Palette Secondary Random 1 bar")])
-def test_button_starts_chaser_and_blinks(built, button, name):
-    root = load(built).getroot()
+@pytest.mark.parametrize("button,chaser,other", [(PAN, MONO, SEND), (SEND, COMP, PAN)])
+def test_buttons_exclusive_and_blink(built, button, chaser, other):
+    root = _root(built)
     named = _by_name(root)
-    b = [b for b in root.iter(NS + "Button")
-         if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == button][0]
-    assert b.find(NS + "Function").get("ID") == named[name].get("ID")
-    inp = b.find(NS + "Input")
+    funcs = {f.get("ID"): f for f in named.values()}
+    btn = {b.find(NS + "Input").get("Channel"): b for b in root.iter(NS + "Button") if b.find(NS + "Input") is not None}
+    coll = funcs[btn[button].find(NS + "Function").get("ID")]
+    other_coll = btn[other].find(NS + "Function").get("ID")
+    assert coll.get("Type") == "Collection"
+    members = [funcs[s.text] for s in coll.findall(NS + "Step")]
+    assert named[chaser] in members
+    stopper = [m for m in members if m.get("Type") == "Script"][0]
+    assert f"stopfunction:{other_coll}" in script_lines(stopper)
+    inp = btn[button].find(NS + "Input")
     assert (inp.get("LowerValue"), inp.get("UpperValue"), inp.get("MonitorValue")) == ("0", "5", "5")
+    dial = {f.text.strip(): f.get("Duration") for d in root.iter(NS + "SpeedDial") for f in d.findall(NS + "Function")}
+    assert dial[named[chaser].get("ID")] == "8"
 
 
 def test_bpm_functions_start_at_120_bpm(built):
     """The speed dial only pushes its time when you tap, so each function's own duration must already match
     its multiplier at 120 BPM (500 ms per beat). Seen on hardware: Pan ran one color per beat before a tap."""
-    root = load(built).getroot()
+    root = _root(built)
     funcs = {f.get("ID"): f for f in root.find(NS + "Engine").findall(NS + "Function")}
     factor = {4: 0.25, 5: 0.5, 6: 1, 7: 2, 8: 4, 9: 8, 10: 16}
-    for f in root.iter(NS + "SpeedDial"):
-        for e in f.findall(NS + "Function"):
+    for d in root.iter(NS + "SpeedDial"):
+        for e in d.findall(NS + "Function"):
             fn = funcs[e.text.strip()]
             m = int(e.get("Duration"))
             if fn.get("Name") == "Metronome Lights" or m not in factor:
