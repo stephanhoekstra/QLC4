@@ -34,3 +34,17 @@ def test_other_pads_still_clear(built):
         for row in range(1, 9):
             if (col, row) != (4, 1):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
+
+
+def test_palette_widgets_visible(built):
+    """Every Animation widget sits inside the Palette engine frame, none on top of another."""
+    root = load(built).getroot()
+    fr = next(f for f in root.find(NS + "VirtualConsole").iter(NS + "Frame") if f.get("Caption") == "Palette engine")
+    h = int(fr.find(NS + "WindowState").get("Height"))
+    spots = set()
+    for m in fr.findall(NS + "Matrix"):
+        ws = m.find(NS + "WindowState")
+        x, y = int(ws.get("X")), int(ws.get("Y"))
+        assert y + int(ws.get("Height")) <= h, m.get("Caption")
+        assert (x, y) not in spots, m.get("Caption")
+        spots.add((x, y))

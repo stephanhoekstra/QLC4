@@ -235,10 +235,8 @@ class Show:
         for m in fr.findall(NS + "Matrix"):
             if m.get("Caption") == name:      # re-run: replace in place, keep its widget ID
                 keep_id = m.get("ID"); fr.remove(m)
-        n = len(fr.findall(NS + "Matrix"))
         m = etree.SubElement(fr, NS + "Matrix", Caption=name, ID=keep_id or str(self._vc_next_id()))
-        etree.SubElement(m, NS + "WindowState", Visible="True", X=str(10 + (n % 6) * 230),
-                         Y=str(30 + (n // 6) * 170), Width="220", Height="160")
+        etree.SubElement(m, NS + "WindowState", Visible="True", X="10", Y="30", Width="220", Height="160")
         ap = etree.SubElement(m, NS + "Appearance")
         for k, v in (("FrameStyle", "Sunken"), ("ForegroundColor", "Default"), ("BackgroundColor", "Default"),
                      ("BackgroundImage", "None"), ("Font", "Default")):
@@ -265,9 +263,18 @@ class Show:
                     etree.SubElement(c, NS + "Type").text = f"Color{slot}"
                     etree.SubElement(c, NS + "Color").text = color
                     etree.SubElement(c, NS + "Input", Universe=DRIVER_UNIVERSE, Channel=str(base + (slot - 1) * 8 + k))
+        self._layout_palette_widgets(fr)
         etree.indent(fr, space=" ", level=3)
         self._release_palette_pads()
         return m.get("ID")
+
+    def _layout_palette_widgets(self, fr):
+        """Six widgets per row, frame tall enough to show them all (a QLC+ save once stacked them out of view)."""
+        ms = fr.findall(NS + "Matrix")
+        for n, m in enumerate(ms):
+            ws = m.find(NS + "WindowState")
+            ws.set("X", str(10 + (n % 6) * 230)); ws.set("Y", str(30 + (n // 6) * 170))
+        fr.find(NS + "WindowState").set("Height", str(40 + ((len(ms) + 5) // 6) * 170))
 
     def _release_palette_pads(self):
         """Palette pads are driven by the Animation widgets; the grid buttons must not grab the note."""

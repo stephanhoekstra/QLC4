@@ -3461,7 +3461,7 @@
    <Property Name="blockSize" Value="8"/>
    <Property Name="offset" Value="0"/>
   </Function>
- <Monitor DisplayMode="1" ShowLabels="1">
+  <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
    <ValueStyle>0</ValueStyle>
@@ -4726,7 +4726,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="True" X="10" Y="680" Width="1400" Height="380"/>
+    <WindowState Visible="True" X="10" Y="680" Width="1400" Height="550"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -4734,7 +4734,7 @@
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
     <Matrix Caption="PIX Color Mono" ID="240">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="10" Y="30" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -4985,7 +4985,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Halves 2 beats" ID="241">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="240" Y="30" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -5236,7 +5236,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Alternating" ID="242">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="470" Y="30" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -5487,7 +5487,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Per bar 2 beats" ID="243">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="700" Y="30" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -5738,7 +5738,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Roll 1 beat" ID="244">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="930" Y="30" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -5989,7 +5989,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color Swap 2 beats" ID="245">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="1160" Y="30" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6240,7 +6240,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Color White accent 1 beat" ID="246">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="10" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6371,7 +6371,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Together" ID="247">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="240" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6622,7 +6622,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Independent" ID="248">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="470" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -6873,7 +6873,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Pair fade 4 beats" ID="249">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="700" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7124,7 +7124,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Wash Breathing 4 beats" ID="250">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="930" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7255,7 +7255,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="Discospot On Palette color (color)" ID="251">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="1160" Y="200" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -7386,7 +7386,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="Discospot Flash Palette color Half beat (color)" ID="252">
-     <WindowState Visible="True" X="240" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="10" Y="370" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
