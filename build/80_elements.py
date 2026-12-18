@@ -4,6 +4,7 @@ Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash at a quarter brightness (64), bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
   C4R4 PIX Wash Split Full: the same steady wash at full brightness.
+  C5R4 PIX Fill Random: random pixels light one per beat in primary or secondary until full, then 8 bars black.
   C6R1 PIX Flash White 16 bars: every 16 bars all pixels flash full white (RGB only, ignores the palette), 1 s fade-out tail.
   C6R2 / C6R3: the same every 8 / every 4 bars.
   C6R4 PIX Flash Primary Build-up: primary-color flashes 16, 12, 8, 6, 4, 3, 2, 1 bars apart, then half a bar,
@@ -167,6 +168,34 @@ def main(path):
         show.add_collection(bn, [ch], path="Elements/PIX")
         show.assign_pad(6, row, show.func_by_name(bn).get("ID"), WHITE_PAD)
         name_pad(show, 6, row, bn)
+
+    # C5R4 Fill Random: from black, one pixel per beat lights up at a pseudo-random position until all 16 are on,
+    # then 8 bars black. Each pixel has a pseudo-random color: primary (C2) or secondary (C3). Fixed seed, so the
+    # pattern is the same every cycle. Color = two Plain matrices on two random pixel groups; fill = dimmer Sequence.
+    import random
+    fn = "PIX Fill Random"
+    rnd = random.Random("PIX Fill Random-2026")
+    pixels = list(range(16))
+    while True:
+        prim = sorted(p for p in pixels if rnd.random() < 0.5)
+        if 4 <= len(prim) <= 12:
+            break
+    sec = [p for p in pixels if p not in prim]
+    head = lambda p: (PIX[p // 8], p % 8)
+    g1 = show.add_group(fn + " primary pixels", [head(p) for p in prim])
+    g2 = show.add_group(fn + " secondary pixels", [head(p) for p in sec])
+    c1 = show.add_rgbmatrix(fn + " Primary", g1, None, [DEFAULT["color1"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
+    c2 = show.add_rgbmatrix(fn + " Secondary", g2, None, [DEFAULT["color2"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
+    show.add_palette_matrix_widget(c1, follow=[(1, 1)])
+    show.add_palette_matrix_widget(c2, follow=[(2, 1)])
+    order = pixels[:]
+    rnd.shuffle(order)
+    fill = [pix_dimmers(order[:k + 1]) for k in range(16)] + [pix_dimmers({})] * 32
+    seq = show.add_sequence(fn + " Sequence", pix_dimmers({}), fill, path="Elements/PIX/Parts")
+    show.follow_bpm(seq, ONE_BEAT)
+    show.add_collection(fn, [c1, c2, seq], path="Elements/PIX")
+    show.assign_pad(5, 4, show.func_by_name(fn).get("ID"), WHITE_PAD)
+    name_pad(show, 5, 4, fn)
 
     # C7R1-3 Streak: a white pixel (RGB only) with a tail shoots left to right over both bars in about half a beat,
     # once every 16 / 8 / 4 bars. The sweep runs on its own fixed clock (20 ms per pixel, the QLC+ timer tick);

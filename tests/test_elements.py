@@ -234,11 +234,39 @@ def test_pix_flash_buildup(built, row, which, col):
             if c.find(NS + "Input").get("Universe") == "0"} == {128 + (r - 1) * 8 + col - 1 for r in range(1, 9)}
 
 
+def test_pix_fill_random(built):
+    """C5R4: black, then one random pixel per beat (each primary or secondary) until full, then 8 bars black."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(5, 4)]
+    assert f.get("Name") == "PIX Fill Random"
+    parts = [funcs[s.text] for s in f.findall(NS + "Step")]
+    mats = [p for p in parts if p.get("Type") == "RGBMatrix"]
+    groups = {g.get("ID"): g for g in root.find(NS + "Engine").findall(NS + "FixtureGroup")}
+    covered = []
+    cols = set()
+    for m in mats:
+        assert m.find(NS + "Algorithm").get("Type") == "Plain"
+        covered += [(h.get("Fixture"), h.text) for h in groups[m.findtext(NS + "FixtureGroup")].findall(NS + "Head")]
+        w = _matrix(root, m.get("ID"))
+        cols |= {int(c.find(NS + "Input").get("Channel")) for c in w.findall(NS + "Control")
+                 if c.find(NS + "Input").get("Universe") == "0"}
+    assert sorted(covered) == sorted((fx, str(h)) for fx in ("3", "6") for h in range(8))   # every pixel exactly once
+    assert cols == {128 + (r - 1) * 8 + c - 1 for r in range(1, 9) for c in (2, 3)}
+    seq = next(p for p in parts if p.get("Type") == "Sequence")
+    assert seq.find(NS + "Speed").get("Duration") == "500"
+    lit = []
+    for st in seq.findall(NS + "Step"):
+        vals = st.text.split(":")
+        lit.append(sum(v == "255" for part in vals[1::2] for v in part.split(",")[1::2]))
+    assert lit == list(range(1, 17)) + [0] * 32
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
