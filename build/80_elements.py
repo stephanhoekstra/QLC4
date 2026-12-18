@@ -3,7 +3,8 @@
 Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash, bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
-  C4R2 PIX Wash Split Heartbeat: the same wash with one slow fade up and down over 4 bars (2 up, 2 down), on the tap tempo.
+  C4R2 PIX Wash Split Heartbeat: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
+    bar B runs 4 bars behind bar A (tap tempo).
 Usage: python build/80_elements.py [Hidden-Workspace.qxw]
 """
 import sys, os
@@ -50,12 +51,15 @@ def main(path):
     show.assign_pad(4, 1, fid, WHITE_PAD)
     name_pad(show, 4, 1, name)
 
-    # Heartbeat: same color parts plus a dimmer chaser (dimmers are ForcedLTP, so it overrides the base full level)
+    # Heartbeat: same color parts plus a dimmer chaser (dimmers are ForcedLTP, so it overrides the base full level).
+    # 8-bar cycle, 2 bars per step: A up, A down, B up, B down. Each bar is black for the 4 bars the other one beats.
     hb = HEARTBEAT_NAME
-    up = show.add_scene(hb + " Full", pix_dimmers(range(16)), path="Elements/PIX/Parts")
-    down = show.add_scene(hb + " Off", pix_dimmers({}), path="Elements/PIX/Parts")
-    fade = show.add_chaser(hb + " Fade", [up, down], path="Elements/PIX/Parts")
-    show.follow_bpm(fade, EIGHT_BEATS, EIGHT_BEATS)     # 2 bars up, 2 bars down
+    show.remove_functions([f.get("ID") for f in show._funcs() if f.get("Name") in (hb + " Full", hb + " Off")])
+    a_full = show.add_scene(hb + " A full", pix_dimmers(range(8)), path="Elements/PIX/Parts")
+    b_full = show.add_scene(hb + " B full", pix_dimmers(range(8, 16)), path="Elements/PIX/Parts")
+    dark = show.add_scene(hb + " Dark", pix_dimmers({}), path="Elements/PIX/Parts")
+    fade = show.add_chaser(hb + " Fade", [a_full, dark, b_full, dark], path="Elements/PIX/Parts")
+    show.follow_bpm(fade, EIGHT_BEATS, EIGHT_BEATS)     # every step fades over its full 2 bars
     hid = show.add_collection(hb, [a, b, fade], path="Elements/PIX")
     show.assign_pad(4, 2, hid, WHITE_PAD)
     name_pad(show, 4, 2, hb)

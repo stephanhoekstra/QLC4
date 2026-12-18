@@ -37,7 +37,7 @@ def test_pix_wash_split(built):
 
 
 def test_pix_wash_split_heartbeat(built):
-    """C4R2: same split wash, one slow fade up and down over 4 bars on the tap tempo."""
+    """C4R2: same split wash; each bar fades up 2 bars, down 2 bars, black 4 bars; bar B 4 bars behind A."""
     root = load(built).getroot()
     pads, funcs = _pads(root)
     f = pads[(4, 2)]
@@ -50,11 +50,17 @@ def test_pix_wash_split_heartbeat(built):
     dial = root.find(".//" + NS + "SpeedDial")
     entry = next(e for e in dial.findall(NS + "Function") if e.text.strip() == fade.get("ID"))
     assert entry.get("Duration") == entry.get("FadeIn") == "9"
-    full, off = [funcs[s.text] for s in fade.findall(NS + "Step")]
-    for scene, level in ((full, "255"), (off, "0")):
-        for fv in scene.findall(NS + "FixtureVal"):
+    # 4 steps: A up, A down, B up, B down -> each bar black while the other one beats
+    levels = []
+    for st in fade.findall(NS + "Step"):
+        lv = {}
+        for fv in funcs[st.text].findall(NS + "FixtureVal"):
             vals = fv.text.split(",")
-            assert vals[0::2] == [str(h * 6) for h in range(8)] and set(vals[1::2]) == {level}
+            assert vals[0::2] == [str(h * 6) for h in range(8)]
+            assert len(set(vals[1::2])) == 1
+            lv[fv.get("ID")] = vals[1]
+        levels.append((lv["3"], lv["6"]))
+    assert levels == [("255", "0"), ("0", "0"), ("0", "255"), ("0", "0")]
     btn = next(b for b in root.find(NS + "VirtualConsole").iter(NS + "Button")
                if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == str(128 + 8 + 3))
     assert btn.get("Caption") == f.get("Name")
