@@ -4376,7 +4376,11 @@
   <Function ID="1070" Type="Collection" Name="PIX Streak White 4 bars" Path="Elements/PIX">
    <Step Number="0">1069</Step>
   </Function>
-  <Function ID="1084" Type="Script" Name="Discospot Stop PIX washes" Path="Elements/Discospot/Parts">
+  <Function ID="1085" Type="Scene" Name="Discospot White Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,0</FixtureVal>
+  </Function>
+  <Function ID="1103" Type="Script" Name="Discospot White Stop others" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
@@ -4388,69 +4392,212 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
-  </Function>
-  <Function ID="1085" Type="Scene" Name="Discospot White Scene" Path="Elements/Discospot/Parts">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="0">0,255,4,255,5,0</FixtureVal>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1100</Command>
   </Function>
   <Function ID="1086" Type="Collection" Name="Discospot White" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1103</Step>
    <Step Number="1">1085</Step>
   </Function>
   <Function ID="1087" Type="Scene" Name="Discospot White Strobe Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
+  <Function ID="1104" Type="Script" Name="Discospot White Strobe Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1100</Command>
+  </Function>
   <Function ID="1088" Type="Collection" Name="Discospot White Strobe" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1104</Step>
    <Step Number="1">1087</Step>
   </Function>
   <Function ID="1089" Type="Scene" Name="Discospot Red Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,1,255,5,0</FixtureVal>
   </Function>
+  <Function ID="1105" Type="Script" Name="Discospot Red Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1100</Command>
+  </Function>
   <Function ID="1090" Type="Collection" Name="Discospot Red" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1105</Step>
    <Step Number="1">1089</Step>
   </Function>
   <Function ID="1091" Type="Scene" Name="Discospot Red Strobe Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,1,255,5,200</FixtureVal>
   </Function>
+  <Function ID="1106" Type="Script" Name="Discospot Red Strobe Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1100</Command>
+  </Function>
   <Function ID="1092" Type="Collection" Name="Discospot Red Strobe" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1106</Step>
    <Step Number="1">1091</Step>
   </Function>
   <Function ID="1093" Type="Scene" Name="Discospot Green Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,2,255,5,0</FixtureVal>
   </Function>
+  <Function ID="1107" Type="Script" Name="Discospot Green Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1100</Command>
+  </Function>
   <Function ID="1094" Type="Collection" Name="Discospot Green" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1107</Step>
    <Step Number="1">1093</Step>
   </Function>
   <Function ID="1095" Type="Scene" Name="Discospot Green Strobe Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,2,255,5,200</FixtureVal>
   </Function>
+  <Function ID="1108" Type="Script" Name="Discospot Green Strobe Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1100</Command>
+  </Function>
   <Function ID="1096" Type="Collection" Name="Discospot Green Strobe" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1108</Step>
    <Step Number="1">1095</Step>
   </Function>
   <Function ID="1097" Type="Scene" Name="Discospot Blue Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,3,255,5,0</FixtureVal>
   </Function>
+  <Function ID="1109" Type="Script" Name="Discospot Blue Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1100</Command>
+  </Function>
   <Function ID="1098" Type="Collection" Name="Discospot Blue" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1109</Step>
    <Step Number="1">1097</Step>
   </Function>
   <Function ID="1099" Type="Scene" Name="Discospot Blue Strobe Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,3,255,5,200</FixtureVal>
   </Function>
+  <Function ID="1110" Type="Script" Name="Discospot Blue Strobe Stop others" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1086</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1098</Command>
+  </Function>
   <Function ID="1100" Type="Collection" Name="Discospot Blue Strobe" Path="Elements/Discospot">
-   <Step Number="0">1084</Step>
+   <Step Number="0">1110</Step>
    <Step Number="1">1099</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">

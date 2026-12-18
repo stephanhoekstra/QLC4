@@ -272,6 +272,9 @@ def test_discospot(built, i, name, chan, strobe):
     assert not any(vals.get(c) for c in (1, 2, 3, 4) if c != chan)
     script = next(p for p in parts if p.get("Type") == "Script")
     stopped = {funcs[l.split(":")[1]].get("Name") for l in script_lines(script) if l.startswith("stopfunction")}
+    spots = {f"Discospot {c}" + s for c in ("White", "Red", "Green", "Blue") for s in ("", " Strobe")}
+    assert stopped & spots == spots - {f.get("Name")}                       # one spot pad at a time
+    stopped -= spots
     assert stopped == {"PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
                        "PIX Random Pixels", "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"}
 

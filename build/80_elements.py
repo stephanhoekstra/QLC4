@@ -216,21 +216,25 @@ def main(path):
 
     # C8 Discospot (Stephan 2026-12-18): rows 1-4 steady White / Red / Green / Blue, rows 5-8 the same with the
     # fixture's own strobe. Starting one stops the PIX washes (C4) and everything in C5 (runs, Random Pixels);
-    # flashes and streaks stay.
+    # flashes and streaks stay. Only one spot pad at a time.
     stop_names = ["PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
                   "PIX Random Pixels", "PIX Fill Random",
                   "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"]   # all of C5 (2026-12-18)
     stop_ids = [show.func_by_name(n).get("ID") for n in stop_names if show.func_by_name(n) is not None]
-    stopper = show.add_script("Discospot Stop PIX washes", [f"stopfunction:{i}" for i in stop_ids],
-                              path="Elements/Discospot/Parts")
-    for i, (cname, chan, led) in enumerate(SPOT_COLORS):
-        for strobe, row in ((False, 1 + i), (True, 5 + i)):
-            en = f"Discospot {cname}" + (" Strobe" if strobe else "")
-            vals = {SPOT_DIMMER: 255, chan: 255, SPOT_STROBE: SPOT_STROBE_SPEED if strobe else 0}
-            scene = show.add_scene(en + " Scene", {SPOT: vals}, path="Elements/Discospot/Parts")
-            eid = show.add_collection(en, [stopper, scene], path="Elements/Discospot")
-            show.assign_pad(8, row, eid, led)
-            name_pad(show, 8, row, en)
+    if show.func_by_name("Discospot Stop PIX washes") is not None:      # replaced by one stop script per spot pad
+        show.remove_functions([show.func_by_name("Discospot Stop PIX washes").get("ID")])
+    spots = [(f"Discospot {cname}" + (" Strobe" if strobe else ""), chan, led, strobe, (5 if strobe else 1) + i)
+             for i, (cname, chan, led) in enumerate(SPOT_COLORS) for strobe in (False, True)]
+    ids = {en: show.add_collection(en, [], path="Elements/Discospot") for en, *_ in spots}   # IDs first
+    for en, chan, led, strobe, row in spots:
+        vals = {SPOT_DIMMER: 255, chan: 255, SPOT_STROBE: SPOT_STROBE_SPEED if strobe else 0}
+        scene = show.add_scene(en + " Scene", {SPOT: vals}, path="Elements/Discospot/Parts")
+        others = [ids[o] for o in ids if o != en]                    # one spot at a time (Stephan 2026-12-18)
+        stopper = show.add_script(en + " Stop others", [f"stopfunction:{i}" for i in stop_ids + others],
+                                  path="Elements/Discospot/Parts")
+        show.add_collection(en, [stopper, scene], path="Elements/Discospot")
+        show.assign_pad(8, row, ids[en], led)
+        name_pad(show, 8, row, en)
     show.save()
 
 
