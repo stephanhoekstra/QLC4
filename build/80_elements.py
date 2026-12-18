@@ -11,7 +11,7 @@ Built one at a time while jamming.
     then it starts over.
   C6R5 PIX Flash Secondary Build-up: the same in the secondary color (C3).
   C8R1-4 Discospot White / Red / Green / Blue, C8R5-8 the same with strobe; each stops the PIX washes
-    (C4) and Random Pixels (C5R4) when started.
+    (C4) and all of C5 when started.
   C7R1-3 PIX Streak White 16/8/4 bars: a white pixel with a tail shoots across both bars (~0.4 s), RGB only.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
@@ -215,9 +215,11 @@ def main(path):
         name_pad(show, 7, row, sn)
 
     # C8 Discospot (Stephan 2026-12-18): rows 1-4 steady White / Red / Green / Blue, rows 5-8 the same with the
-    # fixture's own strobe. Starting one stops the PIX washes (C4) and Random Pixels (C5R4); runs and flashes stay.
+    # fixture's own strobe. Starting one stops the PIX washes (C4) and everything in C5 (runs, Random Pixels);
+    # flashes and streaks stay.
     stop_names = ["PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
-                  "PIX Random Pixels", "PIX Fill Random"]
+                  "PIX Random Pixels", "PIX Fill Random",
+                  "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"]   # all of C5 (2026-12-18)
     stop_ids = [show.func_by_name(n).get("ID") for n in stop_names if show.func_by_name(n) is not None]
     stopper = show.add_script("Discospot Stop PIX washes", [f"stopfunction:{i}" for i in stop_ids],
                               path="Elements/Discospot/Parts")

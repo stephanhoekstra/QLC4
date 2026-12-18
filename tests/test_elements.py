@@ -257,7 +257,7 @@ def test_pix_random_pixels(built):
 @pytest.mark.parametrize("i,name,chan", [(0, "White", 4), (1, "Red", 1), (2, "Green", 2), (3, "Blue", 3)])
 @pytest.mark.parametrize("strobe", [False, True])
 def test_discospot(built, i, name, chan, strobe):
-    """C8R1-4 steady, C8R5-8 strobe; starting one stops the PIX washes and Random Pixels, not runs or flashes."""
+    """C8R1-4 steady, C8R5-8 strobe; starting one stops the PIX washes and all of C5, not flashes or streaks."""
     from qlcws import script_lines
     root = load(built).getroot()
     pads, funcs = _pads(root)
@@ -273,7 +273,7 @@ def test_discospot(built, i, name, chan, strobe):
     script = next(p for p in parts if p.get("Type") == "Script")
     stopped = {funcs[l.split(":")[1]].get("Name") for l in script_lines(script) if l.startswith("stopfunction")}
     assert stopped == {"PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
-                       "PIX Random Pixels"}
+                       "PIX Random Pixels", "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"}
 
 
 def test_other_pads_still_clear(built):

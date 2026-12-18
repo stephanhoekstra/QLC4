@@ -4385,6 +4385,9 @@
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
    <Command>stopfunction%3A1083</Command>
+   <Command>stopfunction%3A1046</Command>
+   <Command>stopfunction%3A1049</Command>
+   <Command>stopfunction%3A1052</Command>
   </Function>
   <Function ID="1085" Type="Scene" Name="Discospot White Scene" Path="Elements/Discospot/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
