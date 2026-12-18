@@ -260,8 +260,8 @@
    <Command>stopfunction%3A818</Command>
    <Command>stopfunction%3A817</Command>
    <Command>stopfunction%3A816</Command>
-   <Command>stopfunction%3A815</Command>
-   <Command>stopfunction%3A814</Command>
+   <Command>stopfunction%3A1062</Command>
+   <Command>stopfunction%3A1060</Command>
    <Command>stopfunction%3A1058</Command>
   </Function>
   <Function ID="397" Type="Script" Name="Stop column 7" Path="APC grid">
@@ -2366,14 +2366,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="814" Type="Scene" Name="Empty C6R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="815" Type="Scene" Name="Empty C6R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="816" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -3736,6 +3728,72 @@
   <Function ID="1058" Type="Collection" Name="PIX Flash White 16 bars" Path="Elements/PIX">
    <Step Number="0">1057</Step>
   </Function>
+  <Function ID="1059" Type="Chaser" Name="PIX Flash White 8 bars Chaser" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="PerStep" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="1000">1055</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="30" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="31" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+  </Function>
+  <Function ID="1060" Type="Collection" Name="PIX Flash White 8 bars" Path="Elements/PIX">
+   <Step Number="0">1059</Step>
+  </Function>
+  <Function ID="1061" Type="Chaser" Name="PIX Flash White 4 bars Chaser" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="PerStep" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="1000">1055</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+  </Function>
+  <Function ID="1062" Type="Collection" Name="PIX Flash White 4 bars" Path="Elements/PIX">
+   <Step Number="0">1061</Step>
+  </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -4546,7 +4604,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="148" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C6R3" ID="131" Icon="">
+    <Button Caption="PIX Flash White 4 bars" ID="131" Icon="">
      <WindowState Visible="True" X="330" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4555,10 +4613,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="815"/>
+     <Function ID="1062"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="149" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="149" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C7R3" ID="132" Icon="">
      <WindowState Visible="True" X="395" Y="355" Width="60" Height="60"/>
@@ -4658,7 +4716,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="140" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C6R2" ID="139" Icon="">
+    <Button Caption="PIX Flash White 8 bars" ID="139" Icon="">
      <WindowState Visible="True" X="330" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4667,10 +4725,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="814"/>
+     <Function ID="1060"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="141" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="141" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C7R2" ID="140" Icon="">
      <WindowState Visible="True" X="395" Y="420" Width="60" Height="60"/>
@@ -4997,6 +5055,8 @@
      <Function FadeIn="5" FadeOut="0" Duration="5">1048</Function>
      <Function FadeIn="5" FadeOut="0" Duration="5">1051</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1057</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">1059</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">1061</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
