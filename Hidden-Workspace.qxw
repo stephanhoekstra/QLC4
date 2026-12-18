@@ -231,7 +231,7 @@
    <Command>stopfunction%3A804</Command>
    <Command>stopfunction%3A803</Command>
    <Command>stopfunction%3A802</Command>
-   <Command>stopfunction%3A801</Command>
+   <Command>stopfunction%3A1054</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1030</Command>
@@ -2334,10 +2334,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
-  <Function ID="801" Type="Scene" Name="Empty C4R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="802" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -3479,6 +3475,16 @@
    <Step Number="1">1032</Step>
    <Step Number="2">1042</Step>
   </Function>
+  <Function ID="1053" Type="Scene" Name="PIX Wash Split Full Dimmer" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+   <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
+  </Function>
+  <Function ID="1054" Type="Collection" Name="PIX Wash Split Full" Path="Elements/PIX">
+   <Step Number="0">1031</Step>
+   <Step Number="1">1032</Step>
+   <Step Number="2">1053</Step>
+  </Function>
   <Function ID="1034" Type="Scene" Name="PIX Wash Split Fade A full" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
@@ -4321,7 +4327,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="154" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="C4R4" ID="121" Icon="">
+    <Button Caption="PIX Wash Split Full" ID="121" Icon="">
      <WindowState Visible="True" X="200" Y="290" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4330,10 +4336,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="801"/>
+     <Function ID="1054"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="155" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="155" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C5R4" ID="122" Icon="">
      <WindowState Visible="True" X="265" Y="290" Width="60" Height="60"/>

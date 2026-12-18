@@ -154,11 +154,22 @@ def test_pix_run_primary_per_bar(built):
             assert sum(1 for v in bar if v) == 3
 
 
+def test_pix_wash_split_full(built):
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(4, 4)]
+    assert f.get("Name") == "PIX Wash Split Full" and f.get("Type") == "Collection"
+    parts = [funcs[s.text] for s in f.findall(NS + "Step")]
+    assert [p.get("Name") for p in parts][:2] == ["PIX Wash Split A", "PIX Wash Split B"]
+    for fv in parts[2].findall(NS + "FixtureVal"):
+        assert set(fv.text.split(",")[1::2]) == {"255"}
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 

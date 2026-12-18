@@ -3,6 +3,7 @@
 Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash at a quarter brightness (64), bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
+  C4R4 PIX Wash Split Full: the same steady wash at full brightness.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
   C4R3 PIX Wash Split Heartbeat: the same wash; bar A bursts and fades twice in bar 1 (2 beats per pulse)
@@ -65,6 +66,12 @@ def main(path):
     fid = show.add_collection(name, [a, b, level], path="Elements/PIX")   # a quarter of the peak of Fade and Heartbeat
     show.assign_pad(4, 1, fid, WHITE_PAD)
     name_pad(show, 4, 1, name)
+
+    # C4R4: the same wash at full brightness
+    full = show.add_scene(name + " Full Dimmer", pix_dimmers(range(16)), path="Elements/PIX/Parts")
+    wid = show.add_collection(name + " Full", [a, b, full], path="Elements/PIX")
+    show.assign_pad(4, 4, wid, WHITE_PAD)
+    name_pad(show, 4, 4, name + " Full")
 
     # one-time rename (Stephan 2026-12-18): the first "Heartbeat" became "PIX Wash Split Fade"
     old = "PIX Wash Split Heartbeat"
