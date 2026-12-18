@@ -1689,3 +1689,6 @@ Fixtures/Vari-Lite/Vari-Lite-VL2202-Spot.qxf
 Fixtures/Vari-Lite/Vari-Lite-VL2402-Wash.qxf
 Fixtures/Varytec/Varytec-Hero-Wash-300-FC.qxf
 Fixtures/Varytec/Varytec-LED-Theater-Spot-100.qxf
+__pycache__/
+*.pyc
+.superpowers/
