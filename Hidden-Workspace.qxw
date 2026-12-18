@@ -188,7 +188,7 @@
    <Command>stopfunction%3A612</Command>
    <Command>stopfunction%3A611</Command>
    <Command>stopfunction%3A610</Command>
-   <Command>stopfunction%3A609</Command>
+   <Command>stopfunction%3A1138</Command>
    <Command>stopfunction%3A1132</Command>
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1119</Command>
@@ -330,10 +330,6 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
-  </Function>
-  <Function ID="609" Type="Scene" Name="Empty C1R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="610" Type="Scene" Name="Empty C1R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -3263,6 +3259,7 @@
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1132</Command>
+   <Command>stopfunction%3A1138</Command>
    <Command>%2F%2F%20Combo%201%20Calm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1113</Command>
@@ -3306,6 +3303,7 @@
    <Command>stopfunction%3A1112</Command>
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1132</Command>
+   <Command>stopfunction%3A1138</Command>
    <Command>%2F%2F%20Combo%202%20Warm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1120</Command>
@@ -3349,6 +3347,7 @@
    <Command>stopfunction%3A1112</Command>
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1132</Command>
+   <Command>stopfunction%3A1138</Command>
    <Command>%2F%2F%20Combo%203%20Pulse%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1126</Command>
@@ -3392,6 +3391,7 @@
    <Command>stopfunction%3A1112</Command>
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1125</Command>
+   <Command>stopfunction%3A1138</Command>
    <Command>%2F%2F%20Combo%204%20Discospot%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1133</Command>
@@ -3416,6 +3416,52 @@
    <Command>stopfunction%3A1136</Command>
    <Command>jump%3Aloop</Command>
   </Function>
+  <Function ID="1139" Type="Collection" Name="Combo 5 Streaks Step 1" Path="Combos/Combo 5 Streaks">
+   <Step Number="0">1068</Step>
+  </Function>
+  <Function ID="1140" Type="Collection" Name="Combo 5 Streaks Step 2" Path="Combos/Combo 5 Streaks">
+   <Step Number="0">1083</Step>
+   <Step Number="1">1068</Step>
+  </Function>
+  <Function ID="1141" Type="Collection" Name="Combo 5 Streaks Step 3" Path="Combos/Combo 5 Streaks">
+   <Step Number="0">1070</Step>
+  </Function>
+  <Function ID="1142" Type="Collection" Name="Combo 5 Streaks Step 4" Path="Combos/Combo 5 Streaks">
+   <Step Number="0">1083</Step>
+   <Step Number="1">1070</Step>
+  </Function>
+  <Function ID="1138" Type="Script" Name="Combo 5 Streaks" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1112</Command>
+   <Command>stopfunction%3A1119</Command>
+   <Command>stopfunction%3A1125</Command>
+   <Command>stopfunction%3A1132</Command>
+   <Command>%2F%2F%20Combo%205%20Streaks%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
+   <Command>label%3Aloop</Command>
+   <Command>startfunction%3A1139</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1139</Command>
+   <Command>startfunction%3A1140</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1140</Command>
+   <Command>startfunction%3A1141</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1141</Command>
+   <Command>startfunction%3A1142</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1142</Command>
+   <Command>jump%3Aloop</Command>
+  </Function>
   <Function ID="1117" Type="Chaser" Name="Combos Random 5 min" Path="Combos">
    <Speed FadeIn="0" FadeOut="0" Duration="300000"/>
    <Direction>Forward</Direction>
@@ -3425,6 +3471,7 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1119</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1125</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1132</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1138</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -3942,7 +3989,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="175" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C1R5" ID="110" Icon="">
+    <Button Caption="Combo 5 Streaks" ID="110" Icon="">
      <WindowState Visible="True" X="5" Y="225" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3951,10 +3998,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="609"/>
+     <Function ID="1138"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="160" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="160" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Primary Cyan" ID="111" Icon="">
      <WindowState Visible="True" X="70" Y="225" Width="60" Height="60"/>
@@ -8535,7 +8582,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="300"/>
+    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="365"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -8799,6 +8846,71 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="1136"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="Combo 5 Streaks" ID="281" Icon="">
+     <WindowState Visible="True" X="10" Y="290" Width="150" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1138"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="1. 16 bars: Streak White 8 bars" ID="282" Icon="">
+     <WindowState Visible="True" X="170" Y="290" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1139"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="2. 16 bars: Random Pixels + Streak White 8 bars" ID="283" Icon="">
+     <WindowState Visible="True" X="370" Y="290" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1140"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="3. 16 bars: Streak White 4 bars" ID="284" Icon="">
+     <WindowState Visible="True" X="570" Y="290" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1141"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="4. 16 bars: Random Pixels + Streak White 4 bars" ID="285" Icon="">
+     <WindowState Visible="True" X="770" Y="290" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1142"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>

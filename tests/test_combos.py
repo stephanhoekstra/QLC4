@@ -122,3 +122,17 @@ def test_combo_4_discospot(built):
         "Discospot Red Scene", "Discospot Green Scene", "Discospot Blue Scene"]
     dial = {f.text.strip(): f.get("Duration") for f in root.iter(NS + "SpeedDial") for f in f.findall(NS + "Function")}
     assert dial[rnd.get("ID")] == "10"                                     # new color every 4 bars
+
+
+def test_combo_5_streaks(built):
+    """C1R5: wilder streaks (8 and 4 bars), no washes."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    c = pads[(1, 5)]
+    assert c.get("Name") == "Combo 5 Streaks" and c.get("Type") == "Script"
+    lines = script_lines(c)
+    starts = [funcs[l.split(":")[1]] for l in lines if l.startswith("startfunction")]
+    looks = [f for f in starts if f.get("Type") == "Collection"]
+    assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in looks] == [
+        ["PIX Streak White 8 bars"], ["PIX Random Pixels", "PIX Streak White 8 bars"],
+        ["PIX Streak White 4 bars"], ["PIX Random Pixels", "PIX Streak White 4 bars"]]

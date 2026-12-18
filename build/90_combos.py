@@ -48,6 +48,12 @@ COMBOS = [
         (16, ["Discospot Random Color"]),
         (16, ["Discospot Random Color"]),
     ]),
+    ("Combo 5 Streaks", [       # streaks only push RGB: base dimmers or Random Pixels, never a run or wash
+        (16, ["PIX Streak White 8 bars"]),
+        (16, ["PIX Random Pixels", "PIX Streak White 8 bars"]),
+        (16, ["PIX Streak White 4 bars"]),
+        (16, ["PIX Random Pixels", "PIX Streak White 4 bars"]),
+    ]),
 ]
 
 
