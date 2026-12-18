@@ -3,14 +3,17 @@
 Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash, bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
+  C4R2 PIX Wash Split Heartbeat: the same wash with one slow fade up and down over 4 bars (2 up, 2 down), on the tap tempo.
 Usage: python build/80_elements.py [Hidden-Workspace.qxw]
 """
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 from jam import Show, INFINITE, NS, grid_frame, pad_channel
 from palettes import DEFAULT
-from pix import PIX
+from pix import PIX, pix_dimmers
 
+HEARTBEAT_NAME = "PIX Wash Split Heartbeat"
+EIGHT_BEATS = 9   # Speed dial multiplier index: 8 beats per step
 WHITE_PAD = 6     # elements that follow the palette have no color of their own
 
 
@@ -46,6 +49,16 @@ def main(path):
     fid = show.add_collection(name, [a, b], path="Elements/PIX")
     show.assign_pad(4, 1, fid, WHITE_PAD)
     name_pad(show, 4, 1, name)
+
+    # Heartbeat: same color parts plus a dimmer chaser (dimmers are ForcedLTP, so it overrides the base full level)
+    hb = HEARTBEAT_NAME
+    up = show.add_scene(hb + " Full", pix_dimmers(range(16)), path="Elements/PIX/Parts")
+    down = show.add_scene(hb + " Off", pix_dimmers({}), path="Elements/PIX/Parts")
+    fade = show.add_chaser(hb + " Fade", [up, down], path="Elements/PIX/Parts")
+    show.follow_bpm(fade, EIGHT_BEATS, EIGHT_BEATS)     # 2 bars up, 2 bars down
+    hid = show.add_collection(hb, [a, b, fade], path="Elements/PIX")
+    show.assign_pad(4, 2, hid, WHITE_PAD)
+    name_pad(show, 4, 2, hb)
     show.save()
 
 

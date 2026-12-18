@@ -36,11 +36,35 @@ def test_pix_wash_split(built):
     assert btn.find(NS + "Input").get("UpperParams") == "14"   # active pad blinks
 
 
+def test_pix_wash_split_heartbeat(built):
+    """C4R2: same split wash, one slow fade up and down over 4 bars on the tap tempo."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(4, 2)]
+    assert f.get("Type") == "Collection"
+    parts = {funcs[s.text].get("Name"): funcs[s.text] for s in f.findall(NS + "Step")}
+    assert {"PIX Wash Split A", "PIX Wash Split B"} <= set(parts)
+    fade = next(p for p in parts.values() if p.get("Type") == "Chaser")
+    sp = fade.find(NS + "Speed")
+    assert sp.get("Duration") == sp.get("FadeIn") == "4000"      # 8 beats at 120 BPM
+    dial = root.find(".//" + NS + "SpeedDial")
+    entry = next(e for e in dial.findall(NS + "Function") if e.text.strip() == fade.get("ID"))
+    assert entry.get("Duration") == entry.get("FadeIn") == "9"
+    full, off = [funcs[s.text] for s in fade.findall(NS + "Step")]
+    for scene, level in ((full, "255"), (off, "0")):
+        for fv in scene.findall(NS + "FixtureVal"):
+            vals = fv.text.split(",")
+            assert vals[0::2] == [str(h * 6) for h in range(8)] and set(vals[1::2]) == {level}
+    btn = next(b for b in root.find(NS + "VirtualConsole").iter(NS + "Button")
+               if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == str(128 + 8 + 3))
+    assert btn.get("Caption") == f.get("Name")
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) != (4, 1):
+            if (col, row) not in ((4, 1), (4, 2)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
