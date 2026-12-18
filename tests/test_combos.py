@@ -1,0 +1,54 @@
+import pytest
+from qlcws import NS, load, script_lines
+from test_shapes_runs import _pads
+
+
+def _funcs(root):
+    return {f.get("ID"): f for f in root.find(NS + "Engine").findall(NS + "Function")}
+
+
+def test_combo_1_calm(built):
+    """C1R1: 16-bar steps Wash Split, Split Fade, Wash Split + Streak 16, Split Fade; repeats."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    c = pads[(1, 1)]
+    assert c.get("Name") == "Combo 1 Calm" and c.get("Type") == "Script"
+    lines = script_lines(c)
+    starts = [funcs[l.split(":")[1]] for l in lines if l.startswith("startfunction")]
+    looks = [f for f in starts if f.get("Type") == "Collection"]
+    timers = [f for f in starts if f.get("Type") == "Chaser"]
+    assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in looks] == [
+        ["PIX Wash Split"], ["PIX Wash Split Fade"], ["PIX Wash Split", "PIX Streak White 16 bars"],
+        ["PIX Wash Split Fade"]]
+    assert {t.get("Name") for t in timers} == {"Combo timer 16 bars"}
+    t = timers[0]
+    assert len(t.findall(NS + "Step")) == 4 and t.findtext(NS + "RunOrder") == "SingleShot"
+    dial = {f.text.strip(): f.get("Duration") for f in root.iter(NS + "SpeedDial") for f in f.findall(NS + "Function")}
+    assert dial[t.get("ID")] == "10"                                       # 16 beats per tick
+    assert lines[-1] == "jump:loop" and "label:loop" in lines
+
+
+def test_combos_exclusive_and_volume(built):
+    root = load(built).getroot()
+    funcs = _funcs(root)
+    combos = [f for f in funcs.values() if f.get("Type") == "Script" and f.get("Path") == "Combos"]
+    for c in combos:
+        stops = {l.split(":")[1] for l in script_lines(c) if l.startswith("stopfunction")}
+        assert {o.get("ID") for o in combos if o is not c} <= stops
+    btn = next(b for b in root.iter(NS + "Button")
+               if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == "228")
+    vol = funcs[btn.find(NS + "Function").get("ID")]
+    assert vol.get("Type") == "Chaser" and vol.findtext(NS + "RunOrder") == "Random"
+    assert vol.find(NS + "Speed").get("Duration") == str(5 * 60 * 1000)
+    assert {s.text for s in vol.findall(NS + "Step")} == {c.get("ID") for c in combos}
+
+
+def test_combo_steps_frame(built):
+    """Virtual Console frame with one button per combo step, so the running step is visible."""
+    root = load(built).getroot()
+    funcs = _funcs(root)
+    fr = next(f for f in root.iter(NS + "Frame") if f.get("Caption") == "Combo steps")
+    shown = {b.find(NS + "Function").get("ID") for b in fr.findall(NS + "Button")}
+    steps = {f.get("ID") for f in funcs.values() if f.get("Path", "").startswith("Combos/Combo ")
+             and f.get("Type") == "Collection"}
+    assert steps and steps <= shown

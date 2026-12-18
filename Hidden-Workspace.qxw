@@ -192,7 +192,7 @@
    <Command>stopfunction%3A608</Command>
    <Command>stopfunction%3A607</Command>
    <Command>stopfunction%3A606</Command>
-   <Command>stopfunction%3A605</Command>
+   <Command>stopfunction%3A1112</Command>
   </Function>
   <Function ID="392" Type="Script" Name="Stop column 2" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -330,1373 +330,6 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
-  </Function>
-  <Function ID="535" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="536" Type="Chaser" Name="Combo timer 4 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-  </Function>
-  <Function ID="537" Type="Chaser" Name="Combo timer 8 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-  </Function>
-  <Function ID="538" Type="Chaser" Name="Combo timer 16 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-  </Function>
-  <Function ID="603" Type="Chaser" Name="Combo timer 32 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-  </Function>
-  <Function ID="604" Type="Chaser" Name="Combo timer 64 bars" Path="Combos/Timers">
-   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">535</Step>
-  </Function>
-  <Function ID="547" Type="Collection" Name="Combo 1 Washes Look 1" Path="Combos/Combo 1 Washes">
-   <Step Number="0">505</Step>
-  </Function>
-  <Function ID="548" Type="Collection" Name="Combo 1 Washes Look 2" Path="Combos/Combo 1 Washes">
-   <Step Number="0">506</Step>
-  </Function>
-  <Function ID="549" Type="Collection" Name="Combo 1 Washes Look 3" Path="Combos/Combo 1 Washes">
-   <Step Number="0">507</Step>
-  </Function>
-  <Function ID="550" Type="Collection" Name="Combo 1 Washes Look 4" Path="Combos/Combo 1 Washes">
-   <Step Number="0">508</Step>
-  </Function>
-  <Function ID="551" Type="Collection" Name="Combo 1 Washes Look 5" Path="Combos/Combo 1 Washes">
-   <Step Number="0">505</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="552" Type="Collection" Name="Combo 1 Washes Look 6" Path="Combos/Combo 1 Washes">
-   <Step Number="0">506</Step>
-   <Step Number="1">518</Step>
-  </Function>
-  <Function ID="553" Type="Collection" Name="Combo 1 Washes Look 7" Path="Combos/Combo 1 Washes">
-   <Step Number="0">508</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="554" Type="Collection" Name="Combo 1 Washes Look 8" Path="Combos/Combo 1 Washes">
-   <Step Number="0">507</Step>
-   <Step Number="1">518</Step>
-  </Function>
-  <Function ID="539" Type="Script" Name="Combo 1 Washes" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%201%20Washes%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A551</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A551</Command>
-   <Command>startfunction%3A552</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A552</Command>
-   <Command>startfunction%3A553</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A553</Command>
-   <Command>startfunction%3A548</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A548</Command>
-   <Command>startfunction%3A547</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A547</Command>
-   <Command>startfunction%3A549</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A549</Command>
-   <Command>startfunction%3A550</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A550</Command>
-   <Command>startfunction%3A554</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A554</Command>
-   <Command>startfunction%3A548</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A548</Command>
-   <Command>startfunction%3A549</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A549</Command>
-   <Command>startfunction%3A551</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A551</Command>
-   <Command>startfunction%3A554</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A554</Command>
-   <Command>startfunction%3A552</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A552</Command>
-   <Command>startfunction%3A553</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A553</Command>
-   <Command>startfunction%3A547</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A547</Command>
-   <Command>startfunction%3A550</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A550</Command>
-   <Command>startfunction%3A551</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A551</Command>
-   <Command>startfunction%3A550</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A550</Command>
-   <Command>startfunction%3A553</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A553</Command>
-   <Command>startfunction%3A547</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A547</Command>
-   <Command>startfunction%3A552</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A552</Command>
-   <Command>startfunction%3A548</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A548</Command>
-   <Command>startfunction%3A554</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A554</Command>
-   <Command>startfunction%3A549</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A549</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="555" Type="Collection" Name="Combo 2 Calm colors Look 1" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">505</Step>
-  </Function>
-  <Function ID="556" Type="Collection" Name="Combo 2 Calm colors Look 2" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">468</Step>
-  </Function>
-  <Function ID="557" Type="Collection" Name="Combo 2 Calm colors Look 3" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">500</Step>
-  </Function>
-  <Function ID="558" Type="Collection" Name="Combo 2 Calm colors Look 4" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">506</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="559" Type="Collection" Name="Combo 2 Calm colors Look 5" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">500</Step>
-   <Step Number="1">518</Step>
-  </Function>
-  <Function ID="560" Type="Collection" Name="Combo 2 Calm colors Look 6" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">507</Step>
-  </Function>
-  <Function ID="561" Type="Collection" Name="Combo 2 Calm colors Look 7" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">468</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="562" Type="Collection" Name="Combo 2 Calm colors Look 8" Path="Combos/Combo 2 Calm colors">
-   <Step Number="0">508</Step>
-  </Function>
-  <Function ID="540" Type="Script" Name="Combo 2 Calm colors" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%202%20Calm%20colors%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A558</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A558</Command>
-   <Command>startfunction%3A556</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A556</Command>
-   <Command>startfunction%3A562</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A562</Command>
-   <Command>startfunction%3A557</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A557</Command>
-   <Command>startfunction%3A561</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A561</Command>
-   <Command>startfunction%3A559</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A559</Command>
-   <Command>startfunction%3A560</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A560</Command>
-   <Command>startfunction%3A555</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A555</Command>
-   <Command>startfunction%3A560</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A560</Command>
-   <Command>startfunction%3A557</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A557</Command>
-   <Command>startfunction%3A562</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A562</Command>
-   <Command>startfunction%3A561</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A561</Command>
-   <Command>startfunction%3A556</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A556</Command>
-   <Command>startfunction%3A558</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A558</Command>
-   <Command>startfunction%3A555</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A555</Command>
-   <Command>startfunction%3A559</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A559</Command>
-   <Command>startfunction%3A556</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A556</Command>
-   <Command>startfunction%3A557</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A557</Command>
-   <Command>startfunction%3A558</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A558</Command>
-   <Command>startfunction%3A560</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A560</Command>
-   <Command>startfunction%3A555</Command>
-   <Command>startfunction%3A604</Command>
-   <Command>waitfunctionstart%3A604</Command>
-   <Command>waitfunctionstop%3A604</Command>
-   <Command>stopfunction%3A555</Command>
-   <Command>startfunction%3A561</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A561</Command>
-   <Command>startfunction%3A559</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A559</Command>
-   <Command>startfunction%3A562</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A562</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="563" Type="Collection" Name="Combo 3 Slow shapes Look 1" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">499</Step>
-   <Step Number="1">472</Step>
-  </Function>
-  <Function ID="564" Type="Collection" Name="Combo 3 Slow shapes Look 2" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">501</Step>
-   <Step Number="1">474</Step>
-  </Function>
-  <Function ID="565" Type="Collection" Name="Combo 3 Slow shapes Look 3" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">500</Step>
-   <Step Number="1">472</Step>
-  </Function>
-  <Function ID="566" Type="Collection" Name="Combo 3 Slow shapes Look 4" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">468</Step>
-   <Step Number="1">474</Step>
-  </Function>
-  <Function ID="567" Type="Collection" Name="Combo 3 Slow shapes Look 5" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">499</Step>
-  </Function>
-  <Function ID="568" Type="Collection" Name="Combo 3 Slow shapes Look 6" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">501</Step>
-  </Function>
-  <Function ID="569" Type="Collection" Name="Combo 3 Slow shapes Look 7" Path="Combos/Combo 3 Slow shapes">
-   <Step Number="0">508</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="541" Type="Script" Name="Combo 3 Slow shapes" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%203%20Slow%20shapes%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A565</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A565</Command>
-   <Command>startfunction%3A563</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A563</Command>
-   <Command>startfunction%3A568</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A568</Command>
-   <Command>startfunction%3A569</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A569</Command>
-   <Command>startfunction%3A564</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A564</Command>
-   <Command>startfunction%3A567</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A567</Command>
-   <Command>startfunction%3A566</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A566</Command>
-   <Command>startfunction%3A563</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A563</Command>
-   <Command>startfunction%3A564</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A564</Command>
-   <Command>startfunction%3A566</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A566</Command>
-   <Command>startfunction%3A569</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A569</Command>
-   <Command>startfunction%3A568</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A568</Command>
-   <Command>startfunction%3A567</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A567</Command>
-   <Command>startfunction%3A565</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A565</Command>
-   <Command>startfunction%3A569</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A569</Command>
-   <Command>startfunction%3A566</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A566</Command>
-   <Command>startfunction%3A564</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A564</Command>
-   <Command>startfunction%3A568</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A568</Command>
-   <Command>startfunction%3A567</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A567</Command>
-   <Command>startfunction%3A563</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A563</Command>
-   <Command>startfunction%3A565</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A565</Command>
-   <Command>startfunction%3A569</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A569</Command>
-   <Command>startfunction%3A566</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A566</Command>
-   <Command>startfunction%3A567</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A567</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="570" Type="Collection" Name="Combo 4 Runs Look 1" Path="Combos/Combo 4 Runs">
-   <Step Number="0">468</Step>
-   <Step Number="1">484</Step>
-  </Function>
-  <Function ID="571" Type="Collection" Name="Combo 4 Runs Look 2" Path="Combos/Combo 4 Runs">
-   <Step Number="0">500</Step>
-   <Step Number="1">486</Step>
-  </Function>
-  <Function ID="572" Type="Collection" Name="Combo 4 Runs Look 3" Path="Combos/Combo 4 Runs">
-   <Step Number="0">499</Step>
-   <Step Number="1">488</Step>
-  </Function>
-  <Function ID="573" Type="Collection" Name="Combo 4 Runs Look 4" Path="Combos/Combo 4 Runs">
-   <Step Number="0">501</Step>
-   <Step Number="1">490</Step>
-  </Function>
-  <Function ID="574" Type="Collection" Name="Combo 4 Runs Look 5" Path="Combos/Combo 4 Runs">
-   <Step Number="0">468</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="575" Type="Collection" Name="Combo 4 Runs Look 6" Path="Combos/Combo 4 Runs">
-   <Step Number="0">500</Step>
-   <Step Number="1">484</Step>
-   <Step Number="2">518</Step>
-  </Function>
-  <Function ID="542" Type="Script" Name="Combo 4 Runs" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%204%20Runs%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A575</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A575</Command>
-   <Command>startfunction%3A570</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A570</Command>
-   <Command>startfunction%3A573</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A573</Command>
-   <Command>startfunction%3A574</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A574</Command>
-   <Command>startfunction%3A571</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A571</Command>
-   <Command>startfunction%3A572</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A572</Command>
-   <Command>startfunction%3A573</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A573</Command>
-   <Command>startfunction%3A575</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A575</Command>
-   <Command>startfunction%3A570</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A570</Command>
-   <Command>startfunction%3A571</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A571</Command>
-   <Command>startfunction%3A574</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A574</Command>
-   <Command>startfunction%3A572</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A572</Command>
-   <Command>startfunction%3A574</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A574</Command>
-   <Command>startfunction%3A571</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A571</Command>
-   <Command>startfunction%3A575</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A575</Command>
-   <Command>startfunction%3A570</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A570</Command>
-   <Command>startfunction%3A573</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A573</Command>
-   <Command>startfunction%3A572</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A572</Command>
-   <Command>startfunction%3A574</Command>
-   <Command>startfunction%3A603</Command>
-   <Command>waitfunctionstart%3A603</Command>
-   <Command>waitfunctionstop%3A603</Command>
-   <Command>stopfunction%3A574</Command>
-   <Command>startfunction%3A575</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A575</Command>
-   <Command>startfunction%3A570</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A570</Command>
-   <Command>startfunction%3A571</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A571</Command>
-   <Command>startfunction%3A572</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A572</Command>
-   <Command>startfunction%3A573</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A573</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="576" Type="Collection" Name="Combo 5 Shapes and mirrors Look 1" Path="Combos/Combo 5 Shapes and mirrors">
-   <Step Number="0">500</Step>
-   <Step Number="1">480</Step>
-  </Function>
-  <Function ID="577" Type="Collection" Name="Combo 5 Shapes and mirrors Look 2" Path="Combos/Combo 5 Shapes and mirrors">
-   <Step Number="0">499</Step>
-   <Step Number="1">476</Step>
-  </Function>
-  <Function ID="578" Type="Collection" Name="Combo 5 Shapes and mirrors Look 3" Path="Combos/Combo 5 Shapes and mirrors">
-   <Step Number="0">468</Step>
-   <Step Number="1">478</Step>
-  </Function>
-  <Function ID="579" Type="Collection" Name="Combo 5 Shapes and mirrors Look 4" Path="Combos/Combo 5 Shapes and mirrors">
-   <Step Number="0">501</Step>
-   <Step Number="1">492</Step>
-  </Function>
-  <Function ID="580" Type="Collection" Name="Combo 5 Shapes and mirrors Look 5" Path="Combos/Combo 5 Shapes and mirrors">
-   <Step Number="0">500</Step>
-   <Step Number="1">494</Step>
-  </Function>
-  <Function ID="581" Type="Collection" Name="Combo 5 Shapes and mirrors Look 6" Path="Combos/Combo 5 Shapes and mirrors">
-   <Step Number="0">502</Step>
-   <Step Number="1">521</Step>
-  </Function>
-  <Function ID="543" Type="Script" Name="Combo 5 Shapes and mirrors" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%205%20Shapes%20and%20mirrors%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A579</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A579</Command>
-   <Command>startfunction%3A576</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A576</Command>
-   <Command>startfunction%3A580</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A580</Command>
-   <Command>startfunction%3A577</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A577</Command>
-   <Command>startfunction%3A578</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A578</Command>
-   <Command>startfunction%3A581</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A581</Command>
-   <Command>startfunction%3A577</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A577</Command>
-   <Command>startfunction%3A579</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A579</Command>
-   <Command>startfunction%3A576</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A576</Command>
-   <Command>startfunction%3A578</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A578</Command>
-   <Command>startfunction%3A580</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A580</Command>
-   <Command>startfunction%3A581</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A581</Command>
-   <Command>startfunction%3A579</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A579</Command>
-   <Command>startfunction%3A581</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A581</Command>
-   <Command>startfunction%3A578</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A578</Command>
-   <Command>startfunction%3A576</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A576</Command>
-   <Command>startfunction%3A580</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A580</Command>
-   <Command>startfunction%3A577</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A577</Command>
-   <Command>startfunction%3A579</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A579</Command>
-   <Command>startfunction%3A581</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A581</Command>
-   <Command>startfunction%3A576</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A576</Command>
-   <Command>startfunction%3A580</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A580</Command>
-   <Command>startfunction%3A578</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A578</Command>
-   <Command>startfunction%3A577</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A577</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="582" Type="Collection" Name="Combo 6 Fast runs Look 1" Path="Combos/Combo 6 Fast runs">
-   <Step Number="0">503</Step>
-   <Step Number="1">496</Step>
-  </Function>
-  <Function ID="583" Type="Collection" Name="Combo 6 Fast runs Look 2" Path="Combos/Combo 6 Fast runs">
-   <Step Number="0">502</Step>
-   <Step Number="1">498</Step>
-  </Function>
-  <Function ID="584" Type="Collection" Name="Combo 6 Fast runs Look 3" Path="Combos/Combo 6 Fast runs">
-   <Step Number="0">503</Step>
-   <Step Number="1">478</Step>
-   <Step Number="2">527</Step>
-  </Function>
-  <Function ID="585" Type="Collection" Name="Combo 6 Fast runs Look 4" Path="Combos/Combo 6 Fast runs">
-   <Step Number="0">499</Step>
-   <Step Number="1">496</Step>
-   <Step Number="2">523</Step>
-  </Function>
-  <Function ID="586" Type="Collection" Name="Combo 6 Fast runs Look 5" Path="Combos/Combo 6 Fast runs">
-   <Step Number="0">501</Step>
-   <Step Number="1">480</Step>
-  </Function>
-  <Function ID="587" Type="Collection" Name="Combo 6 Fast runs Look 6" Path="Combos/Combo 6 Fast runs">
-   <Step Number="0">502</Step>
-   <Step Number="1">494</Step>
-   <Step Number="2">530</Step>
-  </Function>
-  <Function ID="544" Type="Script" Name="Combo 6 Fast runs" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%206%20Fast%20runs%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A582</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A582</Command>
-   <Command>startfunction%3A584</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A584</Command>
-   <Command>startfunction%3A583</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A583</Command>
-   <Command>startfunction%3A585</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A585</Command>
-   <Command>startfunction%3A586</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A586</Command>
-   <Command>startfunction%3A587</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A587</Command>
-   <Command>startfunction%3A583</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A583</Command>
-   <Command>startfunction%3A586</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A586</Command>
-   <Command>startfunction%3A582</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A582</Command>
-   <Command>startfunction%3A585</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A585</Command>
-   <Command>startfunction%3A587</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A587</Command>
-   <Command>startfunction%3A584</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A584</Command>
-   <Command>startfunction%3A586</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A586</Command>
-   <Command>startfunction%3A582</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A582</Command>
-   <Command>startfunction%3A584</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A584</Command>
-   <Command>startfunction%3A587</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A587</Command>
-   <Command>startfunction%3A583</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A583</Command>
-   <Command>startfunction%3A585</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A585</Command>
-   <Command>startfunction%3A586</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A586</Command>
-   <Command>startfunction%3A582</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A582</Command>
-   <Command>startfunction%3A585</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A585</Command>
-   <Command>startfunction%3A587</Command>
-   <Command>startfunction%3A538</Command>
-   <Command>waitfunctionstart%3A538</Command>
-   <Command>waitfunctionstop%3A538</Command>
-   <Command>stopfunction%3A587</Command>
-   <Command>startfunction%3A584</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A584</Command>
-   <Command>startfunction%3A583</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A583</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="588" Type="Collection" Name="Combo 7 Flashes Look 1" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">468</Step>
-   <Step Number="1">470</Step>
-  </Function>
-  <Function ID="589" Type="Collection" Name="Combo 7 Flashes Look 2" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">500</Step>
-   <Step Number="1">482</Step>
-  </Function>
-  <Function ID="590" Type="Collection" Name="Combo 7 Flashes Look 3" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">503</Step>
-   <Step Number="1">498</Step>
-  </Function>
-  <Function ID="591" Type="Collection" Name="Combo 7 Flashes Look 4" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">504</Step>
-  </Function>
-  <Function ID="592" Type="Collection" Name="Combo 7 Flashes Look 5" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">532</Step>
-   <Step Number="1">523</Step>
-  </Function>
-  <Function ID="593" Type="Collection" Name="Combo 7 Flashes Look 6" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">499</Step>
-   <Step Number="1">470</Step>
-   <Step Number="2">527</Step>
-  </Function>
-  <Function ID="594" Type="Collection" Name="Combo 7 Flashes Look 7" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">532</Step>
-  </Function>
-  <Function ID="595" Type="Collection" Name="Combo 7 Flashes Look 8" Path="Combos/Combo 7 Flashes">
-   <Step Number="0">501</Step>
-   <Step Number="1">482</Step>
-  </Function>
-  <Function ID="545" Type="Script" Name="Combo 7 Flashes" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A546</Command>
-   <Command>%2F%2F%20Combo%207%20Flashes%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A593</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A593</Command>
-   <Command>startfunction%3A592</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A592</Command>
-   <Command>startfunction%3A589</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A589</Command>
-   <Command>startfunction%3A594</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A594</Command>
-   <Command>startfunction%3A591</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A591</Command>
-   <Command>startfunction%3A590</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A590</Command>
-   <Command>startfunction%3A588</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A588</Command>
-   <Command>startfunction%3A595</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A595</Command>
-   <Command>startfunction%3A592</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A592</Command>
-   <Command>startfunction%3A593</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A593</Command>
-   <Command>startfunction%3A589</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A589</Command>
-   <Command>startfunction%3A591</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A591</Command>
-   <Command>startfunction%3A588</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A588</Command>
-   <Command>startfunction%3A594</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A594</Command>
-   <Command>startfunction%3A595</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A595</Command>
-   <Command>startfunction%3A590</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A590</Command>
-   <Command>startfunction%3A594</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A594</Command>
-   <Command>startfunction%3A588</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A588</Command>
-   <Command>startfunction%3A592</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A592</Command>
-   <Command>startfunction%3A590</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A590</Command>
-   <Command>startfunction%3A589</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A589</Command>
-   <Command>startfunction%3A593</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A593</Command>
-   <Command>startfunction%3A595</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A595</Command>
-   <Command>startfunction%3A591</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A591</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="596" Type="Collection" Name="Combo 8 Contrast Look 1" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">468</Step>
-   <Step Number="1">470</Step>
-   <Step Number="2">523</Step>
-  </Function>
-  <Function ID="597" Type="Collection" Name="Combo 8 Contrast Look 2" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">532</Step>
-  </Function>
-  <Function ID="598" Type="Collection" Name="Combo 8 Contrast Look 3" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">503</Step>
-   <Step Number="1">480</Step>
-  </Function>
-  <Function ID="599" Type="Collection" Name="Combo 8 Contrast Look 4" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">504</Step>
-   <Step Number="1">470</Step>
-  </Function>
-  <Function ID="600" Type="Collection" Name="Combo 8 Contrast Look 5" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">532</Step>
-   <Step Number="1">534</Step>
-  </Function>
-  <Function ID="601" Type="Collection" Name="Combo 8 Contrast Look 6" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">500</Step>
-   <Step Number="1">498</Step>
-   <Step Number="2">530</Step>
-  </Function>
-  <Function ID="602" Type="Collection" Name="Combo 8 Contrast Look 7" Path="Combos/Combo 8 Contrast">
-   <Step Number="0">499</Step>
-   <Step Number="1">482</Step>
-   <Step Number="2">527</Step>
-  </Function>
-  <Function ID="546" Type="Script" Name="Combo 8 Contrast" Path="Combos">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <Direction>Forward</Direction>
-   <RunOrder>SingleShot</RunOrder>
-   <Command>stopfunction%3A539</Command>
-   <Command>stopfunction%3A540</Command>
-   <Command>stopfunction%3A541</Command>
-   <Command>stopfunction%3A542</Command>
-   <Command>stopfunction%3A543</Command>
-   <Command>stopfunction%3A544</Command>
-   <Command>stopfunction%3A545</Command>
-   <Command>%2F%2F%20Combo%208%20Contrast%3A%20pre-shuffled%20looks%2C%20each%204-64%20bars%20by%20the%20tapped%20tempo</Command>
-   <Command>label%3Aloop</Command>
-   <Command>startfunction%3A596</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A596</Command>
-   <Command>startfunction%3A599</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A599</Command>
-   <Command>startfunction%3A597</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A597</Command>
-   <Command>startfunction%3A602</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A602</Command>
-   <Command>startfunction%3A600</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A600</Command>
-   <Command>startfunction%3A598</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A598</Command>
-   <Command>startfunction%3A601</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A601</Command>
-   <Command>startfunction%3A599</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A599</Command>
-   <Command>startfunction%3A600</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A600</Command>
-   <Command>startfunction%3A596</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A596</Command>
-   <Command>startfunction%3A602</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A602</Command>
-   <Command>startfunction%3A597</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A597</Command>
-   <Command>startfunction%3A598</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A598</Command>
-   <Command>startfunction%3A601</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A601</Command>
-   <Command>startfunction%3A598</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A598</Command>
-   <Command>startfunction%3A601</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A601</Command>
-   <Command>startfunction%3A597</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A597</Command>
-   <Command>startfunction%3A596</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A596</Command>
-   <Command>startfunction%3A602</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A602</Command>
-   <Command>startfunction%3A600</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A600</Command>
-   <Command>startfunction%3A599</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A599</Command>
-   <Command>startfunction%3A597</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A597</Command>
-   <Command>startfunction%3A596</Command>
-   <Command>startfunction%3A537</Command>
-   <Command>waitfunctionstart%3A537</Command>
-   <Command>waitfunctionstop%3A537</Command>
-   <Command>stopfunction%3A596</Command>
-   <Command>startfunction%3A602</Command>
-   <Command>startfunction%3A536</Command>
-   <Command>waitfunctionstart%3A536</Command>
-   <Command>waitfunctionstop%3A536</Command>
-   <Command>stopfunction%3A602</Command>
-   <Command>jump%3Aloop</Command>
-  </Function>
-  <Function ID="605" Type="Scene" Name="Empty C1R1" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="606" Type="Scene" Name="Empty C1R2" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -4600,6 +3233,68 @@
    <Step Number="0">1110</Step>
    <Step Number="1">1099</Step>
   </Function>
+  <Function ID="1111" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="5">0,0</FixtureVal>
+  </Function>
+  <Function ID="538" Type="Chaser" Name="Combo timer 16 bars" Path="Combos/Timers">
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
+  </Function>
+  <Function ID="1113" Type="Collection" Name="Combo 1 Calm Step 1" Path="Combos/Combo 1 Calm">
+   <Step Number="0">1030</Step>
+  </Function>
+  <Function ID="1114" Type="Collection" Name="Combo 1 Calm Step 2" Path="Combos/Combo 1 Calm">
+   <Step Number="0">1038</Step>
+  </Function>
+  <Function ID="1115" Type="Collection" Name="Combo 1 Calm Step 3" Path="Combos/Combo 1 Calm">
+   <Step Number="0">1030</Step>
+   <Step Number="1">1066</Step>
+  </Function>
+  <Function ID="1116" Type="Collection" Name="Combo 1 Calm Step 4" Path="Combos/Combo 1 Calm">
+   <Step Number="0">1038</Step>
+  </Function>
+  <Function ID="1112" Type="Script" Name="Combo 1 Calm" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>%2F%2F%20Combo%201%20Calm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
+   <Command>label%3Aloop</Command>
+   <Command>startfunction%3A1113</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1113</Command>
+   <Command>startfunction%3A1114</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1114</Command>
+   <Command>startfunction%3A1115</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1115</Command>
+   <Command>startfunction%3A1116</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1116</Command>
+   <Command>jump%3Aloop</Command>
+  </Function>
+  <Function ID="1117" Type="Chaser" Name="Combos Random 5 min" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="300000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Random</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1112</Step>
+  </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -5564,7 +4259,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="143" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C1R1" ID="142" Icon="">
+    <Button Caption="Combo 1 Calm" ID="142" Icon="">
      <WindowState Visible="True" X="5" Y="485" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5573,10 +4268,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="605"/>
+     <Function ID="1112"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="128" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="128" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Primary Red" ID="143" Icon="">
      <WindowState Visible="True" X="70" Y="485" Width="60" Height="60"/>
@@ -5676,7 +4371,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="135" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="Stop 1" ID="150" Icon="">
+    <Button Caption="Volume: random combo" ID="150" Icon="">
      <WindowState Visible="True" X="5" Y="550" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5685,10 +4380,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="391"/>
+     <Function ID="1117"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="228" LowerValue="0" UpperValue="3" MonitorValue="3"/>
+     <Input Universe="0" Channel="228" LowerValue="0" UpperValue="5" MonitorValue="5"/>
     </Button>
     <Button Caption="Stop 2" ID="151" Icon="">
      <WindowState Visible="True" X="70" Y="550" Width="60" Height="60"/>
@@ -5823,11 +4518,6 @@
      <Time>500</Time>
      <Function FadeIn="0" FadeOut="0" Duration="6">17</Function>
      <Function FadeIn="0" FadeOut="0" Duration="8">534</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">536</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">537</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">538</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">603</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="10">604</Function>
      <Function FadeIn="0" FadeOut="0" Duration="7">499</Function>
      <Function FadeIn="0" FadeOut="0" Duration="7">501</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">502</Function>
@@ -5867,6 +4557,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="6">1065</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1067</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1069</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">538</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
@@ -9704,6 +8395,86 @@
       <Input Universe="1" Channel="31"/>
      </Control>
     </Matrix>
+   </Frame><Frame Caption="Combo steps" ID="260">
+    <Appearance>
+     <FrameStyle>Sunken</FrameStyle>
+     <ForegroundColor>Default</ForegroundColor>
+     <BackgroundColor>Default</BackgroundColor>
+     <BackgroundImage>None</BackgroundImage>
+     <Font>Default</Font>
+    </Appearance>
+    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="105"/>
+    <AllowChildren>True</AllowChildren>
+    <AllowResize>True</AllowResize>
+    <ShowHeader>True</ShowHeader>
+    <ShowEnableButton>False</ShowEnableButton>
+    <Collapsed>False</Collapsed>
+    <Disabled>False</Disabled>
+    <Button Caption="Combo 1 Calm" ID="261" Icon="">
+     <WindowState Visible="True" X="10" Y="30" Width="150" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1112"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="1. 16 bars: Wash Split" ID="262" Icon="">
+     <WindowState Visible="True" X="170" Y="30" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1113"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="2. 16 bars: Wash Split Fade" ID="263" Icon="">
+     <WindowState Visible="True" X="370" Y="30" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1114"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="3. 16 bars: Wash Split + Streak White 16 bars" ID="264" Icon="">
+     <WindowState Visible="True" X="570" Y="30" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1115"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="4. 16 bars: Wash Split Fade" ID="265" Icon="">
+     <WindowState Visible="True" X="770" Y="30" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1116"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
    </Frame></Frame>
   <Properties>
    <Size Width="1920" Height="1080"/>
