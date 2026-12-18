@@ -3481,9 +3481,15 @@
    <ControlMode>RGB</ControlMode>
    <FixtureGroup>3</FixtureGroup>
   </Function>
+  <Function ID="1042" Type="Scene" Name="PIX Wash Split Half" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,128,6,128,12,128,18,128,24,128,30,128,36,128,42,128</FixtureVal>
+   <FixtureVal ID="6">0,128,6,128,12,128,18,128,24,128,30,128,36,128,42,128</FixtureVal>
+  </Function>
   <Function ID="1030" Type="Collection" Name="PIX Wash Split" Path="Elements/PIX">
    <Step Number="0">1031</Step>
    <Step Number="1">1032</Step>
+   <Step Number="2">1042</Step>
   </Function>
   <Function ID="1034" Type="Scene" Name="PIX Wash Split Fade A full" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>

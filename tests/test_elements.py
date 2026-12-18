@@ -16,7 +16,12 @@ def test_pix_wash_split(built):
     f = pads[(4, 1)]
     assert f.get("Name") == "PIX Wash Split" and f.get("Type") == "Collection"
     parts = [funcs[s.text] for s in f.findall(NS + "Step")]
-    assert [p.get("Name") for p in parts] == ["PIX Wash Split A", "PIX Wash Split B"]
+    assert [p.get("Name") for p in parts][:2] == ["PIX Wash Split A", "PIX Wash Split B"]
+    half = parts.pop()      # Stephan 2026-12-18: half the peak brightness of Fade and Heartbeat
+    assert half.get("Type") == "Scene"
+    for fv in half.findall(NS + "FixtureVal"):
+        vals = fv.text.split(",")
+        assert vals[0::2] == [str(h * 6) for h in range(8)] and set(vals[1::2]) == {"128"}
     groups = {g.get("ID"): g for g in root.find(NS + "Engine").findall(NS + "FixtureGroup")}
     for part, fx, pad_col in zip(parts, ("3", "6"), (2, 3)):
         assert part.find(NS + "Algorithm").get("Type") == "Plain"
