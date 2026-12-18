@@ -254,11 +254,33 @@ def test_pix_random_pixels(built):
     assert not any(n.startswith("PIX Fill Random") for n in names)
 
 
+@pytest.mark.parametrize("i,name,chan", [(0, "White", 4), (1, "Red", 1), (2, "Green", 2), (3, "Blue", 3)])
+@pytest.mark.parametrize("strobe", [False, True])
+def test_discospot(built, i, name, chan, strobe):
+    """C8R1-4 steady, C8R5-8 strobe; starting one stops the PIX washes and Random Pixels, not runs or flashes."""
+    from qlcws import script_lines
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(8, (5 if strobe else 1) + i)]
+    assert f.get("Name") == f"Discospot {name}" + (" Strobe" if strobe else "")
+    parts = [funcs[s.text] for s in f.findall(NS + "Step")]
+    scene = next(p for p in parts if p.get("Type") == "Scene")
+    fv = scene.find(NS + "FixtureVal")
+    assert fv.get("ID") == "0"
+    vals = dict(zip(*[iter(int(v) for v in fv.text.split(","))] * 2))
+    assert vals[0] == 255 and vals[chan] == 255 and (vals[5] >= 16) == strobe
+    assert not any(vals.get(c) for c in (1, 2, 3, 4) if c != chan)
+    script = next(p for p in parts if p.get("Type") == "Script")
+    stopped = {funcs[l.split(":")[1]].get("Name") for l in script_lines(script) if l.startswith("stopfunction")}
+    assert stopped == {"PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
+                       "PIX Random Pixels"}
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
+            if col != 8 and (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 

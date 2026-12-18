@@ -283,14 +283,14 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%208.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
-   <Command>stopfunction%3A830</Command>
-   <Command>stopfunction%3A414</Command>
-   <Command>stopfunction%3A422</Command>
-   <Command>stopfunction%3A829</Command>
-   <Command>stopfunction%3A828</Command>
-   <Command>stopfunction%3A827</Command>
-   <Command>stopfunction%3A826</Command>
-   <Command>stopfunction%3A825</Command>
+   <Command>stopfunction%3A1100</Command>
+   <Command>stopfunction%3A1096</Command>
+   <Command>stopfunction%3A1092</Command>
+   <Command>stopfunction%3A1088</Command>
+   <Command>stopfunction%3A1098</Command>
+   <Command>stopfunction%3A1094</Command>
+   <Command>stopfunction%3A1090</Command>
+   <Command>stopfunction%3A1086</Command>
   </Function>
   <Function ID="402" Type="Scene" Name="Empty C4R8" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -308,15 +308,7 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="414" Type="Scene" Name="Empty C8R7" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="421" Type="Scene" Name="Empty C7R6" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="422" Type="Scene" Name="Empty C8R6" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -2378,30 +2370,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="825" Type="Scene" Name="Empty C8R1" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="826" Type="Scene" Name="Empty C8R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="827" Type="Scene" Name="Empty C8R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="828" Type="Scene" Name="Empty C8R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="829" Type="Scene" Name="Empty C8R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="830" Type="Scene" Name="Empty C8R8" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="696" Type="Scene" Name="Empty C6R13" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -4408,6 +4376,80 @@
   <Function ID="1070" Type="Collection" Name="PIX Streak White 4 bars" Path="Elements/PIX">
    <Step Number="0">1069</Step>
   </Function>
+  <Function ID="1084" Type="Script" Name="Discospot Stop PIX washes" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1030</Command>
+   <Command>stopfunction%3A1038</Command>
+   <Command>stopfunction%3A1041</Command>
+   <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1083</Command>
+  </Function>
+  <Function ID="1085" Type="Scene" Name="Discospot White Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,0</FixtureVal>
+  </Function>
+  <Function ID="1086" Type="Collection" Name="Discospot White" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1085</Step>
+  </Function>
+  <Function ID="1087" Type="Scene" Name="Discospot White Strobe Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
+  </Function>
+  <Function ID="1088" Type="Collection" Name="Discospot White Strobe" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1087</Step>
+  </Function>
+  <Function ID="1089" Type="Scene" Name="Discospot Red Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,1,255,5,0</FixtureVal>
+  </Function>
+  <Function ID="1090" Type="Collection" Name="Discospot Red" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1089</Step>
+  </Function>
+  <Function ID="1091" Type="Scene" Name="Discospot Red Strobe Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,1,255,5,200</FixtureVal>
+  </Function>
+  <Function ID="1092" Type="Collection" Name="Discospot Red Strobe" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1091</Step>
+  </Function>
+  <Function ID="1093" Type="Scene" Name="Discospot Green Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,2,255,5,0</FixtureVal>
+  </Function>
+  <Function ID="1094" Type="Collection" Name="Discospot Green" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1093</Step>
+  </Function>
+  <Function ID="1095" Type="Scene" Name="Discospot Green Strobe Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,2,255,5,200</FixtureVal>
+  </Function>
+  <Function ID="1096" Type="Collection" Name="Discospot Green Strobe" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1095</Step>
+  </Function>
+  <Function ID="1097" Type="Scene" Name="Discospot Blue Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,3,255,5,0</FixtureVal>
+  </Function>
+  <Function ID="1098" Type="Collection" Name="Discospot Blue" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1097</Step>
+  </Function>
+  <Function ID="1099" Type="Scene" Name="Discospot Blue Strobe Scene" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="0">0,255,3,255,5,200</FixtureVal>
+  </Function>
+  <Function ID="1100" Type="Collection" Name="Discospot Blue Strobe" Path="Elements/Discospot">
+   <Step Number="0">1084</Step>
+   <Step Number="1">1099</Step>
+  </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -4686,7 +4728,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="190" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="C8R8" ID="93" Icon="">
+    <Button Caption="Discospot Blue Strobe" ID="93" Icon="">
      <WindowState Visible="True" X="460" Y="30" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4695,10 +4737,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="830"/>
+     <Function ID="1100"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="191" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="191" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R7" ID="94" Icon="">
      <WindowState Visible="True" X="5" Y="95" Width="60" Height="60"/>
@@ -4798,7 +4840,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="182" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="C8R7" ID="101" Icon="">
+    <Button Caption="Discospot Green Strobe" ID="101" Icon="">
      <WindowState Visible="True" X="460" Y="95" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4807,10 +4849,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="414"/>
+     <Function ID="1096"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="183" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="183" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R6" ID="102" Icon="">
      <WindowState Visible="True" X="5" Y="160" Width="60" Height="60"/>
@@ -4910,7 +4952,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="174" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="C8R6" ID="109" Icon="">
+    <Button Caption="Discospot Red Strobe" ID="109" Icon="">
      <WindowState Visible="True" X="460" Y="160" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4919,10 +4961,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="422"/>
+     <Function ID="1092"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="175" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="1" UpperParams="6" MonitorParams="6"/>
+     <Input Universe="0" Channel="175" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R5" ID="110" Icon="">
      <WindowState Visible="True" X="5" Y="225" Width="60" Height="60"/>
@@ -5022,7 +5064,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="166" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="C8R5" ID="117" Icon="">
+    <Button Caption="Discospot White Strobe" ID="117" Icon="">
      <WindowState Visible="True" X="460" Y="225" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5031,10 +5073,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="829"/>
+     <Function ID="1088"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="167" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="167" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R4" ID="118" Icon="">
      <WindowState Visible="True" X="5" Y="290" Width="60" Height="60"/>
@@ -5134,7 +5176,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="158" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="C8R4" ID="125" Icon="">
+    <Button Caption="Discospot Blue" ID="125" Icon="">
      <WindowState Visible="True" X="460" Y="290" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5143,10 +5185,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="828"/>
+     <Function ID="1098"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="159" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="159" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R3" ID="126" Icon="">
      <WindowState Visible="True" X="5" Y="355" Width="60" Height="60"/>
@@ -5246,7 +5288,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="150" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C8R3" ID="133" Icon="">
+    <Button Caption="Discospot Green" ID="133" Icon="">
      <WindowState Visible="True" X="460" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5255,10 +5297,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="827"/>
+     <Function ID="1094"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="151" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="151" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R2" ID="134" Icon="">
      <WindowState Visible="True" X="5" Y="420" Width="60" Height="60"/>
@@ -5358,7 +5400,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="142" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C8R2" ID="141" Icon="">
+    <Button Caption="Discospot Red" ID="141" Icon="">
      <WindowState Visible="True" X="460" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5367,10 +5409,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="826"/>
+     <Function ID="1090"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="143" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="143" LowerValue="10" UpperValue="10" MonitorValue="10" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C1R1" ID="142" Icon="">
      <WindowState Visible="True" X="5" Y="485" Width="60" Height="60"/>
@@ -5470,7 +5512,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="134" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C8R1" ID="149" Icon="">
+    <Button Caption="Discospot White" ID="149" Icon="">
      <WindowState Visible="True" X="460" Y="485" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -5479,10 +5521,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="825"/>
+     <Function ID="1086"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="135" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="135" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Stop 1" ID="150" Icon="">
      <WindowState Visible="True" X="5" Y="550" Width="60" Height="60"/>

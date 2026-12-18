@@ -10,6 +10,8 @@ Built one at a time while jamming.
   C6R4 PIX Flash Primary Build-up: primary-color flashes 16, 12, 8, 6, 4, 3, 2, 1 bars apart, then half a bar,
     then it starts over.
   C6R5 PIX Flash Secondary Build-up: the same in the secondary color (C3).
+  C8R1-4 Discospot White / Red / Green / Blue, C8R5-8 the same with strobe; each stops the PIX washes
+    (C4) and Random Pixels (C5R4) when started.
   C7R1-3 PIX Streak White 16/8/4 bars: a white pixel with a tail shoots across both bars (~0.4 s), RGB only.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
@@ -34,6 +36,10 @@ TAIL = [255, 110, 35]   # head pixel, then the tail behind it
 ONE_BEAT = 6
 FLASH_TAIL_MS = 1000
 STREAK_STEP_MS = 20   # QLC+ timer tick: 16 pixels + tail ~ 0.4 s
+SPOT = 0                                   # beamZ PS10W "Discospot", 7-channel mode
+SPOT_DIMMER, SPOT_STROBE = 0, 5            # channels: 0 dimmer, 1 red, 2 green, 3 blue, 4 white, 5 strobe, 6 auto
+SPOT_STROBE_SPEED = 200                    # strobe channel: 0-15 lamp on, 16-255 slow to fast
+SPOT_COLORS = [("White", 4, 6), ("Red", 1, 10), ("Green", 2, 42), ("Blue", 3, 90)]   # name, channel, pad LED
 QUARTER_BEAT = 4  # Speed dial multiplier index: 1/4 beat per step
 # one pulse = 8 quarter-beat steps (2 beats): burst to full in 1/4 beat, then a linear fade to 0 over 7/4 beats
 PULSE = [255 - round(255 * k / 7) for k in range(8)]
@@ -207,6 +213,22 @@ def main(path):
         show.add_collection(sn, [ch], path="Elements/PIX")
         show.assign_pad(7, row, show.func_by_name(sn).get("ID"), WHITE_PAD)
         name_pad(show, 7, row, sn)
+
+    # C8 Discospot (Stephan 2026-12-18): rows 1-4 steady White / Red / Green / Blue, rows 5-8 the same with the
+    # fixture's own strobe. Starting one stops the PIX washes (C4) and Random Pixels (C5R4); runs and flashes stay.
+    stop_names = ["PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
+                  "PIX Random Pixels", "PIX Fill Random"]
+    stop_ids = [show.func_by_name(n).get("ID") for n in stop_names if show.func_by_name(n) is not None]
+    stopper = show.add_script("Discospot Stop PIX washes", [f"stopfunction:{i}" for i in stop_ids],
+                              path="Elements/Discospot/Parts")
+    for i, (cname, chan, led) in enumerate(SPOT_COLORS):
+        for strobe, row in ((False, 1 + i), (True, 5 + i)):
+            en = f"Discospot {cname}" + (" Strobe" if strobe else "")
+            vals = {SPOT_DIMMER: 255, chan: 255, SPOT_STROBE: SPOT_STROBE_SPEED if strobe else 0}
+            scene = show.add_scene(en + " Scene", {SPOT: vals}, path="Elements/Discospot/Parts")
+            eid = show.add_collection(en, [stopper, scene], path="Elements/Discospot")
+            show.assign_pad(8, row, eid, led)
+            name_pad(show, 8, row, en)
     show.save()
 
 
