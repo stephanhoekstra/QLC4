@@ -275,6 +275,10 @@ class Show:
         for b in grid_frame(self.root).findall(NS + "Button"):
             inp = b.find(NS + "Input")
             if inp is not None and inp.get("Channel") in chans:
+                fn = b.find(NS + "Function")
+                cur = next((f for f in self._funcs() if f.get("ID") == fn.get("ID")), None)
+                if cur is None or cur.get("Path") != "APC grid/Empty pads":
+                    continue     # already wired on purpose (build/70: the pad's button stops the palette chasers)
                 p = chans[inp.get("Channel")]
                 b.remove(inp)
                 b.set("Caption", ("Primary " if p["slot"] == 1 else "Secondary ") + p["name"])
