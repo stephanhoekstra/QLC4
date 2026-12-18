@@ -42,6 +42,12 @@ COMBOS = [
         (16, ["PIX Wash Split Heartbeat"]),
         (16, ["PIX Random Pixels"]),
     ]),
+    ("Combo 4 Discospot", [
+        (16, ["Discospot Random Color"]),
+        (16, ["Discospot White Strobe Scene"]),
+        (16, ["Discospot Random Color"]),
+        (16, ["Discospot Random Color"]),
+    ]),
 ]
 
 
@@ -89,6 +95,11 @@ def main(path):
            or (f.get("Path") == "Combos/Timers" and f.get("Name").startswith("Combo timer ")
                and f.get("Name") not in used_timers)]
     show.remove_functions(old)
+
+    # Discospot Random Color: red / green / blue Scenes in random order, a new color every 4 bars
+    rnd = show.add_chaser("Discospot Random Color", [fid(f"Discospot {c} Scene") for c in ("Red", "Green", "Blue")],
+                          path="Elements/Discospot/Parts", run_order="Random")
+    show.follow_bpm(rnd, SIXTEEN_BEATS)
 
     tick = show.add_scene("Combo timer tick", {5: {0: 0}}, "Combos/Timers")    # NOOP fixture: a step that lasts
     timers = {}

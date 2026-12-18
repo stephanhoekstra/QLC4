@@ -189,7 +189,7 @@
    <Command>stopfunction%3A611</Command>
    <Command>stopfunction%3A610</Command>
    <Command>stopfunction%3A609</Command>
-   <Command>stopfunction%3A608</Command>
+   <Command>stopfunction%3A1132</Command>
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1112</Command>
@@ -330,10 +330,6 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
-  </Function>
-  <Function ID="608" Type="Scene" Name="Empty C1R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="609" Type="Scene" Name="Empty C1R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -3225,7 +3221,16 @@
    <Step Number="0">1110</Step>
    <Step Number="1">1099</Step>
   </Function>
-  <Function ID="1124" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
+  <Function ID="1130" Type="Chaser" Name="Discospot Random Color" Path="Elements/Discospot/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Random</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1089</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1093</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1097</Step>
+  </Function>
+  <Function ID="1137" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -3234,10 +3239,10 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
   </Function>
   <Function ID="1113" Type="Collection" Name="Combo 1 Calm Step 1" Path="Combos/Combo 1 Calm">
    <Step Number="0">1030</Step>
@@ -3257,6 +3262,7 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1125</Command>
+   <Command>stopfunction%3A1132</Command>
    <Command>%2F%2F%20Combo%201%20Calm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1113</Command>
@@ -3299,6 +3305,7 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>stopfunction%3A1112</Command>
    <Command>stopfunction%3A1125</Command>
+   <Command>stopfunction%3A1132</Command>
    <Command>%2F%2F%20Combo%202%20Warm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1120</Command>
@@ -3341,6 +3348,7 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>stopfunction%3A1112</Command>
    <Command>stopfunction%3A1119</Command>
+   <Command>stopfunction%3A1132</Command>
    <Command>%2F%2F%20Combo%203%20Pulse%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1126</Command>
@@ -3365,6 +3373,49 @@
    <Command>stopfunction%3A1129</Command>
    <Command>jump%3Aloop</Command>
   </Function>
+  <Function ID="1133" Type="Collection" Name="Combo 4 Discospot Step 1" Path="Combos/Combo 4 Discospot">
+   <Step Number="0">1130</Step>
+  </Function>
+  <Function ID="1134" Type="Collection" Name="Combo 4 Discospot Step 2" Path="Combos/Combo 4 Discospot">
+   <Step Number="0">1087</Step>
+  </Function>
+  <Function ID="1135" Type="Collection" Name="Combo 4 Discospot Step 3" Path="Combos/Combo 4 Discospot">
+   <Step Number="0">1130</Step>
+  </Function>
+  <Function ID="1136" Type="Collection" Name="Combo 4 Discospot Step 4" Path="Combos/Combo 4 Discospot">
+   <Step Number="0">1130</Step>
+  </Function>
+  <Function ID="1132" Type="Script" Name="Combo 4 Discospot" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1112</Command>
+   <Command>stopfunction%3A1119</Command>
+   <Command>stopfunction%3A1125</Command>
+   <Command>%2F%2F%20Combo%204%20Discospot%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
+   <Command>label%3Aloop</Command>
+   <Command>startfunction%3A1133</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1133</Command>
+   <Command>startfunction%3A1134</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1134</Command>
+   <Command>startfunction%3A1135</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1135</Command>
+   <Command>startfunction%3A1136</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1136</Command>
+   <Command>jump%3Aloop</Command>
+  </Function>
   <Function ID="1117" Type="Chaser" Name="Combos Random 5 min" Path="Combos">
    <Speed FadeIn="0" FadeOut="0" Duration="300000"/>
    <Direction>Forward</Direction>
@@ -3373,6 +3424,7 @@
    <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1112</Step>
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1119</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1125</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1132</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -4002,7 +4054,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="167" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C1R4" ID="118" Icon="">
+    <Button Caption="Combo 4 Discospot" ID="118" Icon="">
      <WindowState Visible="True" X="5" Y="290" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4011,10 +4063,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="608"/>
+     <Function ID="1132"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="152" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="152" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Primary Green" ID="119" Icon="">
      <WindowState Visible="True" X="70" Y="290" Width="60" Height="60"/>
@@ -4636,6 +4688,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="6">1065</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1067</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1069</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="10">1130</Function>
      <Function FadeIn="0" FadeOut="0" Duration="10">538</Function>
      </SpeedDial>
     </Frame>
@@ -8482,7 +8535,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="235"/>
+    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="300"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -8681,6 +8734,71 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="1129"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="Combo 4 Discospot" ID="276" Icon="">
+     <WindowState Visible="True" X="10" Y="225" Width="150" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1132"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="1. 16 bars: Discospot Random Color" ID="277" Icon="">
+     <WindowState Visible="True" X="170" Y="225" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1133"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="2. 16 bars: Discospot White Strobe Scene" ID="278" Icon="">
+     <WindowState Visible="True" X="370" Y="225" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1134"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="3. 16 bars: Discospot Random Color" ID="279" Icon="">
+     <WindowState Visible="True" X="570" Y="225" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1135"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="4. 16 bars: Discospot Random Color" ID="280" Icon="">
+     <WindowState Visible="True" X="770" Y="225" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1136"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
