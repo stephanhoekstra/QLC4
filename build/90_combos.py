@@ -58,6 +58,7 @@ COMBOS = [
         (16, ["PIX Wash Primary 20%"]),
         (16, ["PIX Wash Secondary 20%"]),
     ]),
+    ("Combo 7 Spot Colors", [(8, [f"Discospot {c} Scene"]) for c in ("Red", "Green", "Blue", "White")]),
 ]
 
 
