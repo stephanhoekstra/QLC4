@@ -1,7 +1,7 @@
 """Elements (Stephan 2026-12-18): one QLC+ function on one fixture type, toggled by its own pad, named on the pad.
 
 Built one at a time while jamming.
-  C4R1 PIX Wash Split: steady wash at half brightness, bar A = primary palette color (C2), bar B = secondary (C3).
+  C4R1 PIX Wash Split: steady wash at a quarter brightness (64), bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
@@ -53,8 +53,10 @@ def main(path):
     b = show.add_rgbmatrix(name + " B", bar_b, None, [DEFAULT["color2"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
     show.add_palette_matrix_widget(a, follow=[(1, 1)])
     show.add_palette_matrix_widget(b, follow=[(2, 1)])
-    half = show.add_scene(name + " Half", pix_dimmers({p: 128 for p in range(16)}), path="Elements/PIX/Parts")
-    fid = show.add_collection(name, [a, b, half], path="Elements/PIX")   # half the peak of Fade and Heartbeat
+    if show.func_by_name(name + " Half") is not None:
+        show.remove_functions([show.func_by_name(name + " Half").get("ID")])
+    level = show.add_scene(name + " Dimmer", pix_dimmers({p: 64 for p in range(16)}), path="Elements/PIX/Parts")
+    fid = show.add_collection(name, [a, b, level], path="Elements/PIX")   # a quarter of the peak of Fade and Heartbeat
     show.assign_pad(4, 1, fid, WHITE_PAD)
     name_pad(show, 4, 1, name)
 
