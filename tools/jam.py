@@ -222,10 +222,13 @@ class Show:
             etree.SubElement(fr, NS + k).text = v
         return fr
 
-    def add_palette_matrix_widget(self, fid, with_color2=True):
+    def add_palette_matrix_widget(self, fid, with_color2=True, follow=None):
         """Animation widget for RGB matrix `fid`: column 2 pads set Color1, column 3 pads set Color2.
 
         with_color2=False for looks whose second color is fixed (white): only Color1 follows the palette.
+        follow: explicit [(palette column slot, matrix color slot)], e.g. [(2, 1)] = C3 pads set Color1.
+        QLC+ 4.14.1 (Qt6) drops script colors when it clones the algorithm for playback, so two-color
+        RGB scripts render black; a Plain matrix whose Color1 follows the secondary column works.
         Pad LED (Stephan 2026-12-17): bright and steady when selected, darkest shade (+4) when not.
         QLC+ sends this feedback with the Upper params in both states, so it can't blink without the idle pads blinking too.
         """
@@ -242,12 +245,15 @@ class Show:
                      ("BackgroundImage", "None"), ("Font", "Default")):
             etree.SubElement(ap, NS + k).text = v
         etree.SubElement(m, NS + "Function", ID=str(fid), InstantApply="true")
+        if follow is None:
+            follow = [(1, 1), (2, 2)] if with_color2 else [(1, 1)]
+        target = dict(follow)
         cid = 1   # ID 0 is the input slot of the widget's own slider: a preset there would start the matrix
         for p in PALETTES:
             ch = str(pad_channel(p["col"], p["row"]))
-            if p["slot"] == 2 and not with_color2:
+            if p["slot"] not in target:
                 continue
-            for ty, col in [("Color%d" % p["slot"], p["color"])]:
+            for ty, col in [("Color%d" % target[p["slot"]], p["color"])]:
                 c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
                 etree.SubElement(c, NS + "Type").text = ty
                 etree.SubElement(c, NS + "Color").text = col
@@ -257,10 +263,10 @@ class Show:
         # palette driver: a chaser on the loopback universe "presses" these (see build/70_palette_chaser.py)
         # two driver sets (mono chaser: ch 0-15, complementary chaser: ch 16-31), each 8 primary + 8 secondary
         for base in (0, 16):
-            for slot in ((1, 2) if with_color2 else (1,)):
+            for slot, cslot in follow:
                 for k, (_, color, _) in enumerate(PRIMARY_DRIVER):
                     c = etree.SubElement(m, NS + "Control", ID=str(cid)); cid += 1
-                    etree.SubElement(c, NS + "Type").text = f"Color{slot}"
+                    etree.SubElement(c, NS + "Type").text = f"Color{cslot}"
                     etree.SubElement(c, NS + "Color").text = color
                     etree.SubElement(c, NS + "Input", Universe=DRIVER_UNIVERSE, Channel=str(base + (slot - 1) * 8 + k))
         self._layout_palette_widgets(fr)

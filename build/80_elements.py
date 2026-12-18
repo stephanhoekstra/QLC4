@@ -2,6 +2,7 @@
 
 Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash, bar A = primary palette color (C2), bar B = secondary (C3).
+    Collection of two Plain RGB matrices, one per bar.
 Usage: python build/80_elements.py [Hidden-Workspace.qxw]
 """
 import sys, os
@@ -23,19 +24,28 @@ def name_pad(show, col, row, name):
     raise ValueError(f"no pad at column {col}, row {row}")
 
 
+def remove_widget(show, caption):
+    for m in list(show.root.find(NS + "VirtualConsole").iter(NS + "Matrix")):
+        if m.get("Caption") == caption:
+            m.getparent().remove(m)
+
+
 def main(path):
     show = Show(path)
-    gid = show.add_group("PIX bars", [(fx, h) for fx in PIX for h in range(8)])
+    bar_a = show.add_group("PIX bar A", [(PIX[0], h) for h in range(8)])
+    bar_b = show.add_group("PIX bar B", [(PIX[1], h) for h in range(8)])
 
-    # PIX Wash Split: 16 heads, blocks of 8 = bar A Color1, bar B Color2; static (no steps)
+    # PIX Wash Split: bar A = primary (C2), bar B = secondary (C3). Two Plain matrices in one Collection:
+    # QLC+ 4.14.1 renders two-color RGB scripts (Alternate) black, Plain color works.
     name = "PIX Wash Split"
-    fid = show.add_rgbmatrix(name, gid, "Alternate",
-                             [DEFAULT["color1"], DEFAULT["color2"]],
-                             {"orientation": "Horizontal", "align": "Left", "blockSize": 8, "offset": 0},
-                             duration_ms=INFINITE, path="Elements/PIX")
+    remove_widget(show, name)          # first version was a single Alternate matrix with its own widget
+    a = show.add_rgbmatrix(name + " A", bar_a, None, [DEFAULT["color1"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
+    b = show.add_rgbmatrix(name + " B", bar_b, None, [DEFAULT["color2"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
+    show.add_palette_matrix_widget(a, follow=[(1, 1)])
+    show.add_palette_matrix_widget(b, follow=[(2, 1)])
+    fid = show.add_collection(name, [a, b], path="Elements/PIX")
     show.assign_pad(4, 1, fid, WHITE_PAD)
     name_pad(show, 4, 1, name)
-    show.add_palette_matrix_widget(fid, with_color2=True)
     show.save()
 
 

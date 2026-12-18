@@ -139,11 +139,17 @@ def test_primary_on_c2_secondary_on_c3_same_order():
 
 
 def test_matrix_presets_by_column(built):
-    """C2 notes drive only Color1 presets, C3 notes only Color2 presets."""
+    """Per widget, all C2 notes set one color slot and all C3 notes another (usually Color1 / Color2;
+    a Plain matrix that follows the secondary column takes C3 on Color1)."""
     vc = _root(built).find(NS + "VirtualConsole")
     c2 = {str(pad_channel(2, r)) for r in range(1, 9)}
-    for c in vc.iter(NS + "Control"):
-        if c.find(NS + "Input").get("Universe") != "0":
-            continue
-        ch = c.find(NS + "Input").get("Channel")
-        assert c.findtext(NS + "Type") == ("Color1" if ch in c2 else "Color2")
+    for m in vc.iter(NS + "Matrix"):
+        by_col = {}
+        for c in m.findall(NS + "Control"):
+            if c.find(NS + "Input").get("Universe") != "0":
+                continue
+            col = 2 if c.find(NS + "Input").get("Channel") in c2 else 3
+            by_col.setdefault(col, set()).add(c.findtext(NS + "Type"))
+        assert all(len(t) == 1 for t in by_col.values()), m.get("Caption")
+        if len(by_col) == 2:
+            assert by_col[2] == {"Color1"} and by_col[3] == {"Color2"}, m.get("Caption")

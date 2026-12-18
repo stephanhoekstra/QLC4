@@ -1,5 +1,5 @@
 import pytest
-from qlcws import NS, load, script_lines
+from qlcws import NS, load, script_lines, pad_channel
 from test_shapes_runs import _by_name
 
 PAN, SEND = "229", "230"   # bottom row buttons 2 and 3, labelled Pan and Send on the APC mini mk2
@@ -78,21 +78,22 @@ def test_complementary_sequence(built):
 
 
 def test_matrix_driver_presets(built):
+    """Driver channels mirror the pad columns a widget follows: C2 -> ch 0-7 and 16-23, C3 -> ch 8-15 and 24-31,
+    with the same color slot and the same colors as the pads."""
+    c2 = {str(pad_channel(2, r)) for r in range(1, 9)}
     for m in _root(built).iter(NS + "Matrix"):
-        drv = {int(c.find(NS + "Input").get("Channel")): (c.findtext(NS + "Type"), c.findtext(NS + "Color"))
-               for c in m.findall(NS + "Control") if c.find(NS + "Input").get("Universe") == "1"}
-        has2 = any(c.findtext(NS + "Type") == "Color2" for c in m.findall(NS + "Control")
-                   if c.find(NS + "Input").get("Universe") == "0")
-        types = {ch: t for ch, (t, _) in drv.items()}
-        want = {**{k: "Color1" for k in range(8)}, **{16 + k: "Color1" for k in range(8)}}
-        if has2:
-            want.update({8 + k: "Color2" for k in range(8)})
-            want.update({24 + k: "Color2" for k in range(8)})
-        assert types == want, m.get("Caption")
+        ctl = [(c.find(NS + "Input"), c.findtext(NS + "Type"), c.findtext(NS + "Color")) for c in m.findall(NS + "Control")]
+        pad_type = {(2 if i.get("Channel") in c2 else 3): t for i, t, _ in ctl if i.get("Universe") == "0"}
+        drv = {int(i.get("Channel")): (t, col) for i, t, col in ctl if i.get("Universe") == "1"}
+        want = {}
+        for col, t in pad_type.items():
+            off = 0 if col == 2 else 8
+            want.update({off + k: t for k in range(8)}); want.update({16 + off + k: t for k in range(8)})
+        assert {ch: t for ch, (t, _) in drv.items()} == want, m.get("Caption")
         for k in range(8):
-            assert drv[k][1] == drv[16 + k][1]
-            if has2:
-                assert drv[8 + k][1] == drv[k][1] and drv[24 + k][1] == drv[k][1]
+            for off in (0, 8):
+                if off + k in drv:
+                    assert drv[off + k][1] == drv[16 + off + k][1]
 
 
 @pytest.mark.parametrize("button,chaser,other", [(PAN, MONO, SEND), (SEND, COMP, PAN)])

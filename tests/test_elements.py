@@ -9,21 +9,29 @@ def _matrix(root, fid):
 
 
 def test_pix_wash_split(built):
-    """C4R1: steady wash, bar A primary (C2), bar B secondary (C3); pad named after the element."""
+    """C4R1: steady wash, bar A primary (C2), bar B secondary (C3); pad named after the element.
+    Plain matrices only: QLC+ 4.14.1 renders two-color RGB scripts black."""
     root = load(built).getroot()
-    pads, _ = _pads(root)
+    pads, funcs = _pads(root)
     f = pads[(4, 1)]
-    assert f.get("Name") == "PIX Wash Split" and f.get("Type") == "RGBMatrix"
-    assert f.find(NS + "Algorithm").text == "Alternate"
-    props = {p.get("Name"): p.get("Value") for p in f.findall(NS + "Property")}
-    assert props["blockSize"] == "8" and props["orientation"] == "Horizontal"
-    assert f.find(NS + "Speed").get("Duration") == "4294967294"
-    m = _matrix(root, f.get("ID"))
-    types = {c.findtext(NS + "Type") for c in m.findall(NS + "Control")}
-    assert types == {"Color1", "Color2"}
-    ch = str(128 + 3)
-    btn = next(b for b in root.find(NS + "VirtualConsole").iter(NS + "Button")
-               if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == ch)
+    assert f.get("Name") == "PIX Wash Split" and f.get("Type") == "Collection"
+    parts = [funcs[s.text] for s in f.findall(NS + "Step")]
+    assert [p.get("Name") for p in parts] == ["PIX Wash Split A", "PIX Wash Split B"]
+    groups = {g.get("ID"): g for g in root.find(NS + "Engine").findall(NS + "FixtureGroup")}
+    for part, fx, pad_col in zip(parts, ("3", "6"), (2, 3)):
+        assert part.find(NS + "Algorithm").get("Type") == "Plain"
+        assert part.find(NS + "Speed").get("Duration") == "4294967294"
+        heads = groups[part.findtext(NS + "FixtureGroup")].findall(NS + "Head")
+        assert len(heads) == 8 and {h.get("Fixture") for h in heads} == {fx}
+        m = _matrix(root, part.get("ID"))
+        pads_ch = {int(c.find(NS + "Input").get("Channel")) for c in m.findall(NS + "Control")
+                   if c.find(NS + "Input").get("Universe") == "0"}
+        assert pads_ch == {128 + (r - 1) * 8 + pad_col - 1 for r in range(1, 9)}
+        assert {c.findtext(NS + "Type") for c in m.findall(NS + "Control")} == {"Color1"}
+    vc = root.find(NS + "VirtualConsole")
+    assert not [m for m in vc.iter(NS + "Matrix") if m.get("Caption") == "PIX Wash Split"]
+    btn = next(b for b in vc.iter(NS + "Button")
+               if b.find(NS + "Input") is not None and b.find(NS + "Input").get("Channel") == str(128 + 3))
     assert btn.get("Caption") == "PIX Wash Split"
     assert btn.find(NS + "Input").get("UpperParams") == "14"   # active pad blinks
 
