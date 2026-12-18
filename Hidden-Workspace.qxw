@@ -233,7 +233,7 @@
    <Command>stopfunction%3A802</Command>
    <Command>stopfunction%3A801</Command>
    <Command>stopfunction%3A800</Command>
-   <Command>stopfunction%3A1036</Command>
+   <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1030</Command>
   </Function>
   <Function ID="395" Type="Script" Name="Stop column 5" Path="APC grid">
@@ -3489,35 +3489,35 @@
    <Step Number="0">1031</Step>
    <Step Number="1">1032</Step>
   </Function>
-  <Function ID="1037" Type="Scene" Name="PIX Wash Split Heartbeat A full" Path="Elements/PIX/Parts">
+  <Function ID="1034" Type="Scene" Name="PIX Wash Split Fade A full" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
    <FixtureVal ID="6">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
   </Function>
-  <Function ID="1038" Type="Scene" Name="PIX Wash Split Heartbeat B full" Path="Elements/PIX/Parts">
+  <Function ID="1035" Type="Scene" Name="PIX Wash Split Fade B full" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
    <FixtureVal ID="6">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
   </Function>
-  <Function ID="1039" Type="Scene" Name="PIX Wash Split Heartbeat Dark" Path="Elements/PIX/Parts">
+  <Function ID="1036" Type="Scene" Name="PIX Wash Split Fade Dark" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
    <FixtureVal ID="6">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
   </Function>
-  <Function ID="1035" Type="Chaser" Name="PIX Wash Split Heartbeat Fade" Path="Elements/PIX/Parts">
+  <Function ID="1037" Type="Chaser" Name="PIX Wash Split Fade Chaser" Path="Elements/PIX/Parts">
    <Speed FadeIn="4000" FadeOut="0" Duration="4000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1037</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1039</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1038</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1039</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1034</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1036</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1035</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1036</Step>
   </Function>
-  <Function ID="1036" Type="Collection" Name="PIX Wash Split Heartbeat" Path="Elements/PIX">
+  <Function ID="1038" Type="Collection" Name="PIX Wash Split Fade" Path="Elements/PIX">
    <Step Number="0">1031</Step>
    <Step Number="1">1032</Step>
-   <Step Number="2">1035</Step>
+   <Step Number="2">1037</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -4413,7 +4413,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="138" LowerValue="18" UpperValue="18" MonitorValue="18" LowerParams="6" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="PIX Wash Split Heartbeat" ID="137" Icon="">
+    <Button Caption="PIX Wash Split Fade" ID="137" Icon="">
      <WindowState Visible="True" X="200" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4422,7 +4422,7 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="1036"/>
+     <Function ID="1038"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="139" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
@@ -4774,7 +4774,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
      <Function FadeIn="0" FadeOut="0" Duration="8">928</Function>
      <Function FadeIn="0" FadeOut="0" Duration="8">1025</Function>
-     <Function FadeIn="9" FadeOut="0" Duration="9">1035</Function>
+     <Function FadeIn="9" FadeOut="0" Duration="9">1037</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">
