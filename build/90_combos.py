@@ -21,11 +21,12 @@ SWITCH_MS = 5 * 60 * 1000   # Volume: a random combo every 5 minutes
 WHITE_PAD = 6
 
 # combo name, steps: (bars, [element names])
+# Rule (Stephan 2026-12-18): never combine PIX Streak White with a wash in a combo step.
 COMBOS = [
     ("Combo 1 Calm", [
         (16, ["PIX Wash Split"]),
         (16, ["PIX Wash Split Fade"]),
-        (16, ["PIX Wash Split", "PIX Streak White 16 bars"]),
+        (16, ["PIX Wash Split"]),
         (16, ["PIX Wash Split Fade"]),
     ]),
 ]

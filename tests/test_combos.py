@@ -8,7 +8,7 @@ def _funcs(root):
 
 
 def test_combo_1_calm(built):
-    """C1R1: 16-bar steps Wash Split, Split Fade, Wash Split + Streak 16, Split Fade; repeats."""
+    """C1R1: 16-bar steps Wash Split, Split Fade, Wash Split, Split Fade; repeats."""
     root = load(built).getroot()
     pads, funcs = _pads(root)
     c = pads[(1, 1)]
@@ -18,7 +18,7 @@ def test_combo_1_calm(built):
     looks = [f for f in starts if f.get("Type") == "Collection"]
     timers = [f for f in starts if f.get("Type") == "Chaser"]
     assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in looks] == [
-        ["PIX Wash Split"], ["PIX Wash Split Fade"], ["PIX Wash Split", "PIX Streak White 16 bars"],
+        ["PIX Wash Split"], ["PIX Wash Split Fade"], ["PIX Wash Split"],
         ["PIX Wash Split Fade"]]
     assert {t.get("Name") for t in timers} == {"Combo timer 16 bars"}
     t = timers[0]
@@ -52,3 +52,13 @@ def test_combo_steps_frame(built):
     steps = {f.get("ID") for f in funcs.values() if f.get("Path", "").startswith("Combos/Combo ")
              and f.get("Type") == "Collection"}
     assert steps and steps <= shown
+
+
+def test_no_streak_with_wash(built):
+    """Stephan 2026-12-18: PIX Streak White does not combine well with washes."""
+    root = load(built).getroot()
+    funcs = _funcs(root)
+    for f in funcs.values():
+        if f.get("Path", "").startswith("Combos/Combo ") and f.get("Type") == "Collection":
+            names = [funcs[s.text].get("Name") for s in f.findall(NS + "Step")]
+            assert not (any("Streak" in n for n in names) and any("Wash" in n for n in names)), f.get("Name")

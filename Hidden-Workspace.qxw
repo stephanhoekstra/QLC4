@@ -3233,7 +3233,7 @@
    <Step Number="0">1110</Step>
    <Step Number="1">1099</Step>
   </Function>
-  <Function ID="1111" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
+  <Function ID="1118" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -3242,10 +3242,10 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1111</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
   </Function>
   <Function ID="1113" Type="Collection" Name="Combo 1 Calm Step 1" Path="Combos/Combo 1 Calm">
    <Step Number="0">1030</Step>
@@ -3255,7 +3255,6 @@
   </Function>
   <Function ID="1115" Type="Collection" Name="Combo 1 Calm Step 3" Path="Combos/Combo 1 Calm">
    <Step Number="0">1030</Step>
-   <Step Number="1">1066</Step>
   </Function>
   <Function ID="1116" Type="Collection" Name="Combo 1 Calm Step 4" Path="Combos/Combo 1 Calm">
    <Step Number="0">1038</Step>
@@ -8449,7 +8448,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="3. 16 bars: Wash Split + Streak White 16 bars" ID="264" Icon="">
+    <Button Caption="3. 16 bars: Wash Split" ID="264" Icon="">
      <WindowState Visible="True" X="570" Y="30" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
