@@ -187,11 +187,37 @@ def test_pix_flash_white(built, row, bars):
     assert not [m for m in root.iter(NS + "Matrix") if m.find(NS + "Function").get("ID") in (white.get("ID"), ch.get("ID"))]
 
 
+@pytest.mark.parametrize("row,bars", [(1, 16), (2, 8), (3, 4)])
+def test_pix_streak_white(built, row, bars):
+    """C7R1-3: fast white pixel sweep (RGB only, fixed clock) fired once every 16 / 8 / 4 bars by a tapped chaser."""
+    from test_shapes_runs import _step_channels
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(7, row)]
+    assert f.get("Name") == f"PIX Streak White {bars} bars"
+    ch = funcs[f.find(NS + "Step").text]
+    steps = ch.findall(NS + "Step")
+    assert len(steps) == bars * 4 and ch.find(NS + "Speed").get("Duration") == "500"
+    sweep = funcs[steps[0].text]
+    assert sweep.get("Type") == "Sequence" and sweep.findtext(NS + "RunOrder") == "SingleShot"
+    assert int(sweep.find(NS + "Speed").get("Duration")) * len(sweep.findall(NS + "Step")) < 500
+    heads = []
+    for st in sweep.findall(NS + "Step"):
+        c = _step_channels(st)
+        lv = [c[("3" if p < 8 else "6", (p % 8) * 6 + 2)] for p in range(16)]
+        for p in range(16):                                       # white: R = G = B, dimmers untouched
+            fx = "3" if p < 8 else "6"
+            assert c[(fx, (p % 8) * 6 + 3)] == c[(fx, (p % 8) * 6 + 4)] == lv[p]
+            assert (fx, (p % 8) * 6) not in c
+        heads.append(lv.index(255) if 255 in lv else None)
+    assert heads[:16] == list(range(16)) and set(heads[16:]) == {None}
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (6, 3)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (6, 3), (7, 1), (7, 2), (7, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 

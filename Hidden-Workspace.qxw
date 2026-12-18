@@ -274,9 +274,9 @@
    <Command>stopfunction%3A421</Command>
    <Command>stopfunction%3A824</Command>
    <Command>stopfunction%3A823</Command>
-   <Command>stopfunction%3A822</Command>
-   <Command>stopfunction%3A821</Command>
-   <Command>stopfunction%3A820</Command>
+   <Command>stopfunction%3A1070</Command>
+   <Command>stopfunction%3A1068</Command>
+   <Command>stopfunction%3A1066</Command>
   </Function>
   <Function ID="398" Type="Script" Name="Stop column 8" Path="APC grid">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -2382,18 +2382,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="820" Type="Scene" Name="Empty C7R1" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="821" Type="Scene" Name="Empty C7R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="822" Type="Scene" Name="Empty C7R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="823" Type="Scene" Name="Empty C7R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -3794,6 +3782,175 @@
   <Function ID="1062" Type="Collection" Name="PIX Flash White 4 bars" Path="Elements/PIX">
    <Step Number="0">1061</Step>
   </Function>
+  <Function ID="1063" Type="Scene" Name="PIX Streak White Sweep (scene)" Path="Elements/PIX/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</FixtureVal>
+   <FixtureVal ID="6">2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</FixtureVal>
+  </Function>
+  <Function ID="1064" Type="Sequence" Name="PIX Streak White Sweep" Path="Elements/PIX/Parts" BoundScene="1063">
+   <Speed FadeIn="20" FadeOut="0" Duration="20"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,255,3,255,4,255,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,110,3,110,4,110,8,255,9,255,10,255,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,35,3,35,4,35,8,110,9,110,10,110,14,255,15,255,16,255,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,35,9,35,10,35,14,110,15,110,16,110,20,255,21,255,22,255,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,35,15,35,16,35,20,110,21,110,22,110,26,255,27,255,28,255,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,35,21,35,22,35,26,110,27,110,28,110,32,255,33,255,34,255,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,35,27,35,28,35,32,110,33,110,34,110,38,255,39,255,40,255,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,35,33,35,34,35,38,110,39,110,40,110,44,255,45,255,46,255:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,35,39,35,40,35,44,110,45,110,46,110:6:2,255,3,255,4,255,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,35,45,35,46,35:6:2,110,3,110,4,110,8,255,9,255,10,255,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,35,3,35,4,35,8,110,9,110,10,110,14,255,15,255,16,255,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,35,9,35,10,35,14,110,15,110,16,110,20,255,21,255,22,255,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,35,15,35,16,35,20,110,21,110,22,110,26,255,27,255,28,255,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,35,21,35,22,35,26,110,27,110,28,110,32,255,33,255,34,255,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,35,27,35,28,35,32,110,33,110,34,110,38,255,39,255,40,255,44,0,45,0,46,0</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,35,33,35,34,35,38,110,39,110,40,110,44,255,45,255,46,255</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,35,39,35,40,35,44,110,45,110,46,110</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,35,45,35,46,35</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0" Values="48">3:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0:6:2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</Step>
+  </Function>
+  <Function ID="1065" Type="Chaser" Name="PIX Streak White 16 bars Chaser" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1064</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="30" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="31" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="32" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="33" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="34" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="35" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="36" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="37" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="38" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="39" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="40" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="41" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="42" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="43" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="44" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="45" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="46" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="47" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="48" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="49" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="50" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="51" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="52" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="53" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="54" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="55" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="56" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="57" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="58" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="59" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="60" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="61" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="62" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="63" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+  </Function>
+  <Function ID="1066" Type="Collection" Name="PIX Streak White 16 bars" Path="Elements/PIX">
+   <Step Number="0">1065</Step>
+  </Function>
+  <Function ID="1067" Type="Chaser" Name="PIX Streak White 8 bars Chaser" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1064</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="30" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="31" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+  </Function>
+  <Function ID="1068" Type="Collection" Name="PIX Streak White 8 bars" Path="Elements/PIX">
+   <Step Number="0">1067</Step>
+  </Function>
+  <Function ID="1069" Type="Chaser" Name="PIX Streak White 4 bars Chaser" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1064</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+  </Function>
+  <Function ID="1070" Type="Collection" Name="PIX Streak White 4 bars" Path="Elements/PIX">
+   <Step Number="0">1069</Step>
+  </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -4618,7 +4775,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="149" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C7R3" ID="132" Icon="">
+    <Button Caption="PIX Streak White 4 bars" ID="132" Icon="">
      <WindowState Visible="True" X="395" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4627,10 +4784,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="822"/>
+     <Function ID="1070"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="150" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="150" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C8R3" ID="133" Icon="">
      <WindowState Visible="True" X="460" Y="355" Width="60" Height="60"/>
@@ -4730,7 +4887,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="141" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C7R2" ID="140" Icon="">
+    <Button Caption="PIX Streak White 8 bars" ID="140" Icon="">
      <WindowState Visible="True" X="395" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4739,10 +4896,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="821"/>
+     <Function ID="1068"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="142" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="142" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C8R2" ID="141" Icon="">
      <WindowState Visible="True" X="460" Y="420" Width="60" Height="60"/>
@@ -4842,7 +4999,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="133" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C7R1" ID="148" Icon="">
+    <Button Caption="PIX Streak White 16 bars" ID="148" Icon="">
      <WindowState Visible="True" X="395" Y="485" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4851,10 +5008,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="820"/>
+     <Function ID="1066"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="134" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="134" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C8R1" ID="149" Icon="">
      <WindowState Visible="True" X="460" Y="485" Width="60" Height="60"/>
@@ -5057,6 +5214,9 @@
      <Function FadeIn="0" FadeOut="0" Duration="6">1057</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1059</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1061</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">1065</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">1067</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">1069</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">

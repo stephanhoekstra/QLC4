@@ -6,6 +6,7 @@ Built one at a time while jamming.
   C4R4 PIX Wash Split Full: the same steady wash at full brightness.
   C6R1 PIX Flash White 16 bars: every 16 bars all pixels flash full white (RGB only, ignores the palette), 1 s fade-out tail.
   C6R2 / C6R3: the same every 8 / every 4 bars.
+  C7R1-3 PIX Streak White 16/8/4 bars: a white pixel with a tail shoots across both bars (~0.4 s), RGB only.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
   C4R3 PIX Wash Split Heartbeat: the same wash; bar A bursts and fades twice in bar 1 (2 beats per pulse)
@@ -28,6 +29,7 @@ HALF_BEAT = 5     # Speed dial multiplier index: 1/2 beat per step
 TAIL = [255, 110, 35]   # head pixel, then the tail behind it
 ONE_BEAT = 6
 FLASH_TAIL_MS = 1000
+STREAK_STEP_MS = 20   # QLC+ timer tick: 16 pixels + tail ~ 0.4 s
 QUARTER_BEAT = 4  # Speed dial multiplier index: 1/4 beat per step
 # one pulse = 8 quarter-beat steps (2 beats): burst to full in 1/4 beat, then a linear fade to 0 over 7/4 beats
 PULSE = [255 - round(255 * k / 7) for k in range(8)]
@@ -141,6 +143,24 @@ def main(path):
         show.add_collection(fl, [ch], path="Elements/PIX")
         show.assign_pad(6, row, show.func_by_name(fl).get("ID"), WHITE_PAD)
         name_pad(show, 6, row, fl)
+
+    # C7R1-3 Streak: a white pixel (RGB only) with a tail shoots left to right over both bars in about half a beat,
+    # once every 16 / 8 / 4 bars. The sweep runs on its own fixed clock (20 ms per pixel, the QLC+ timer tick);
+    # the tapped chaser only decides when it fires.
+    pix_rgb = lambda levels: {fx: {h * 6 + off: levels.get(b * 8 + h, 0) for h in range(8) for off in (2, 3, 4)}
+                              for b, fx in enumerate(PIX)}
+    sweep = [pix_rgb({pos - k: lv for k, lv in enumerate(TAIL) if 0 <= pos - k < 16}) for pos in range(16 + len(TAIL))]
+    sw = show.add_sequence("PIX Streak White Sweep", rgb(0), sweep, duration_ms=STREAK_STEP_MS, path="Elements/PIX/Parts")
+    swf = show.func_by_name("PIX Streak White Sweep")
+    swf.find(NS + "RunOrder").text = "SingleShot"
+    swf.find(NS + "Speed").set("FadeIn", str(STREAK_STEP_MS))
+    for row, bars in ((1, 16), (2, 8), (3, 4)):
+        sn = f"PIX Streak White {bars} bars"
+        ch = show.add_chaser(sn + " Chaser", [sw] + [black] * (bars * 4 - 1), path="Elements/PIX/Parts")
+        show.follow_bpm(ch, ONE_BEAT)
+        show.add_collection(sn, [ch], path="Elements/PIX")
+        show.assign_pad(7, row, show.func_by_name(sn).get("ID"), WHITE_PAD)
+        name_pad(show, 7, row, sn)
     show.save()
 
 
