@@ -213,12 +213,13 @@ def test_pix_streak_white(built, row, bars):
     assert heads[:16] == list(range(16)) and set(heads[16:]) == {None}
 
 
-def test_pix_flash_primary_buildup(built):
+@pytest.mark.parametrize("row,which,col", [(4, "Primary", 2), (5, "Secondary", 3)])
+def test_pix_flash_buildup(built, row, which, col):
     """C6R4: primary-color flashes with shrinking gaps 16, 12, 8, 6, 4, 3, 2, 1, 1/2 bars, then over."""
     root = load(built).getroot()
     pads, funcs = _pads(root)
-    f = pads[(6, 4)]
-    assert f.get("Name") == "PIX Flash Primary Build-up"
+    f = pads[(6, row)]
+    assert f.get("Name") == f"PIX Flash {which} Build-up"
     ch = funcs[f.find(NS + "Step").text]
     assert ch.find(NS + "Speed").get("Duration") == "500"                 # one beat per step
     steps = ch.findall(NS + "Step")
@@ -230,14 +231,14 @@ def test_pix_flash_primary_buildup(built):
     assert all(int(steps[i].get("FadeOut")) > 0 for i in flashes)
     m = _matrix(root, color.get("ID"))
     assert {int(c.find(NS + "Input").get("Channel")) for c in m.findall(NS + "Control")
-            if c.find(NS + "Input").get("Universe") == "0"} == {128 + (r - 1) * 8 + 1 for r in range(1, 9)}
+            if c.find(NS + "Input").get("Universe") == "0"} == {128 + (r - 1) * 8 + col - 1 for r in range(1, 9)}
 
 
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (6, 3), (6, 4), (7, 1), (7, 2), (7, 3)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 

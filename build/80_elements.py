@@ -8,6 +8,7 @@ Built one at a time while jamming.
   C6R2 / C6R3: the same every 8 / every 4 bars.
   C6R4 PIX Flash Primary Build-up: primary-color flashes 16, 12, 8, 6, 4, 3, 2, 1 bars apart, then half a bar,
     then it starts over.
+  C6R5 PIX Flash Secondary Build-up: the same in the secondary color (C3).
   C7R1-3 PIX Streak White 16/8/4 bars: a white pixel with a tail shoots across both bars (~0.4 s), RGB only.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
@@ -148,23 +149,24 @@ def main(path):
 
     # C6R4 Build-up: both bars flash in the primary color (C2), gaps of 16, 12, 8, 6, 4, 3, 2, 1 bars, then every
     # half a bar, then it starts over (Stephan 2026-12-18). RGB only, like the white flashes; one-beat steps on the tap tempo.
-    bn = "PIX Flash Primary Build-up"
-    pcolor = show.add_rgbmatrix(bn + " Color", both, None, [DEFAULT["color1"]], duration_ms=INFINITE,
-                                path="Elements/PIX/Parts")
-    show.add_palette_matrix_widget(pcolor, follow=[(1, 1)])
-    order = []
-    for gap_beats in [64, 48, 32, 24, 16, 12, 8, 4, 2]:   # the loop's first flash ends the half bar
-        order += [pcolor] + [black] * (gap_beats - 1)
-    ch = show.add_chaser(bn + " Chaser", order, path="Elements/PIX/Parts")
-    f = show.func_by_name(bn + " Chaser")
-    f.find(NS + "SpeedModes").set("FadeOut", "PerStep")
-    for st in f.findall(NS + "Step"):
-        if st.text == pcolor:
-            st.set("FadeOut", str(FLASH_TAIL_MS))
-    show.follow_bpm(ch, ONE_BEAT)
-    show.add_collection(bn, [ch], path="Elements/PIX")
-    show.assign_pad(6, 4, show.func_by_name(bn).get("ID"), WHITE_PAD)
-    name_pad(show, 6, 4, bn)
+    for row, which, slot, default in ((4, "Primary", 1, DEFAULT["color1"]), (5, "Secondary", 2, DEFAULT["color2"])):
+        bn = f"PIX Flash {which} Build-up"
+        pcolor = show.add_rgbmatrix(bn + " Color", both, None, [default], duration_ms=INFINITE,
+                                    path="Elements/PIX/Parts")
+        show.add_palette_matrix_widget(pcolor, follow=[(slot, 1)])
+        order = []
+        for gap_beats in [64, 48, 32, 24, 16, 12, 8, 4, 2]:   # the loop's first flash ends the half bar
+            order += [pcolor] + [black] * (gap_beats - 1)
+        ch = show.add_chaser(bn + " Chaser", order, path="Elements/PIX/Parts")
+        f = show.func_by_name(bn + " Chaser")
+        f.find(NS + "SpeedModes").set("FadeOut", "PerStep")
+        for st in f.findall(NS + "Step"):
+            if st.text == pcolor:
+                st.set("FadeOut", str(FLASH_TAIL_MS))
+        show.follow_bpm(ch, ONE_BEAT)
+        show.add_collection(bn, [ch], path="Elements/PIX")
+        show.assign_pad(6, row, show.func_by_name(bn).get("ID"), WHITE_PAD)
+        name_pad(show, 6, row, bn)
 
     # C7R1-3 Streak: a white pixel (RGB only) with a tail shoots left to right over both bars in about half a beat,
     # once every 16 / 8 / 4 bars. The sweep runs on its own fixed clock (20 ms per pixel, the QLC+ timer tick);
