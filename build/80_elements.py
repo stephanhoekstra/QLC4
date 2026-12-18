@@ -4,7 +4,7 @@ Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash at a quarter brightness (64), bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
   C4R4 PIX Wash Split Full: the same steady wash at full brightness.
-  C5R4 PIX Fill Random: random pixels light one per beat in primary or secondary until full, then 8 bars black.
+  C5R4 PIX Random Pixels: every beat one random pixel turns primary, secondary or off (custom RGB script).
   C6R1 PIX Flash White 16 bars: every 16 bars all pixels flash full white (RGB only, ignores the palette), 1 s fade-out tail.
   C6R2 / C6R3: the same every 8 / every 4 bars.
   C6R4 PIX Flash Primary Build-up: primary-color flashes 16, 12, 8, 6, 4, 3, 2, 1 bars apart, then half a bar,
@@ -169,33 +169,26 @@ def main(path):
         show.assign_pad(6, row, show.func_by_name(bn).get("ID"), WHITE_PAD)
         name_pad(show, 6, row, bn)
 
-    # C5R4 Fill Random: from black, one pixel per beat lights up at a pseudo-random position until all 16 are on,
-    # then 8 bars black. Each pixel has a pseudo-random color: primary (C2) or secondary (C3). Fixed seed, so the
-    # pattern is the same every cycle. Color = two Plain matrices on two random pixel groups; fill = dimmer Sequence.
-    import random
-    fn = "PIX Fill Random"
-    rnd = random.Random("PIX Fill Random-2026")
-    pixels = list(range(16))
-    while True:
-        prim = sorted(p for p in pixels if rnd.random() < 0.5)
-        if 4 <= len(prim) <= 12:
-            break
-    sec = [p for p in pixels if p not in prim]
-    head = lambda p: (PIX[p // 8], p % 8)
-    g1 = show.add_group(fn + " primary pixels", [head(p) for p in prim])
-    g2 = show.add_group(fn + " secondary pixels", [head(p) for p in sec])
-    c1 = show.add_rgbmatrix(fn + " Primary", g1, None, [DEFAULT["color1"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
-    c2 = show.add_rgbmatrix(fn + " Secondary", g2, None, [DEFAULT["color2"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
-    show.add_palette_matrix_widget(c1, follow=[(1, 1)])
-    show.add_palette_matrix_widget(c2, follow=[(2, 1)])
-    order = pixels[:]
-    rnd.shuffle(order)
-    fill = [pix_dimmers(order[:k + 1]) for k in range(16)] + [pix_dimmers({})] * 32
-    seq = show.add_sequence(fn + " Sequence", pix_dimmers({}), fill, path="Elements/PIX/Parts")
-    show.follow_bpm(seq, ONE_BEAT)
-    show.add_collection(fn, [c1, c2, seq], path="Elements/PIX")
-    show.assign_pad(5, 4, show.func_by_name(fn).get("ID"), WHITE_PAD)
-    name_pad(show, 5, 4, fn)
+    # C5R4 Random Pixels (Stephan 2026-12-18): every beat one random pixel becomes primary (C2), secondary (C3)
+    # or off, for as long as the element runs. Custom API-2 script _RGBScripts/apcrandompixels.js (needs
+    # install.bat + QLC+ restart); it reads the palette from the step color, the one color path 4.14.1 keeps.
+    old_fill = "PIX Fill Random"
+    for suffix in ("", " Primary", " Secondary", " Sequence", " Sequence (scene)"):
+        f = show.func_by_name(old_fill + suffix)
+        if f is not None:
+            remove_widget(show, old_fill + suffix)
+            show.remove_functions([f.get("ID")])
+    for g in list(show.eng.findall(NS + "FixtureGroup")):
+        if g.findtext(NS + "Name", "").startswith(old_fill):
+            g.getparent().remove(g)
+    rp = "PIX Random Pixels"
+    mx = show.add_rgbmatrix(rp + " Matrix", both, "APC Random pixels", [DEFAULT["color1"], DEFAULT["color2"]],
+                            duration_ms=500, path="Elements/PIX/Parts")
+    show.add_palette_matrix_widget(mx)                 # C2 -> Color1, C3 -> Color2
+    show.follow_bpm(mx, ONE_BEAT)                      # one pixel change per beat
+    show.add_collection(rp, [mx], path="Elements/PIX")
+    show.assign_pad(5, 4, show.func_by_name(rp).get("ID"), WHITE_PAD)
+    name_pad(show, 5, 4, rp)
 
     # C7R1-3 Streak: a white pixel (RGB only) with a tail shoots left to right over both bars in about half a beat,
     # once every 16 / 8 / 4 bars. The sweep runs on its own fixed clock (20 ms per pixel, the QLC+ timer tick);

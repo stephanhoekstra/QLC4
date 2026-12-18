@@ -234,32 +234,24 @@ def test_pix_flash_buildup(built, row, which, col):
             if c.find(NS + "Input").get("Universe") == "0"} == {128 + (r - 1) * 8 + col - 1 for r in range(1, 9)}
 
 
-def test_pix_fill_random(built):
-    """C5R4: black, then one random pixel per beat (each primary or secondary) until full, then 8 bars black."""
+def test_pix_random_pixels(built):
+    """C5R4: every beat one random pixel turns primary, secondary or off, as long as it runs (custom API-2 script)."""
+    import os
     root = load(built).getroot()
     pads, funcs = _pads(root)
     f = pads[(5, 4)]
-    assert f.get("Name") == "PIX Fill Random"
-    parts = [funcs[s.text] for s in f.findall(NS + "Step")]
-    mats = [p for p in parts if p.get("Type") == "RGBMatrix"]
-    groups = {g.get("ID"): g for g in root.find(NS + "Engine").findall(NS + "FixtureGroup")}
-    covered = []
-    cols = set()
-    for m in mats:
-        assert m.find(NS + "Algorithm").get("Type") == "Plain"
-        covered += [(h.get("Fixture"), h.text) for h in groups[m.findtext(NS + "FixtureGroup")].findall(NS + "Head")]
-        w = _matrix(root, m.get("ID"))
-        cols |= {int(c.find(NS + "Input").get("Channel")) for c in w.findall(NS + "Control")
-                 if c.find(NS + "Input").get("Universe") == "0"}
-    assert sorted(covered) == sorted((fx, str(h)) for fx in ("3", "6") for h in range(8))   # every pixel exactly once
-    assert cols == {128 + (r - 1) * 8 + c - 1 for r in range(1, 9) for c in (2, 3)}
-    seq = next(p for p in parts if p.get("Type") == "Sequence")
-    assert seq.find(NS + "Speed").get("Duration") == "500"
-    lit = []
-    for st in seq.findall(NS + "Step"):
-        vals = st.text.split(":")
-        lit.append(sum(v == "255" for part in vals[1::2] for v in part.split(",")[1::2]))
-    assert lit == list(range(1, 17)) + [0] * 32
+    assert f.get("Name") == "PIX Random Pixels"
+    m = funcs[f.find(NS + "Step").text]
+    assert m.find(NS + "Algorithm").text == "APC Random pixels"
+    assert m.find(NS + "Speed").get("Duration") == "500"
+    w = _matrix(root, m.get("ID"))
+    types = {(int(c.find(NS + "Input").get("Channel")) - 128) % 8 + 1: c.findtext(NS + "Type")
+             for c in w.findall(NS + "Control") if c.find(NS + "Input").get("Universe") == "0"}
+    assert types == {2: "Color1", 3: "Color2"}
+    js = open(os.path.join(os.path.dirname(__file__), "..", "_RGBScripts", "apcrandompixels.js")).read()
+    assert 'algo.name = "APC Random pixels"' in js and "algo.apiVersion = 2" in js and "rgbMapSetColors" not in js.split("*/", 1)[1]
+    names = {x.get("Name") for x in funcs.values()}
+    assert not any(n.startswith("PIX Fill Random") for n in names)
 
 
 def test_other_pads_still_clear(built):
