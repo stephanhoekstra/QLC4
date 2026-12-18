@@ -4,6 +4,7 @@ Built one at a time while jamming.
   C4R1 PIX Wash Split: steady wash at a quarter brightness (64), bar A = primary palette color (C2), bar B = secondary (C3).
     Collection of two Plain RGB matrices, one per bar.
   C4R4 PIX Wash Split Full: the same steady wash at full brightness.
+  C6R1 PIX Flash White 16 bars: every 16 bars all pixels flash full white (RGB only, ignores the palette), 1 s fade-out tail.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
   C4R3 PIX Wash Split Heartbeat: the same wash; bar A bursts and fades twice in bar 1 (2 beats per pulse)
@@ -24,6 +25,8 @@ FADE_NAME = "PIX Wash Split Fade"
 HEARTBEAT_NAME = "PIX Wash Split Heartbeat"
 HALF_BEAT = 5     # Speed dial multiplier index: 1/2 beat per step
 TAIL = [255, 110, 35]   # head pixel, then the tail behind it
+ONE_BEAT = 6
+FLASH_TAIL_MS = 1000
 QUARTER_BEAT = 4  # Speed dial multiplier index: 1/4 beat per step
 # one pulse = 8 quarter-beat steps (2 beats): burst to full in 1/4 beat, then a linear fade to 0 over 7/4 beats
 PULSE = [255 - round(255 * k / 7) for k in range(8)]
@@ -121,6 +124,21 @@ def main(path):
         eid = show.add_collection(ename, [color, seq], path="Elements/PIX")
         show.assign_pad(col, row, eid, WHITE_PAD)
         name_pad(show, col, row, ename)
+
+    # C6R1 Flash: all 16 pixels white (RGB 255, palette-agnostic), fading out, once every 16 bars.
+    # RGB only: colors are HTP, so it adds on top of whatever runs; dimmers (LTP) are left to the other elements.
+    fl = "PIX Flash White 16 bars"
+    rgb = lambda v: {fx: {h * 6 + off: v for h in range(8) for off in (2, 3, 4)} for fx in PIX}
+    white = show.add_scene(fl + " White", rgb(255), path="Elements/PIX/Parts")
+    black = show.add_scene(fl + " Rest", rgb(0), path="Elements/PIX/Parts")
+    ch = show.add_chaser(fl + " Chaser", [white] + [black] * 63, path="Elements/PIX/Parts")
+    f = show.func_by_name(fl + " Chaser")
+    f.find(NS + "SpeedModes").set("FadeOut", "PerStep")         # the dial sets the step length only
+    f.findall(NS + "Step")[0].set("FadeOut", str(FLASH_TAIL_MS))  # the tail
+    show.follow_bpm(ch, ONE_BEAT)                                 # 64 beats = 16 bars per cycle
+    show.add_collection(fl, [ch], path="Elements/PIX")
+    show.assign_pad(6, 1, show.func_by_name(fl).get("ID"), WHITE_PAD)
+    name_pad(show, 6, 1, fl)
     show.save()
 
 

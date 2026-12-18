@@ -165,11 +165,31 @@ def test_pix_wash_split_full(built):
         assert set(fv.text.split(",")[1::2]) == {"255"}
 
 
+def test_pix_flash_white(built):
+    """C6R1: white flash (RGB 255, no palette) with a fade-out tail, once every 16 bars (64 one-beat steps)."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(6, 1)]
+    assert f.get("Name") == "PIX Flash White 16 bars"
+    ch = funcs[f.find(NS + "Step").text]
+    steps = ch.findall(NS + "Step")
+    assert len(steps) == 64 and len({s.text for s in steps[1:]}) == 1
+    assert ch.find(NS + "SpeedModes").get("FadeOut") == "PerStep" and int(steps[0].get("FadeOut")) > 0
+    assert ch.find(NS + "Speed").get("Duration") == "500"
+    white, rest = funcs[steps[0].text], funcs[steps[1].text]
+    for scene, v in ((white, "255"), (rest, "0")):
+        for fv in scene.findall(NS + "FixtureVal"):
+            vals = fv.text.split(",")
+            assert sorted(int(c) for c in vals[0::2]) == sorted(h * 6 + o for h in range(8) for o in (2, 3, 4))
+            assert set(vals[1::2]) == {v}
+    assert not [m for m in root.iter(NS + "Matrix") if m.find(NS + "Function").get("ID") in (white.get("ID"), ch.get("ID"))]
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (6, 1)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
