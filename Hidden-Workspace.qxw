@@ -190,7 +190,7 @@
    <Command>stopfunction%3A610</Command>
    <Command>stopfunction%3A609</Command>
    <Command>stopfunction%3A608</Command>
-   <Command>stopfunction%3A607</Command>
+   <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1112</Command>
   </Function>
@@ -330,10 +330,6 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
-  </Function>
-  <Function ID="607" Type="Scene" Name="Empty C1R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="608" Type="Scene" Name="Empty C1R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -3229,7 +3225,7 @@
    <Step Number="0">1110</Step>
    <Step Number="1">1099</Step>
   </Function>
-  <Function ID="1118" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
+  <Function ID="1124" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -3238,10 +3234,10 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1118</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1124</Step>
   </Function>
   <Function ID="1113" Type="Collection" Name="Combo 1 Calm Step 1" Path="Combos/Combo 1 Calm">
    <Step Number="0">1030</Step>
@@ -3260,6 +3256,7 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>stopfunction%3A1119</Command>
+   <Command>stopfunction%3A1125</Command>
    <Command>%2F%2F%20Combo%201%20Calm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1113</Command>
@@ -3301,6 +3298,7 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <Command>stopfunction%3A1112</Command>
+   <Command>stopfunction%3A1125</Command>
    <Command>%2F%2F%20Combo%202%20Warm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1120</Command>
@@ -3325,6 +3323,48 @@
    <Command>stopfunction%3A1123</Command>
    <Command>jump%3Aloop</Command>
   </Function>
+  <Function ID="1126" Type="Collection" Name="Combo 3 Pulse Step 1" Path="Combos/Combo 3 Pulse">
+   <Step Number="0">1041</Step>
+  </Function>
+  <Function ID="1127" Type="Collection" Name="Combo 3 Pulse Step 2" Path="Combos/Combo 3 Pulse">
+   <Step Number="0">1083</Step>
+  </Function>
+  <Function ID="1128" Type="Collection" Name="Combo 3 Pulse Step 3" Path="Combos/Combo 3 Pulse">
+   <Step Number="0">1041</Step>
+  </Function>
+  <Function ID="1129" Type="Collection" Name="Combo 3 Pulse Step 4" Path="Combos/Combo 3 Pulse">
+   <Step Number="0">1083</Step>
+  </Function>
+  <Function ID="1125" Type="Script" Name="Combo 3 Pulse" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1112</Command>
+   <Command>stopfunction%3A1119</Command>
+   <Command>%2F%2F%20Combo%203%20Pulse%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
+   <Command>label%3Aloop</Command>
+   <Command>startfunction%3A1126</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1126</Command>
+   <Command>startfunction%3A1127</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1127</Command>
+   <Command>startfunction%3A1128</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1128</Command>
+   <Command>startfunction%3A1129</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1129</Command>
+   <Command>jump%3Aloop</Command>
+  </Function>
   <Function ID="1117" Type="Chaser" Name="Combos Random 5 min" Path="Combos">
    <Speed FadeIn="0" FadeOut="0" Duration="300000"/>
    <Direction>Forward</Direction>
@@ -3332,6 +3372,7 @@
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
    <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1112</Step>
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1119</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1125</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -4073,7 +4114,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="159" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C1R3" ID="126" Icon="">
+    <Button Caption="Combo 3 Pulse" ID="126" Icon="">
      <WindowState Visible="True" X="5" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4082,10 +4123,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="607"/>
+     <Function ID="1125"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="144" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="144" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Primary Yellow" ID="127" Icon="">
      <WindowState Visible="True" X="70" Y="355" Width="60" Height="60"/>
@@ -8441,7 +8482,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="170"/>
+    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="235"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -8575,6 +8616,71 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="1123"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="Combo 3 Pulse" ID="271" Icon="">
+     <WindowState Visible="True" X="10" Y="160" Width="150" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1125"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="1. 16 bars: Wash Split Heartbeat" ID="272" Icon="">
+     <WindowState Visible="True" X="170" Y="160" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1126"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="2. 16 bars: Random Pixels" ID="273" Icon="">
+     <WindowState Visible="True" X="370" Y="160" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1127"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="3. 16 bars: Wash Split Heartbeat" ID="274" Icon="">
+     <WindowState Visible="True" X="570" Y="160" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1128"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="4. 16 bars: Random Pixels" ID="275" Icon="">
+     <WindowState Visible="True" X="770" Y="160" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1129"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>

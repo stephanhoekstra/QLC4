@@ -36,6 +36,12 @@ COMBOS = [
         (16, ["PIX Run Primary"]),
         (16, ["Discospot White Scene"]),     # solo spot moment
     ]),
+    ("Combo 3 Pulse", [
+        (16, ["PIX Wash Split Heartbeat"]),
+        (16, ["PIX Random Pixels"]),
+        (16, ["PIX Wash Split Heartbeat"]),
+        (16, ["PIX Random Pixels"]),
+    ]),
 ]
 
 

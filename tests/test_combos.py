@@ -88,3 +88,17 @@ def test_no_discospot_with_wash(built):
         if f.get("Path", "").startswith("Combos/Combo ") and f.get("Type") == "Collection":
             names = [funcs[s.text].get("Name") for s in f.findall(NS + "Step")]
             assert not (any("Discospot" in n for n in names) and any("Wash" in n for n in names)), f.get("Name")
+
+
+def test_combo_3(built):
+    """C1R3: Split Heartbeat, Random Pixels, Split Heartbeat, Random Pixels; 16 bars each, repeats."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    c = pads[(1, 3)]
+    assert c.get("Name") == "Combo 3 Pulse" and c.get("Type") == "Script"
+    lines = script_lines(c)
+    starts = [funcs[l.split(":")[1]] for l in lines if l.startswith("startfunction")]
+    looks = [f for f in starts if f.get("Type") == "Collection"]
+    assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in looks] == [
+        ["PIX Wash Split Heartbeat"], ["PIX Random Pixels"], ["PIX Wash Split Heartbeat"], ["PIX Random Pixels"]]
+    assert lines[-1] == "jump:loop"
