@@ -54,6 +54,10 @@ COMBOS = [
         (16, ["PIX Streak White 4 bars"]),
         (16, ["PIX Random Pixels", "PIX Streak White 4 bars"]),
     ]),
+    ("Combo 6 Low Wash", [
+        (16, ["PIX Wash Primary 20%"]),
+        (16, ["PIX Wash Secondary 20%"]),
+    ]),
 ]
 
 

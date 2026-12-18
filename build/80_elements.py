@@ -89,6 +89,17 @@ def main(path):
     show.assign_pad(4, 4, wid, WHITE_PAD)
     name_pad(show, 4, 4, name + " Full")
 
+    # C4R5 / C4R6: both bars at 20% brightness in the primary (C2) / secondary (C3) color
+    both = show.add_group("PIX bars", [(fx, h) for fx in PIX for h in range(8)])
+    low = show.add_scene("PIX Wash 20% Dimmer", pix_dimmers({p: 51 for p in range(16)}), path="Elements/PIX/Parts")
+    for row, which, slot, default in ((5, "Primary", 1, "color1"), (6, "Secondary", 2, "color2")):
+        wn = f"PIX Wash {which} 20%"
+        mx = show.add_rgbmatrix(wn + " Color", both, None, [DEFAULT[default]], duration_ms=INFINITE,
+                                path="Elements/PIX/Parts")
+        show.add_palette_matrix_widget(mx, follow=[(slot, 1)])
+        show.assign_pad(4, row, show.add_collection(wn, [mx, low], path="Elements/PIX"), WHITE_PAD)
+        name_pad(show, 4, row, wn)
+
     # one-time rename (Stephan 2026-12-18): the first "Heartbeat" became "PIX Wash Split Fade"
     old = "PIX Wash Split Heartbeat"
     if show.func_by_name(old + " Fade") is not None:
@@ -218,6 +229,7 @@ def main(path):
     # fixture's own strobe. Starting one stops the PIX washes (C4) and everything in C5 (runs, Random Pixels);
     # flashes and streaks stay. Only one spot pad at a time.
     stop_names = ["PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
+                  "PIX Wash Primary 20%", "PIX Wash Secondary 20%",
                   "PIX Random Pixels", "PIX Fill Random",
                   "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"]   # all of C5 (2026-12-18)
     stop_ids = [show.func_by_name(n).get("ID") for n in stop_names if show.func_by_name(n) is not None]

@@ -136,3 +136,13 @@ def test_combo_5_streaks(built):
     assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in looks] == [
         ["PIX Streak White 8 bars"], ["PIX Random Pixels", "PIX Streak White 8 bars"],
         ["PIX Streak White 4 bars"], ["PIX Random Pixels", "PIX Streak White 4 bars"]]
+
+
+def test_combo_6_low_wash(built):
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    c = pads[(1, 6)]
+    assert c.get("Name") == "Combo 6 Low Wash"
+    starts = [funcs[l.split(":")[1]] for l in script_lines(c) if l.startswith("startfunction")]
+    assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in starts if l.get("Type") == "Collection"] == [
+        ["PIX Wash Primary 20%"], ["PIX Wash Secondary 20%"]]

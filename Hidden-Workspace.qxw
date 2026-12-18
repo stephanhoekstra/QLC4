@@ -187,7 +187,7 @@
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%201.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A612</Command>
    <Command>stopfunction%3A611</Command>
-   <Command>stopfunction%3A610</Command>
+   <Command>stopfunction%3A1149</Command>
    <Command>stopfunction%3A1138</Command>
    <Command>stopfunction%3A1132</Command>
    <Command>stopfunction%3A1125</Command>
@@ -229,8 +229,8 @@
    <Command>%2F%2F%20Stops%20every%20pad%20function%20in%20column%204.%20Kept%20in%20sync%20by%20tools%2Fsync_stop_scripts.py</Command>
    <Command>stopfunction%3A402</Command>
    <Command>stopfunction%3A804</Command>
-   <Command>stopfunction%3A803</Command>
-   <Command>stopfunction%3A802</Command>
+   <Command>stopfunction%3A1147</Command>
+   <Command>stopfunction%3A1145</Command>
    <Command>stopfunction%3A1054</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1038</Command>
@@ -330,10 +330,6 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
-  </Function>
-  <Function ID="610" Type="Scene" Name="Empty C1R6" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="611" Type="Scene" Name="Empty C1R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -942,14 +938,6 @@
   <Function ID="531" Type="Scene" Name="Discospot Hardware strobe White" Path="Discospot">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
-  </Function>
-  <Function ID="802" Type="Scene" Name="Empty C4R5" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="803" Type="Scene" Name="Empty C4R6" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="804" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -2034,6 +2022,37 @@
    <Step Number="1">1032</Step>
    <Step Number="2">1053</Step>
   </Function>
+  <Function ID="1143" Type="Scene" Name="PIX Wash 20% Dimmer" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,51,6,51,12,51,18,51,24,51,30,51,36,51,42,51</FixtureVal>
+   <FixtureVal ID="6">0,51,6,51,12,51,18,51,24,51,30,51,36,51,42,51</FixtureVal>
+  </Function>
+  <Function ID="1144" Type="RGBMatrix" Name="PIX Wash Primary 20% Color" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="1145" Type="Collection" Name="PIX Wash Primary 20%" Path="Elements/PIX">
+   <Step Number="0">1144</Step>
+   <Step Number="1">1143</Step>
+  </Function>
+  <Function ID="1146" Type="RGBMatrix" Name="PIX Wash Secondary 20% Color" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4278255615</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="1147" Type="Collection" Name="PIX Wash Secondary 20%" Path="Elements/PIX">
+   <Step Number="0">1146</Step>
+   <Step Number="1">1143</Step>
+  </Function>
   <Function ID="1034" Type="Scene" Name="PIX Wash Split Fade A full" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">0,255,6,255,12,255,18,255,24,255,30,255,36,255,42,255</FixtureVal>
@@ -3005,6 +3024,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3033,6 +3054,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3061,6 +3084,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3089,6 +3114,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3117,6 +3144,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3145,6 +3174,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3173,6 +3204,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3201,6 +3234,8 @@
    <Command>stopfunction%3A1038</Command>
    <Command>stopfunction%3A1041</Command>
    <Command>stopfunction%3A1054</Command>
+   <Command>stopfunction%3A1145</Command>
+   <Command>stopfunction%3A1147</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
@@ -3226,7 +3261,7 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1093</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1097</Step>
   </Function>
-  <Function ID="1137" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
+  <Function ID="1148" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -3235,10 +3270,10 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1137</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1148</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1148</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1148</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1148</Step>
   </Function>
   <Function ID="1113" Type="Collection" Name="Combo 1 Calm Step 1" Path="Combos/Combo 1 Calm">
    <Step Number="0">1030</Step>
@@ -3260,6 +3295,7 @@
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1132</Command>
    <Command>stopfunction%3A1138</Command>
+   <Command>stopfunction%3A1149</Command>
    <Command>%2F%2F%20Combo%201%20Calm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1113</Command>
@@ -3304,6 +3340,7 @@
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1132</Command>
    <Command>stopfunction%3A1138</Command>
+   <Command>stopfunction%3A1149</Command>
    <Command>%2F%2F%20Combo%202%20Warm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1120</Command>
@@ -3348,6 +3385,7 @@
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1132</Command>
    <Command>stopfunction%3A1138</Command>
+   <Command>stopfunction%3A1149</Command>
    <Command>%2F%2F%20Combo%203%20Pulse%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1126</Command>
@@ -3392,6 +3430,7 @@
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1138</Command>
+   <Command>stopfunction%3A1149</Command>
    <Command>%2F%2F%20Combo%204%20Discospot%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1133</Command>
@@ -3438,6 +3477,7 @@
    <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1125</Command>
    <Command>stopfunction%3A1132</Command>
+   <Command>stopfunction%3A1149</Command>
    <Command>%2F%2F%20Combo%205%20Streaks%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1139</Command>
@@ -3462,6 +3502,35 @@
    <Command>stopfunction%3A1142</Command>
    <Command>jump%3Aloop</Command>
   </Function>
+  <Function ID="1150" Type="Collection" Name="Combo 6 Low Wash Step 1" Path="Combos/Combo 6 Low Wash">
+   <Step Number="0">1145</Step>
+  </Function>
+  <Function ID="1151" Type="Collection" Name="Combo 6 Low Wash Step 2" Path="Combos/Combo 6 Low Wash">
+   <Step Number="0">1147</Step>
+  </Function>
+  <Function ID="1149" Type="Script" Name="Combo 6 Low Wash" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1112</Command>
+   <Command>stopfunction%3A1119</Command>
+   <Command>stopfunction%3A1125</Command>
+   <Command>stopfunction%3A1132</Command>
+   <Command>stopfunction%3A1138</Command>
+   <Command>%2F%2F%20Combo%206%20Low%20Wash%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
+   <Command>label%3Aloop</Command>
+   <Command>startfunction%3A1150</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1150</Command>
+   <Command>startfunction%3A1151</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1151</Command>
+   <Command>jump%3Aloop</Command>
+  </Function>
   <Function ID="1117" Type="Chaser" Name="Combos Random 5 min" Path="Combos">
    <Speed FadeIn="0" FadeOut="0" Duration="300000"/>
    <Direction>Forward</Direction>
@@ -3472,6 +3541,7 @@
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1125</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1132</Step>
    <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1138</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1149</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -3877,7 +3947,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="183" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C1R6" ID="102" Icon="">
+    <Button Caption="Combo 6 Low Wash" ID="102" Icon="">
      <WindowState Visible="True" X="5" Y="160" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3886,10 +3956,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="610"/>
+     <Function ID="1149"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="168" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="168" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Primary Blue" ID="103" Icon="">
      <WindowState Visible="True" X="70" Y="160" Width="60" Height="60"/>
@@ -3919,7 +3989,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="170" LowerValue="90" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="C4R6" ID="105" Icon="">
+    <Button Caption="PIX Wash Secondary 20%" ID="105" Icon="">
      <WindowState Visible="True" X="200" Y="160" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -3928,10 +3998,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="803"/>
+     <Function ID="1147"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="171" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="171" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C5R6" ID="106" Icon="">
      <WindowState Visible="True" X="265" Y="160" Width="60" Height="60"/>
@@ -4031,7 +4101,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="162" LowerValue="74" UpperValue="74" MonitorValue="74" LowerParams="6" UpperParams="6" MonitorParams="6"/>
     </Button>
-    <Button Caption="C4R5" ID="113" Icon="">
+    <Button Caption="PIX Wash Primary 20%" ID="113" Icon="">
      <WindowState Visible="True" X="200" Y="225" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4040,10 +4110,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="802"/>
+     <Function ID="1145"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="163" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="163" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C5R5" ID="114" Icon="">
      <WindowState Visible="True" X="265" Y="225" Width="60" Height="60"/>
@@ -7930,8 +8000,270 @@
       <Input Universe="1" Channel="31"/>
      </Control>
     </Matrix>
-    <Matrix Caption="PIX Run Primary Color" ID="256">
+    <Matrix Caption="PIX Wash Primary 20% Color" ID="286">
      <WindowState Visible="True" X="930" Y="370" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1144" InstantApply="true"/>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="14" UpperValue="10" MonitorValue="10" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="22" UpperValue="18" MonitorValue="18" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="28" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="46" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="78" UpperValue="74" MonitorValue="74" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="94" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="102" UpperValue="98" MonitorValue="98" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="16"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="17"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="18"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="19"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="20"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="21"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="22"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="23"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Wash Secondary 20% Color" ID="287">
+     <WindowState Visible="True" X="1160" Y="370" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1146" InstantApply="true"/>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="130" LowerValue="14" UpperValue="10" MonitorValue="10" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="138" LowerValue="22" UpperValue="18" MonitorValue="18" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="146" LowerValue="28" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="154" LowerValue="46" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="162" LowerValue="78" UpperValue="74" MonitorValue="74" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="170" LowerValue="94" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="178" LowerValue="102" UpperValue="98" MonitorValue="98" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="186" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="8"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="9"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="10"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="11"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="12"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="13"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="14"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="15"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="24"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="25"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="26"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="27"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="28"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="29"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="30"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="31"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Run Primary Color" ID="256">
+     <WindowState Visible="True" X="10" Y="540" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -8062,7 +8394,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Flash Primary Build-up Color" ID="257">
-     <WindowState Visible="True" X="1160" Y="370" Width="220" Height="160"/>
+     <WindowState Visible="True" X="240" Y="540" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -8193,7 +8525,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Flash Secondary Build-up Color" ID="258">
-     <WindowState Visible="True" X="10" Y="540" Width="220" Height="160"/>
+     <WindowState Visible="True" X="470" Y="540" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -8324,7 +8656,7 @@
      </Control>
     </Matrix>
     <Matrix Caption="PIX Random Pixels Matrix" ID="259">
-     <WindowState Visible="True" X="240" Y="540" Width="220" Height="160"/>
+     <WindowState Visible="True" X="700" Y="540" Width="220" Height="160"/>
      <Appearance>
       <FrameStyle>Sunken</FrameStyle>
       <ForegroundColor>Default</ForegroundColor>
@@ -8574,7 +8906,7 @@
       <Input Universe="1" Channel="31"/>
      </Control>
     </Matrix>
-   </Frame><Frame Caption="Combo steps" ID="260">
+   </Frame><Frame Caption="Combo steps" ID="288">
     <Appearance>
      <FrameStyle>Sunken</FrameStyle>
      <ForegroundColor>Default</ForegroundColor>
@@ -8582,14 +8914,14 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="365"/>
+    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="430"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
     <ShowEnableButton>False</ShowEnableButton>
     <Collapsed>False</Collapsed>
     <Disabled>False</Disabled>
-    <Button Caption="Combo 1 Calm" ID="261" Icon="">
+    <Button Caption="Combo 1 Calm" ID="289" Icon="">
      <WindowState Visible="True" X="10" Y="30" Width="150" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8602,7 +8934,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="1. 16 bars: Wash Split" ID="262" Icon="">
+    <Button Caption="1. 16 bars: Wash Split" ID="290" Icon="">
      <WindowState Visible="True" X="170" Y="30" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8615,7 +8947,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="2. 16 bars: Wash Split Fade" ID="263" Icon="">
+    <Button Caption="2. 16 bars: Wash Split Fade" ID="291" Icon="">
      <WindowState Visible="True" X="370" Y="30" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8628,7 +8960,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="3. 16 bars: Wash Split" ID="264" Icon="">
+    <Button Caption="3. 16 bars: Wash Split" ID="292" Icon="">
      <WindowState Visible="True" X="570" Y="30" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8641,7 +8973,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="4. 16 bars: Wash Split Fade" ID="265" Icon="">
+    <Button Caption="4. 16 bars: Wash Split Fade" ID="293" Icon="">
      <WindowState Visible="True" X="770" Y="30" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8654,7 +8986,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="Combo 2 Warm" ID="266" Icon="">
+    <Button Caption="Combo 2 Warm" ID="294" Icon="">
      <WindowState Visible="True" X="10" Y="95" Width="150" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8667,7 +8999,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="1. 16 bars: Wash Split Fade" ID="267" Icon="">
+    <Button Caption="1. 16 bars: Wash Split Fade" ID="295" Icon="">
      <WindowState Visible="True" X="170" Y="95" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8680,7 +9012,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="2. 16 bars: Wash Split Heartbeat" ID="268" Icon="">
+    <Button Caption="2. 16 bars: Wash Split Heartbeat" ID="296" Icon="">
      <WindowState Visible="True" X="370" Y="95" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8693,7 +9025,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="3. 16 bars: Run Primary" ID="269" Icon="">
+    <Button Caption="3. 16 bars: Run Primary" ID="297" Icon="">
      <WindowState Visible="True" X="570" Y="95" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8706,7 +9038,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="4. 16 bars: Discospot White Scene" ID="270" Icon="">
+    <Button Caption="4. 16 bars: Discospot White Scene" ID="298" Icon="">
      <WindowState Visible="True" X="770" Y="95" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8719,7 +9051,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="Combo 3 Pulse" ID="271" Icon="">
+    <Button Caption="Combo 3 Pulse" ID="299" Icon="">
      <WindowState Visible="True" X="10" Y="160" Width="150" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8732,7 +9064,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="1. 16 bars: Wash Split Heartbeat" ID="272" Icon="">
+    <Button Caption="1. 16 bars: Wash Split Heartbeat" ID="300" Icon="">
      <WindowState Visible="True" X="170" Y="160" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8745,7 +9077,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="2. 16 bars: Random Pixels" ID="273" Icon="">
+    <Button Caption="2. 16 bars: Random Pixels" ID="301" Icon="">
      <WindowState Visible="True" X="370" Y="160" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8758,7 +9090,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="3. 16 bars: Wash Split Heartbeat" ID="274" Icon="">
+    <Button Caption="3. 16 bars: Wash Split Heartbeat" ID="302" Icon="">
      <WindowState Visible="True" X="570" Y="160" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8771,7 +9103,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="4. 16 bars: Random Pixels" ID="275" Icon="">
+    <Button Caption="4. 16 bars: Random Pixels" ID="303" Icon="">
      <WindowState Visible="True" X="770" Y="160" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8784,7 +9116,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="Combo 4 Discospot" ID="276" Icon="">
+    <Button Caption="Combo 4 Discospot" ID="304" Icon="">
      <WindowState Visible="True" X="10" Y="225" Width="150" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8797,7 +9129,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="1. 16 bars: Discospot Random Color" ID="277" Icon="">
+    <Button Caption="1. 16 bars: Discospot Random Color" ID="305" Icon="">
      <WindowState Visible="True" X="170" Y="225" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8810,7 +9142,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="2. 16 bars: Discospot White Strobe Scene" ID="278" Icon="">
+    <Button Caption="2. 16 bars: Discospot White Strobe Scene" ID="306" Icon="">
      <WindowState Visible="True" X="370" Y="225" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8823,7 +9155,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="3. 16 bars: Discospot Random Color" ID="279" Icon="">
+    <Button Caption="3. 16 bars: Discospot Random Color" ID="307" Icon="">
      <WindowState Visible="True" X="570" Y="225" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8836,7 +9168,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="4. 16 bars: Discospot Random Color" ID="280" Icon="">
+    <Button Caption="4. 16 bars: Discospot Random Color" ID="308" Icon="">
      <WindowState Visible="True" X="770" Y="225" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8849,7 +9181,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="Combo 5 Streaks" ID="281" Icon="">
+    <Button Caption="Combo 5 Streaks" ID="309" Icon="">
      <WindowState Visible="True" X="10" Y="290" Width="150" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8862,7 +9194,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="1. 16 bars: Streak White 8 bars" ID="282" Icon="">
+    <Button Caption="1. 16 bars: Streak White 8 bars" ID="310" Icon="">
      <WindowState Visible="True" X="170" Y="290" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8875,7 +9207,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="2. 16 bars: Random Pixels + Streak White 8 bars" ID="283" Icon="">
+    <Button Caption="2. 16 bars: Random Pixels + Streak White 8 bars" ID="311" Icon="">
      <WindowState Visible="True" X="370" Y="290" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8888,7 +9220,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="3. 16 bars: Streak White 4 bars" ID="284" Icon="">
+    <Button Caption="3. 16 bars: Streak White 4 bars" ID="312" Icon="">
      <WindowState Visible="True" X="570" Y="290" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8901,7 +9233,7 @@
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>
-    <Button Caption="4. 16 bars: Random Pixels + Streak White 4 bars" ID="285" Icon="">
+    <Button Caption="4. 16 bars: Random Pixels + Streak White 4 bars" ID="313" Icon="">
      <WindowState Visible="True" X="770" Y="290" Width="190" Height="55"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -8911,6 +9243,45 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="1142"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="Combo 6 Low Wash" ID="314" Icon="">
+     <WindowState Visible="True" X="10" Y="355" Width="150" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1149"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="1. 16 bars: Wash Primary 20%" ID="315" Icon="">
+     <WindowState Visible="True" X="170" Y="355" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1150"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="2. 16 bars: Wash Secondary 20%" ID="316" Icon="">
+     <WindowState Visible="True" X="370" Y="355" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1151"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>

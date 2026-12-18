@@ -276,6 +276,7 @@ def test_discospot(built, i, name, chan, strobe):
     assert stopped & spots == spots - {f.get("Name")}                       # one spot pad at a time
     stopped -= spots
     assert stopped == {"PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
+                       "PIX Wash Primary 20%", "PIX Wash Secondary 20%",
                        "PIX Random Pixels", "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"}
 
 
@@ -283,7 +284,7 @@ def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if col not in (1, 8) and (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
+            if col not in (1, 8) and (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
@@ -299,3 +300,16 @@ def test_palette_widgets_visible(built):
         assert y + int(ws.get("Height")) <= h, m.get("Caption")
         assert (x, y) not in spots, m.get("Caption")
         spots.add((x, y))
+
+
+@pytest.mark.parametrize("row,which,slot", [(5, "Primary", 0), (6, "Secondary", 1)])
+def test_pix_wash_20(built, row, which, slot):
+    """C4R5/R6: both bars at 20% in the primary / secondary palette color."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(4, row)]
+    assert f.get("Name") == f"PIX Wash {which} 20%" and f.get("Type") == "Collection"
+    mx, dim = [funcs[s.text] for s in f.findall(NS + "Step")]
+    assert mx.get("Type") == "RGBMatrix" and dim.get("Type") == "Scene"
+    for fv in dim.findall(NS + "FixtureVal"):
+        assert set(fv.text.split(",")[1::2]) == {"51"}
