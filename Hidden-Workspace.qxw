@@ -2762,8 +2762,8 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">2,11,10,11</FixtureVal>
   </Function>
-  <Function ID="928" Type="Chaser" Name="Palette Mono Random 1 bar" Path="Palette">
-   <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
+  <Function ID="1101" Type="Chaser" Name="Palette Mono Random 6 min" Path="Palette">
+   <Speed FadeIn="0" FadeOut="0" Duration="360000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -3248,8 +3248,8 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="8">20,14,24,14</FixtureVal>
   </Function>
-  <Function ID="1025" Type="Chaser" Name="Palette Complementary Random 1 bar" Path="Palette">
-   <Speed FadeIn="0" FadeOut="0" Duration="2000"/>
+  <Function ID="1102" Type="Chaser" Name="Palette Complementary Random 6 min" Path="Palette">
+   <Speed FadeIn="0" FadeOut="0" Duration="360000"/>
    <Direction>Forward</Direction>
    <RunOrder>Loop</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
@@ -3357,7 +3357,7 @@
    <Command>stopfunction%3A1027</Command>
   </Function>
   <Function ID="1026" Type="Collection" Name="Palette Mono (button)" Path="Palette">
-   <Step Number="0">928</Step>
+   <Step Number="0">1101</Step>
    <Step Number="1">1028</Step>
   </Function>
   <Function ID="1029" Type="Script" Name="Palette stop mono" Path="Palette">
@@ -3367,7 +3367,7 @@
    <Command>stopfunction%3A1026</Command>
   </Function>
   <Function ID="1027" Type="Collection" Name="Palette Complementary (button)" Path="Palette">
-   <Step Number="0">1025</Step>
+   <Step Number="0">1102</Step>
    <Step Number="1">1029</Step>
   </Function>
   <Function ID="797" Type="Script" Name="Stop palette chasers" Path="Palette">
@@ -3376,8 +3376,8 @@
    <RunOrder>SingleShot</RunOrder>
    <Command>stopfunction%3A1026</Command>
    <Command>stopfunction%3A1027</Command>
-   <Command>stopfunction%3A928</Command>
-   <Command>stopfunction%3A1025</Command>
+   <Command>stopfunction%3A1101</Command>
+   <Command>stopfunction%3A1102</Command>
   </Function>
   <Function ID="1031" Type="RGBMatrix" Name="PIX Wash Split A" Path="Elements/PIX/Parts">
    <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
@@ -5703,8 +5703,6 @@
      <Function FadeIn="0" FadeOut="0" Duration="4">523</Function>
      <Function FadeIn="0" FadeOut="0" Duration="4">525</Function>
      <Function FadeIn="0" FadeOut="0" Duration="5">529</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">928</Function>
-     <Function FadeIn="0" FadeOut="0" Duration="8">1025</Function>
      <Function FadeIn="9" FadeOut="0" Duration="9">1037</Function>
      <Function FadeIn="4" FadeOut="0" Duration="4">1040</Function>
      <Function FadeIn="5" FadeOut="0" Duration="5">1045</Function>

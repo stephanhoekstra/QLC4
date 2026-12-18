@@ -83,8 +83,8 @@ def test_palette_pads_stop_palette_chasers(built):
     funcs = _funcs(root)
     named = {f.get("Name"): f for f in funcs.values()}
     stop = named["Stop palette chasers"]
-    assert set(script_lines(stop)) >= {f"stopfunction:{named['Palette Mono Random 1 bar'].get('ID')}",
-                                       f"stopfunction:{named['Palette Complementary Random 1 bar'].get('ID')}"}
+    assert set(script_lines(stop)) >= {f"stopfunction:{named['Palette Mono Random 6 min'].get('ID')}",
+                                       f"stopfunction:{named['Palette Complementary Random 6 min'].get('ID')}"}
     for p in PALETTES:
         ch = str(pad_channel(p["col"], p["row"]))
         b = [b for b in root.find(NS + "VirtualConsole").iter(NS + "Button")

@@ -3,7 +3,7 @@ from qlcws import NS, load, script_lines, pad_channel
 from test_shapes_runs import _by_name
 
 PAN, SEND = "229", "230"   # bottom row buttons 2 and 3, labelled Pan and Send on the APC mini mk2
-MONO, COMP = "Palette Mono Random 1 bar", "Palette Complementary Random 1 bar"
+MONO, COMP = "Palette Mono Random 6 min", "Palette Complementary Random 6 min"
 COMPLEMENT = {0: 4, 1: 5, 2: 6, 3: 7, 4: 0, 5: 1, 6: 2, 7: 3}   # red-cyan, orange-blue, yellow-purple, green-magenta
 
 
@@ -112,7 +112,8 @@ def test_buttons_exclusive_and_blink(built, button, chaser, other):
     inp = btn[button].find(NS + "Input")
     assert (inp.get("LowerValue"), inp.get("UpperValue"), inp.get("MonitorValue")) == ("0", "5", "5")
     dial = {f.text.strip(): f.get("Duration") for d in root.iter(NS + "SpeedDial") for f in d.findall(NS + "Function")}
-    assert dial[named[chaser].get("ID")] == "8"
+    assert named[chaser].get("ID") not in dial                         # fixed time, not the tap tempo
+    assert named[chaser].find(NS + "Speed").get("Duration") == str(6 * 60 * 1000)   # Stephan 2026-12-18
 
 
 def test_bpm_functions_start_at_120_bpm(built):

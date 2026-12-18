@@ -1,14 +1,14 @@
-"""Pan and Send (bottom row buttons 2 and 3): automatic palette changes every bar of the tapped tempo
-(Stephan 2026-12-17).
-  Pan:  a random new color every bar, primary and secondary the same (monochromatic).
-  Send: a random new complementary pair every bar.
+"""Pan and Send (bottom row buttons 2 and 3): automatic palette changes (Stephan 2026-12-17), every 6 minutes
+(2026-12-18, was every bar).
+  Pan:  a random new color, primary and secondary the same (monochromatic).
+  Send: a random new complementary pair.
   Pressing one turns the other off; both off = the palette stays where it is. A palette pad pressed by hand
   stops both.
 
 QLC+ functions can't press palette presets, so each chaser drives a loopback universe whose input is mapped to
 extra presets in every palette widget (mono set: ch 0-15, complementary set: ch 16-31). A loopback input only
 fires on a change, so every step writes a value its channel has never had in the sequence (also safe after a
-stop and restart). The random order is fixed (96 bars, loops).
+stop and restart). The random order is fixed (96 steps, loops).
 Usage: python build/70_palette_chaser.py [Hidden-Workspace.qxw]
 """
 import sys, os, random
@@ -20,11 +20,12 @@ from lxml import etree
 
 DRIVER = 8              # fixture ID
 PAN, SEND = 229, 230    # bottom row buttons 2 and 3
-ONE_BAR = 8             # speed dial multiplier index: 4 beats
+STEP_MS = 6 * 60 * 1000  # Stephan 2026-12-18: a new palette every 6 minutes (fixed time, not the tap tempo)
 BARS = 96
 COMPLEMENT = lambda k: (k + 4) % 8    # red-cyan, orange-blue, yellow-purple, green-magenta
 
-OLD = ["Palette Primary Step up 1 bar", "Palette Primary Random 1 bar", "Palette Secondary Random 1 bar"]
+OLD = ["Palette Primary Step up 1 bar", "Palette Primary Random 1 bar", "Palette Secondary Random 1 bar",
+       "Palette Mono Random 1 bar", "Palette Complementary Random 1 bar"]
 OLD += [f"Palette driver {w} {k} {s}" for w in ("primary", "secondary") for k in range(1, 9) for s in ("on", "off")]
 OLD += [f"Palette driver primary {k} lap {l}" for k in range(1, 9) for l in (1, 2)]
 
@@ -57,8 +58,7 @@ def main(path):
                 vals[ch] = count[ch]
             steps.append(show.add_scene(f"Palette driver {label.lower()} bar {bar + 1}", {DRIVER: vals},
                                         "Palette/Driver"))
-        chasers[label] = show.add_chaser(f"Palette {label} Random 1 bar", steps, path="Palette")
-        show.follow_bpm(chasers[label], ONE_BAR)
+        chasers[label] = show.add_chaser(f"Palette {label} Random 6 min", steps, duration_ms=STEP_MS, path="Palette")
 
     # Pan and Send are mutually exclusive: each button plays a collection of its chaser + a script that stops the other
     colls = {}
