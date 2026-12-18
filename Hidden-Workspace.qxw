@@ -191,7 +191,7 @@
    <Command>stopfunction%3A609</Command>
    <Command>stopfunction%3A608</Command>
    <Command>stopfunction%3A607</Command>
-   <Command>stopfunction%3A606</Command>
+   <Command>stopfunction%3A1119</Command>
    <Command>stopfunction%3A1112</Command>
   </Function>
   <Function ID="392" Type="Script" Name="Stop column 2" Path="APC grid">
@@ -330,10 +330,6 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
    <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="3">0:0,0,4,0,5,0</Step>
-  </Function>
-  <Function ID="606" Type="Scene" Name="Empty C1R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
   <Function ID="607" Type="Scene" Name="Empty C1R3" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
@@ -3263,6 +3259,7 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1119</Command>
    <Command>%2F%2F%20Combo%201%20Calm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
    <Command>label%3Aloop</Command>
    <Command>startfunction%3A1113</Command>
@@ -3287,12 +3284,54 @@
    <Command>stopfunction%3A1116</Command>
    <Command>jump%3Aloop</Command>
   </Function>
+  <Function ID="1120" Type="Collection" Name="Combo 2 Warm Step 1" Path="Combos/Combo 2 Warm">
+   <Step Number="0">1038</Step>
+  </Function>
+  <Function ID="1121" Type="Collection" Name="Combo 2 Warm Step 2" Path="Combos/Combo 2 Warm">
+   <Step Number="0">1041</Step>
+  </Function>
+  <Function ID="1122" Type="Collection" Name="Combo 2 Warm Step 3" Path="Combos/Combo 2 Warm">
+   <Step Number="0">1046</Step>
+  </Function>
+  <Function ID="1123" Type="Collection" Name="Combo 2 Warm Step 4" Path="Combos/Combo 2 Warm">
+   <Step Number="0">1085</Step>
+  </Function>
+  <Function ID="1119" Type="Script" Name="Combo 2 Warm" Path="Combos">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <Direction>Forward</Direction>
+   <RunOrder>SingleShot</RunOrder>
+   <Command>stopfunction%3A1112</Command>
+   <Command>%2F%2F%20Combo%202%20Warm%3A%20each%20step%20a%20Collection%20of%20elements%20for%20N%20bars%20of%20the%20tapped%20tempo%3B%20repeats</Command>
+   <Command>label%3Aloop</Command>
+   <Command>startfunction%3A1120</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1120</Command>
+   <Command>startfunction%3A1121</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1121</Command>
+   <Command>startfunction%3A1122</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1122</Command>
+   <Command>startfunction%3A1123</Command>
+   <Command>startfunction%3A538</Command>
+   <Command>waitfunctionstart%3A538</Command>
+   <Command>waitfunctionstop%3A538</Command>
+   <Command>stopfunction%3A1123</Command>
+   <Command>jump%3Aloop</Command>
+  </Function>
   <Function ID="1117" Type="Chaser" Name="Combos Random 5 min" Path="Combos">
    <Speed FadeIn="0" FadeOut="0" Duration="300000"/>
    <Direction>Forward</Direction>
    <RunOrder>Random</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
    <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1112</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1119</Step>
   </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
@@ -4146,7 +4185,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="151" LowerValue="42" UpperValue="42" MonitorValue="42" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C1R2" ID="134" Icon="">
+    <Button Caption="Combo 2 Warm" ID="134" Icon="">
      <WindowState Visible="True" X="5" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4155,10 +4194,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="606"/>
+     <Function ID="1119"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="136" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="136" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="Primary Orange" ID="135" Icon="">
      <WindowState Visible="True" X="70" Y="420" Width="60" Height="60"/>
@@ -8402,7 +8441,7 @@
      <BackgroundImage>None</BackgroundImage>
      <Font>Default</Font>
     </Appearance>
-    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="105"/>
+    <WindowState Visible="True" X="10" Y="1100" Width="1400" Height="170"/>
     <AllowChildren>True</AllowChildren>
     <AllowResize>True</AllowResize>
     <ShowHeader>True</ShowHeader>
@@ -8471,6 +8510,71 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="1116"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="Combo 2 Warm" ID="266" Icon="">
+     <WindowState Visible="True" X="10" Y="95" Width="150" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1119"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="1. 16 bars: Wash Split Fade" ID="267" Icon="">
+     <WindowState Visible="True" X="170" Y="95" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1120"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="2. 16 bars: Wash Split Heartbeat" ID="268" Icon="">
+     <WindowState Visible="True" X="370" Y="95" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1121"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="3. 16 bars: Run Primary" ID="269" Icon="">
+     <WindowState Visible="True" X="570" Y="95" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1122"/>
+     <Action>Toggle</Action>
+     <Intensity Adjust="False">100</Intensity>
+    </Button>
+    <Button Caption="4. 16 bars: Discospot White Scene" ID="270" Icon="">
+     <WindowState Visible="True" X="770" Y="95" Width="190" Height="55"/>
+     <Appearance>
+      <FrameStyle>None</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1123"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
     </Button>

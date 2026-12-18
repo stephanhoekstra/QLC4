@@ -62,3 +62,29 @@ def test_no_streak_with_wash(built):
         if f.get("Path", "").startswith("Combos/Combo ") and f.get("Type") == "Collection":
             names = [funcs[s.text].get("Name") for s in f.findall(NS + "Step")]
             assert not (any("Streak" in n for n in names) and any("Wash" in n for n in names)), f.get("Name")
+
+
+def test_combo_2_warm(built):
+    """C1R2: Split Fade, Split Heartbeat, Run Primary, solo Discospot white; 16 bars each, repeats."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    c = pads[(1, 2)]
+    assert c.get("Name") == "Combo 2 Warm" and c.get("Type") == "Script"
+    lines = script_lines(c)
+    starts = [funcs[l.split(":")[1]] for l in lines if l.startswith("startfunction")]
+    looks = [f for f in starts if f.get("Type") == "Collection"]
+    assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in looks] == [
+        ["PIX Wash Split Fade"], ["PIX Wash Split Heartbeat"], ["PIX Run Primary"],
+        ["Discospot White Scene"]]
+    assert {f.get("Name") for f in starts if f.get("Type") == "Chaser"} == {"Combo timer 16 bars"}
+    assert lines[-1] == "jump:loop"
+
+
+def test_no_discospot_with_wash(built):
+    """Stephan 2026-12-18: never combine a Discospot with a wash in a combo step."""
+    root = load(built).getroot()
+    funcs = _funcs(root)
+    for f in funcs.values():
+        if f.get("Path", "").startswith("Combos/Combo ") and f.get("Type") == "Collection":
+            names = [funcs[s.text].get("Name") for s in f.findall(NS + "Step")]
+            assert not (any("Discospot" in n for n in names) and any("Wash" in n for n in names)), f.get("Name")
