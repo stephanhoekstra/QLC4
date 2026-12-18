@@ -246,8 +246,8 @@
    <Command>stopfunction%3A810</Command>
    <Command>stopfunction%3A809</Command>
    <Command>stopfunction%3A808</Command>
-   <Command>stopfunction%3A807</Command>
-   <Command>stopfunction%3A806</Command>
+   <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1046</Command>
   </Function>
   <Function ID="396" Type="Script" Name="Stop column 6" Path="APC grid">
@@ -2350,14 +2350,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="806" Type="Scene" Name="Empty C5R2" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="807" Type="Scene" Name="Empty C5R3" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="808" Type="Scene" Name="Empty C5R4" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -3605,6 +3597,60 @@
    <Step Number="0">1043</Step>
    <Step Number="1">1045</Step>
   </Function>
+  <Function ID="1047" Type="Scene" Name="PIX Run Primary Reverse Sequence (scene)" Path="Elements/PIX/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
+   <FixtureVal ID="6">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
+  </Function>
+  <Function ID="1048" Type="Sequence" Name="PIX Run Primary Reverse Sequence" Path="Elements/PIX/Parts" BoundScene="1047">
+   <Speed FadeIn="250" FadeOut="0" Duration="250"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,110,6,35,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,35,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,110</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,255,36,110,42,35</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,255,30,110,36,35,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,255,24,110,30,35,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,255,18,110,24,35,30,0,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,0,6,255,12,110,18,35,24,0,30,0,36,0,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0:6:0,255,6,110,12,35,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,255:6:0,110,6,35,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,0,36,255,42,110:6:0,35,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,255,36,110,42,35:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,255,30,110,36,35,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,255,24,110,30,35,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,255,18,110,24,35,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,255,12,110,18,35,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,110,12,35,18,0,24,0,30,0,36,0,42,0:6:0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</Step>
+  </Function>
+  <Function ID="1049" Type="Collection" Name="PIX Run Primary Reverse" Path="Elements/PIX">
+   <Step Number="0">1043</Step>
+   <Step Number="1">1048</Step>
+  </Function>
+  <Function ID="1050" Type="Scene" Name="PIX Run Primary Per Bar Sequence (scene)" Path="Elements/PIX/Parts" Hidden="True">
+   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
+   <FixtureVal ID="3">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
+   <FixtureVal ID="6">0,0,6,0,12,0,18,0,24,0,30,0,36,0,42,0</FixtureVal>
+  </Function>
+  <Function ID="1051" Type="Sequence" Name="PIX Run Primary Per Bar Sequence" Path="Elements/PIX/Parts" BoundScene="1050">
+   <Speed FadeIn="250" FadeOut="0" Duration="250"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,255,6,0,12,0,18,0,24,0,30,0,36,35,42,110:6:0,255,6,0,12,0,18,0,24,0,30,0,36,35,42,110</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,110,6,255,12,0,18,0,24,0,30,0,36,0,42,35:6:0,110,6,255,12,0,18,0,24,0,30,0,36,0,42,35</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,35,6,110,12,255,18,0,24,0,30,0,36,0,42,0:6:0,35,6,110,12,255,18,0,24,0,30,0,36,0,42,0</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,35,12,110,18,255,24,0,30,0,36,0,42,0:6:0,0,6,35,12,110,18,255,24,0,30,0,36,0,42,0</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,35,18,110,24,255,30,0,36,0,42,0:6:0,0,6,0,12,35,18,110,24,255,30,0,36,0,42,0</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,35,24,110,30,255,36,0,42,0:6:0,0,6,0,12,0,18,35,24,110,30,255,36,0,42,0</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,35,30,110,36,255,42,0:6:0,0,6,0,12,0,18,0,24,35,30,110,36,255,42,0</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0" Values="16">3:0,0,6,0,12,0,18,0,24,0,30,35,36,110,42,255:6:0,0,6,0,12,0,18,0,24,0,30,35,36,110,42,255</Step>
+  </Function>
+  <Function ID="1052" Type="Collection" Name="PIX Run Primary Per Bar" Path="Elements/PIX">
+   <Step Number="0">1043</Step>
+   <Step Number="1">1051</Step>
+  </Function>
   <Monitor DisplayMode="1" ShowLabels="1">
    <Font>Arial,12,-1,5,400,0,0,0,0,0,0,0,0,0,0,1</Font>
    <ChannelStyle>0</ChannelStyle>
@@ -4401,7 +4447,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="147" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C5R3" ID="130" Icon="">
+    <Button Caption="PIX Run Primary Per Bar" ID="130" Icon="">
      <WindowState Visible="True" X="265" Y="355" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4410,10 +4456,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="807"/>
+     <Function ID="1052"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="148" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="148" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C6R3" ID="131" Icon="">
      <WindowState Visible="True" X="330" Y="355" Width="60" Height="60"/>
@@ -4513,7 +4559,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="139" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C5R2" ID="138" Icon="">
+    <Button Caption="PIX Run Primary Reverse" ID="138" Icon="">
      <WindowState Visible="True" X="265" Y="420" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4522,10 +4568,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="806"/>
+     <Function ID="1049"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="140" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="140" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C6R2" ID="139" Icon="">
      <WindowState Visible="True" X="330" Y="420" Width="60" Height="60"/>
@@ -4863,6 +4909,8 @@
      <Function FadeIn="9" FadeOut="0" Duration="9">1037</Function>
      <Function FadeIn="4" FadeOut="0" Duration="4">1040</Function>
      <Function FadeIn="5" FadeOut="0" Duration="5">1045</Function>
+     <Function FadeIn="5" FadeOut="0" Duration="5">1048</Function>
+     <Function FadeIn="5" FadeOut="0" Duration="5">1051</Function>
      </SpeedDial>
     </Frame>
   <Frame Caption="Palette engine" ID="158">

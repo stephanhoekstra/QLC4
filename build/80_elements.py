@@ -9,6 +9,8 @@ Built one at a time while jamming.
     and rests in bar 2 while bar B does the same (tap tempo).
   C5R1 PIX Run Primary: one pixel in the primary color (C2) with a 3-pixel tail runs left to right
     across both bars (A then B), one pass every 2 bars (tap tempo), wrapping around.
+  C5R2 PIX Run Primary Reverse: the same, right to left.
+  C5R3 PIX Run Primary Per Bar: one pixel per bar, each running left to right within its own bar (1 bar per pass).
 Usage: python build/80_elements.py [Hidden-Workspace.qxw]
 """
 import sys, os
@@ -100,12 +102,18 @@ def main(path):
     both = show.add_group("PIX bars", [(fx, h) for fx in PIX for h in range(8)])
     color = show.add_rgbmatrix(rn + " Color", both, None, [DEFAULT["color1"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
     show.add_palette_matrix_widget(color, follow=[(1, 1)])
-    steps = [pix_dimmers({(pos - k) % 16: lv for k, lv in enumerate(TAIL)}) for pos in range(16)]
-    seq = show.add_sequence(rn + " Sequence", pix_dimmers({}), steps, path="Elements/PIX/Parts")
-    show.follow_bpm(seq, HALF_BEAT, HALF_BEAT)     # fade each step over its length: smooth motion
-    rid = show.add_collection(rn, [color, seq], path="Elements/PIX")
-    show.assign_pad(5, 1, rid, WHITE_PAD)
-    name_pad(show, 5, 1, rn)
+    forward = [{(pos - k) % 16: lv for k, lv in enumerate(TAIL)} for pos in range(16)]
+    reverse = [{(pos + k) % 16: lv for k, lv in enumerate(TAIL)} for pos in reversed(range(16))]
+    per_bar = [{b * 8 + (pos - k) % 8: lv for b in range(2) for k, lv in enumerate(TAIL)} for pos in range(8)]
+    for col, row, ename, levels in ((5, 1, rn, forward),
+                                    (5, 2, rn + " Reverse", reverse),
+                                    (5, 3, rn + " Per Bar", per_bar)):
+        seq = show.add_sequence(ename + " Sequence", pix_dimmers({}), [pix_dimmers(l) for l in levels],
+                                path="Elements/PIX/Parts")
+        show.follow_bpm(seq, HALF_BEAT, HALF_BEAT)     # fade each step over its length: smooth motion
+        eid = show.add_collection(ename, [color, seq], path="Elements/PIX")
+        show.assign_pad(col, row, eid, WHITE_PAD)
+        name_pad(show, col, row, ename)
     show.save()
 
 

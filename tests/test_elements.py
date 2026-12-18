@@ -120,11 +120,45 @@ def test_pix_run_primary(built):
         assert sum(1 for v in lv if v) == 3
 
 
+def _run_levels(root, col, row):
+    from test_shapes_runs import _step_channels
+    pads, funcs = _pads(root)
+    f = pads[(col, row)]
+    seq = next(funcs[s.text] for s in f.findall(NS + "Step") if funcs[s.text].get("Type") == "Sequence")
+    assert seq.find(NS + "Speed").get("Duration") == "250"
+    out = []
+    for st in seq.findall(NS + "Step"):
+        ch = _step_channels(st)
+        out.append([ch[("3" if p < 8 else "6", (p % 8) * 6)] for p in range(16)])
+    return f, out
+
+
+def test_pix_run_primary_reverse(built):
+    root = load(built).getroot()
+    f, steps = _run_levels(root, 5, 2)
+    assert f.get("Name") == "PIX Run Primary Reverse"
+    heads = [lv.index(255) for lv in steps]
+    assert heads == list(range(15, -1, -1))
+    for pos, lv in zip(heads, steps):
+        assert lv[(pos + 1) % 16] > lv[(pos + 2) % 16] > 0 and sum(1 for v in lv if v) == 3   # tail to the right
+
+
+def test_pix_run_primary_per_bar(built):
+    root = load(built).getroot()
+    f, steps = _run_levels(root, 5, 3)
+    assert f.get("Name") == "PIX Run Primary Per Bar"
+    assert len(steps) == 8
+    for pos, lv in enumerate(steps):
+        for bar in (lv[:8], lv[8:]):
+            assert bar[pos] == 255 and bar[(pos - 1) % 8] > bar[(pos - 2) % 8] > 0
+            assert sum(1 for v in bar if v) == 3
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3), (5, 1)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (5, 1), (5, 2), (5, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
