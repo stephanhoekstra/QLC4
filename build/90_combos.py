@@ -59,6 +59,12 @@ COMBOS = [
         (16, ["PIX Wash Secondary 20%"]),
     ]),
     ("Combo 7 Spot Colors", [(8, [f"Discospot {c} Scene"]) for c in ("Red", "Green", "Blue", "White")]),
+    ("Combo 8 White Out", [
+        (8, ["PIX Flash White 4 bars"]),
+        (8, ["Discospot White Strobe Scene"]),
+        (8, ["PIX Flash White 4 bars", "Discospot White Strobe Scene"]),
+        (8, ["PIX Flash White 8 bars", "Discospot White Strobe Scene"]),
+    ]),
 ]
 
 

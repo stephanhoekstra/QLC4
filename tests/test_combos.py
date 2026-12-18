@@ -157,3 +157,15 @@ def test_combo_7_spot_colors(built):
     assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in starts if l.get("Type") == "Collection"] == [
         ["Discospot Red Scene"], ["Discospot Green Scene"], ["Discospot Blue Scene"], ["Discospot White Scene"]]
     assert {f.get("Name") for f in starts if f.get("Type") == "Chaser"} == {"Combo timer 8 bars"}
+
+
+def test_combo_8_white_out(built):
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    c = pads[(1, 8)]
+    assert c.get("Name") == "Combo 8 White Out"
+    starts = [funcs[l.split(":")[1]] for l in script_lines(c) if l.startswith("startfunction")]
+    assert [[funcs[s.text].get("Name") for s in l.findall(NS + "Step")] for l in starts if l.get("Type") == "Collection"] == [
+        ["PIX Flash White 4 bars"], ["Discospot White Strobe Scene"],
+        ["PIX Flash White 4 bars", "Discospot White Strobe Scene"],
+        ["PIX Flash White 8 bars", "Discospot White Strobe Scene"]]
