@@ -5,6 +5,8 @@ Built one at a time while jamming.
     Collection of two Plain RGB matrices, one per bar.
   C4R2 PIX Wash Split Fade: the same wash; each bar fades up 2 bars, down 2 bars, then stays black 4 bars;
     bar B runs 4 bars behind bar A (tap tempo).
+  C4R3 PIX Wash Split Heartbeat: the same wash; bar A bursts and fades twice in bar 1 (2 beats per pulse)
+    and rests in bar 2 while bar B does the same (tap tempo).
 Usage: python build/80_elements.py [Hidden-Workspace.qxw]
 """
 import sys, os
@@ -14,6 +16,10 @@ from palettes import DEFAULT
 from pix import PIX, pix_dimmers
 
 FADE_NAME = "PIX Wash Split Fade"
+HEARTBEAT_NAME = "PIX Wash Split Heartbeat"
+QUARTER_BEAT = 4  # Speed dial multiplier index: 1/4 beat per step
+# one pulse = 8 quarter-beat steps (2 beats): burst to full in 1/4 beat, then a linear fade to 0 over 7/4 beats
+PULSE = [255 - round(255 * k / 7) for k in range(8)]
 EIGHT_BEATS = 9   # Speed dial multiplier index: 8 beats per step
 WHITE_PAD = 6     # elements that follow the palette have no color of their own
 
@@ -68,6 +74,19 @@ def main(path):
     hid = show.add_collection(hb, [a, b, fade], path="Elements/PIX")
     show.assign_pad(4, 2, hid, WHITE_PAD)
     name_pad(show, 4, 2, hb)
+
+    # Heartbeat: Sequence in quarter-beat steps, every step fading over its full length
+    hb = HEARTBEAT_NAME
+    steps = []
+    for bar in range(2):            # bar 0: A pulses, bar 1: B pulses
+        for _ in range(2):          # two pulses of 2 beats
+            for lv in PULSE:
+                steps.append(pix_dimmers({p: lv for p in range(bar * 8, bar * 8 + 8)}))
+    seq = show.add_sequence(hb + " Sequence", pix_dimmers({}), steps, path="Elements/PIX/Parts")
+    show.follow_bpm(seq, QUARTER_BEAT, QUARTER_BEAT)
+    hid = show.add_collection(hb, [a, b, seq], path="Elements/PIX")
+    show.assign_pad(4, 3, hid, WHITE_PAD)
+    name_pad(show, 4, 3, hb)
     show.save()
 
 

@@ -36,7 +36,7 @@ def test_pix_wash_split(built):
     assert btn.find(NS + "Input").get("UpperParams") == "14"   # active pad blinks
 
 
-def test_pix_wash_split_heartbeat(built):
+def test_pix_wash_split_fade(built):
     """C4R2: same split wash; each bar fades up 2 bars, down 2 bars, black 4 bars; bar B 4 bars behind A."""
     root = load(built).getroot()
     pads, funcs = _pads(root)
@@ -66,11 +66,35 @@ def test_pix_wash_split_heartbeat(built):
     assert btn.get("Caption") == f.get("Name")
 
 
+def test_pix_wash_split_heartbeat(built):
+    """C4R3: bar A bursts and fades twice in bar 1 (2 beats per pulse), bar B the same in bar 2."""
+    from test_shapes_runs import _step_channels
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(4, 3)]
+    assert f.get("Name") == "PIX Wash Split Heartbeat" and f.get("Type") == "Collection"
+    parts = {funcs[s.text].get("Name"): funcs[s.text] for s in f.findall(NS + "Step")}
+    assert {"PIX Wash Split A", "PIX Wash Split B"} <= set(parts)
+    seq = next(p for p in parts.values() if p.get("Type") == "Sequence")
+    sp = seq.find(NS + "Speed")
+    assert sp.get("Duration") == sp.get("FadeIn") == "125"       # quarter beat at 120 BPM
+    steps = [_step_channels(st) for st in seq.findall(NS + "Step")]
+    assert len(steps) == 32                                         # 2 bars of quarter beats
+    a = [st[("3", 0)] for st in steps]
+    b = [st[("6", 0)] for st in steps]
+    pulse = a[:8]
+    assert pulse[0] == 255 and pulse[-1] == 0 and pulse == sorted(pulse, reverse=True)
+    assert a == pulse * 2 + [0] * 16 and b == [0] * 16 + pulse * 2
+    for st in steps:                                                # all heads of a bar move together
+        for fx in ("3", "6"):
+            assert len({st[(fx, h * 6)] for h in range(8)}) == 1
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
