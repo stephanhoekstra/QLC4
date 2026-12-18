@@ -259,7 +259,7 @@
    <Command>stopfunction%3A819</Command>
    <Command>stopfunction%3A818</Command>
    <Command>stopfunction%3A817</Command>
-   <Command>stopfunction%3A816</Command>
+   <Command>stopfunction%3A1073</Command>
    <Command>stopfunction%3A1062</Command>
    <Command>stopfunction%3A1060</Command>
    <Command>stopfunction%3A1058</Command>
@@ -2366,10 +2366,6 @@
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
-  <Function ID="816" Type="Scene" Name="Empty C6R4" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
   <Function ID="817" Type="Scene" Name="Empty C6R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
@@ -3782,6 +3778,234 @@
   <Function ID="1062" Type="Collection" Name="PIX Flash White 4 bars" Path="Elements/PIX">
    <Step Number="0">1061</Step>
   </Function>
+  <Function ID="1071" Type="RGBMatrix" Name="PIX Flash Primary Build-up Color" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="4294967294"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Plain"/>
+   <Color Index="0">4294901760</Color>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+  </Function>
+  <Function ID="1072" Type="Chaser" Name="PIX Flash Primary Build-up Chaser" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="500"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <SpeedModes FadeIn="Common" FadeOut="PerStep" Duration="Common"/>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="4" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="5" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="6" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="7" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="8" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="9" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="10" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="11" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="12" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="13" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="14" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="15" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="16" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="17" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="18" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="19" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="20" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="21" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="22" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="23" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="24" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="25" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="26" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="27" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="28" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="29" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="30" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="31" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="32" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="33" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="34" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="35" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="36" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="37" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="38" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="39" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="40" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="41" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="42" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="43" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="44" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="45" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="46" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="47" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="48" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="49" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="50" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="51" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="52" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="53" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="54" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="55" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="56" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="57" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="58" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="59" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="60" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="61" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="62" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="63" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="64" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="65" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="66" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="67" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="68" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="69" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="70" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="71" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="72" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="73" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="74" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="75" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="76" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="77" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="78" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="79" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="80" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="81" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="82" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="83" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="84" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="85" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="86" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="87" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="88" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="89" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="90" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="91" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="92" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="93" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="94" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="95" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="96" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="97" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="98" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="99" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="100" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="101" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="102" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="103" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="104" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="105" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="106" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="107" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="108" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="109" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="110" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="111" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="112" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="113" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="114" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="115" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="116" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="117" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="118" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="119" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="120" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="121" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="122" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="123" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="124" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="125" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="126" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="127" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="128" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="129" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="130" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="131" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="132" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="133" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="134" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="135" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="136" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="137" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="138" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="139" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="140" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="141" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="142" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="143" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="144" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="145" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="146" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="147" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="148" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="149" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="150" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="151" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="152" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="153" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="154" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="155" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="156" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="157" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="158" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="159" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="160" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="161" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="162" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="163" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="164" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="165" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="166" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="167" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="168" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="169" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="170" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="171" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="172" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="173" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="174" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="175" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="176" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="177" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="178" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="179" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="180" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="181" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="182" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="183" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="184" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="185" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="186" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="187" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="188" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="189" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="190" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="191" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="192" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="193" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="194" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="195" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="196" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="197" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="198" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="199" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="200" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="201" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="202" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="203" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="204" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="205" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="206" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="207" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+   <Step Number="208" FadeIn="0" Hold="0" FadeOut="1000">1071</Step>
+   <Step Number="209" FadeIn="0" Hold="0" FadeOut="0">1056</Step>
+  </Function>
+  <Function ID="1073" Type="Collection" Name="PIX Flash Primary Build-up" Path="Elements/PIX">
+   <Step Number="0">1072</Step>
+  </Function>
   <Function ID="1063" Type="Scene" Name="PIX Streak White Sweep (scene)" Path="Elements/PIX/Parts" Hidden="True">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</FixtureVal>
@@ -4649,7 +4873,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="156" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
     </Button>
-    <Button Caption="C6R4" ID="123" Icon="">
+    <Button Caption="PIX Flash Primary Build-up" ID="123" Icon="">
      <WindowState Visible="True" X="330" Y="290" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4658,10 +4882,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="816"/>
+     <Function ID="1073"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="157" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="157" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="C7R4" ID="124" Icon="">
      <WindowState Visible="True" X="395" Y="290" Width="60" Height="60"/>
@@ -5214,6 +5438,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="6">1057</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1059</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1061</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="6">1072</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1065</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1067</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1069</Function>
@@ -8420,6 +8645,137 @@
       <Font>Default</Font>
      </Appearance>
      <Function ID="1043" InstantApply="true"/>
+     <Control ID="1">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="0" Channel="129" LowerValue="14" UpperValue="10" MonitorValue="10" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="2">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="0" Channel="137" LowerValue="22" UpperValue="18" MonitorValue="18" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="3">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="0" Channel="145" LowerValue="28" UpperValue="24" MonitorValue="24" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="4">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="0" Channel="153" LowerValue="46" UpperValue="42" MonitorValue="42" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="5">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="0" Channel="161" LowerValue="78" UpperValue="74" MonitorValue="74" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="6">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="0" Channel="169" LowerValue="94" UpperValue="90" MonitorValue="90" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="7">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="0" Channel="177" LowerValue="102" UpperValue="98" MonitorValue="98" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="8">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="0" Channel="185" LowerValue="110" UpperValue="106" MonitorValue="106" LowerParams="6" UpperParams="6" MonitorParams="6"/>
+     </Control>
+     <Control ID="9">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="0"/>
+     </Control>
+     <Control ID="10">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="1"/>
+     </Control>
+     <Control ID="11">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="2"/>
+     </Control>
+     <Control ID="12">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="3"/>
+     </Control>
+     <Control ID="13">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="4"/>
+     </Control>
+     <Control ID="14">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="5"/>
+     </Control>
+     <Control ID="15">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="6"/>
+     </Control>
+     <Control ID="16">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="7"/>
+     </Control>
+     <Control ID="17">
+      <Type>Color1</Type>
+      <Color>#ff0000</Color>
+      <Input Universe="1" Channel="16"/>
+     </Control>
+     <Control ID="18">
+      <Type>Color1</Type>
+      <Color>#ff6000</Color>
+      <Input Universe="1" Channel="17"/>
+     </Control>
+     <Control ID="19">
+      <Type>Color1</Type>
+      <Color>#ffc000</Color>
+      <Input Universe="1" Channel="18"/>
+     </Control>
+     <Control ID="20">
+      <Type>Color1</Type>
+      <Color>#00ff00</Color>
+      <Input Universe="1" Channel="19"/>
+     </Control>
+     <Control ID="21">
+      <Type>Color1</Type>
+      <Color>#00ffff</Color>
+      <Input Universe="1" Channel="20"/>
+     </Control>
+     <Control ID="22">
+      <Type>Color1</Type>
+      <Color>#0000ff</Color>
+      <Input Universe="1" Channel="21"/>
+     </Control>
+     <Control ID="23">
+      <Type>Color1</Type>
+      <Color>#8000ff</Color>
+      <Input Universe="1" Channel="22"/>
+     </Control>
+     <Control ID="24">
+      <Type>Color1</Type>
+      <Color>#ff00ff</Color>
+      <Input Universe="1" Channel="23"/>
+     </Control>
+    </Matrix>
+    <Matrix Caption="PIX Flash Primary Build-up Color" ID="257">
+     <WindowState Visible="True" X="1160" Y="370" Width="220" Height="160"/>
+     <Appearance>
+      <FrameStyle>Sunken</FrameStyle>
+      <ForegroundColor>Default</ForegroundColor>
+      <BackgroundColor>Default</BackgroundColor>
+      <BackgroundImage>None</BackgroundImage>
+      <Font>Default</Font>
+     </Appearance>
+     <Function ID="1071" InstantApply="true"/>
      <Control ID="1">
       <Type>Color1</Type>
       <Color>#ff0000</Color>
