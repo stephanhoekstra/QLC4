@@ -7,6 +7,8 @@ Built one at a time while jamming.
     bar B runs 4 bars behind bar A (tap tempo).
   C4R3 PIX Wash Split Heartbeat: the same wash; bar A bursts and fades twice in bar 1 (2 beats per pulse)
     and rests in bar 2 while bar B does the same (tap tempo).
+  C5R1 PIX Run Primary: one pixel in the primary color (C2) with a 3-pixel tail runs left to right
+    across both bars (A then B), one pass every 2 bars (tap tempo), wrapping around.
 Usage: python build/80_elements.py [Hidden-Workspace.qxw]
 """
 import sys, os
@@ -17,6 +19,8 @@ from pix import PIX, pix_dimmers
 
 FADE_NAME = "PIX Wash Split Fade"
 HEARTBEAT_NAME = "PIX Wash Split Heartbeat"
+HALF_BEAT = 5     # Speed dial multiplier index: 1/2 beat per step
+TAIL = [255, 110, 35]   # head pixel, then the tail behind it
 QUARTER_BEAT = 4  # Speed dial multiplier index: 1/4 beat per step
 # one pulse = 8 quarter-beat steps (2 beats): burst to full in 1/4 beat, then a linear fade to 0 over 7/4 beats
 PULSE = [255 - round(255 * k / 7) for k in range(8)]
@@ -90,6 +94,18 @@ def main(path):
     hid = show.add_collection(hb, [a, b, seq], path="Elements/PIX")
     show.assign_pad(4, 3, hid, WHITE_PAD)
     name_pad(show, 4, 3, hb)
+
+    # Run: one Plain matrix over all 16 pixels following C2, plus a dimmer Sequence that moves the pixel
+    rn = "PIX Run Primary"
+    both = show.add_group("PIX bars", [(fx, h) for fx in PIX for h in range(8)])
+    color = show.add_rgbmatrix(rn + " Color", both, None, [DEFAULT["color1"]], duration_ms=INFINITE, path="Elements/PIX/Parts")
+    show.add_palette_matrix_widget(color, follow=[(1, 1)])
+    steps = [pix_dimmers({(pos - k) % 16: lv for k, lv in enumerate(TAIL)}) for pos in range(16)]
+    seq = show.add_sequence(rn + " Sequence", pix_dimmers({}), steps, path="Elements/PIX/Parts")
+    show.follow_bpm(seq, HALF_BEAT, HALF_BEAT)     # fade each step over its length: smooth motion
+    rid = show.add_collection(rn, [color, seq], path="Elements/PIX")
+    show.assign_pad(5, 1, rid, WHITE_PAD)
+    name_pad(show, 5, 1, rn)
     show.save()
 
 

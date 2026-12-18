@@ -95,11 +95,36 @@ def test_pix_wash_split_heartbeat(built):
             assert len({st[(fx, h * 6)] for h in range(8)}) == 1
 
 
+def test_pix_run_primary(built):
+    """C5R1: one primary-color pixel with a tail runs left to right over A then B, 2 bars per pass."""
+    from test_shapes_runs import _step_channels
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(5, 1)]
+    assert f.get("Name") == "PIX Run Primary" and f.get("Type") == "Collection"
+    parts = [funcs[s.text] for s in f.findall(NS + "Step")]
+    color = next(p for p in parts if p.get("Type") == "RGBMatrix")
+    assert color.find(NS + "Algorithm").get("Type") == "Plain"
+    m = _matrix(root, color.get("ID"))
+    pad_ch = {int(c.find(NS + "Input").get("Channel")) for c in m.findall(NS + "Control")
+              if c.find(NS + "Input").get("Universe") == "0"}
+    assert pad_ch == {128 + (r - 1) * 8 + 1 for r in range(1, 9)}          # C2 only
+    seq = next(p for p in parts if p.get("Type") == "Sequence")
+    assert seq.find(NS + "Speed").get("Duration") == "250"                 # half beat at 120 BPM
+    steps = [_step_channels(st) for st in seq.findall(NS + "Step")]
+    assert len(steps) == 16
+    for pos, st in enumerate(steps):
+        lv = [st[("3" if p < 8 else "6", (p % 8) * 6)] for p in range(16)]
+        assert lv[pos] == 255 and max(lv[:pos] + lv[pos + 1:]) < 255
+        assert lv[(pos - 1) % 16] > lv[(pos - 2) % 16] > 0                  # tail behind, to the left
+        assert sum(1 for v in lv if v) == 3
+
+
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if (col, row) not in ((4, 1), (4, 2), (4, 3)):
+            if (col, row) not in ((4, 1), (4, 2), (4, 3), (5, 1)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
