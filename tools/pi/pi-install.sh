@@ -29,10 +29,11 @@ DESK
 pkill -x qlcplus || true
 sleep 2
 RT=/run/user/$(id -u)
-WL=$(ls $RT 2>/dev/null | grep -m1 '^wayland-[0-9]*$' || true)
-if [ -n "$WL" ]; then
-  XDG_RUNTIME_DIR=$RT WAYLAND_DISPLAY=$WL nohup qlcplus -o $SHOW -p -w > /tmp/qlcplus.log 2>&1 &
-  sleep 1; echo "QLC+ restarted in the desktop session ($WL)"
+if [ -S /tmp/.X11-unix/X0 ]; then       # the Debian QLC+ build has no Wayland plugin: use Xwayland (:0)
+  XDG_RUNTIME_DIR=$RT DISPLAY=:0 setsid nohup qlcplus -o $SHOW -p -w > /tmp/qlcplus.log 2>&1 < /dev/null &
+  sleep 8
+  if pgrep -x qlcplus > /dev/null; then echo "QLC+ restarted in the desktop session"
+  else echo "QLC+ did not start:"; tail -5 /tmp/qlcplus.log; fi
 else
   echo "No desktop session found; QLC+ will start at the next boot"
 fi
