@@ -1,0 +1,12 @@
+[Unit]
+Description=E1.31 to Eurolite DMX dongle bridge for QLC+
+After=network.target
+
+[Service]
+User=hiddentropics
+ExecStart=/usr/bin/python3 /home/hiddentropics/QLC4/tools/pi/e131dmx.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

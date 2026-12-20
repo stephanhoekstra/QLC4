@@ -7,5 +7,5 @@ ssh -o BatchMode=yes $Pi "mkdir -p ~/QLC4/_Fixtures ~/QLC4/_RGBScripts ~/QLC4/to
 scp -q "$root\Hidden-Workspace.qxw" "${Pi}:QLC4/"
 scp -q "$root\_Fixtures\*.qxf" "${Pi}:QLC4/_Fixtures/"
 scp -q "$root\_RGBScripts\*.js" "${Pi}:QLC4/_RGBScripts/"
-scp -q "$root\tools\pi\pi-install.sh" "${Pi}:QLC4/tools/pi/"
+scp -q "$root\tools\pi\*" "${Pi}:QLC4/tools/pi/"
 ssh -o BatchMode=yes $Pi "bash ~/QLC4/tools/pi/pi-install.sh"
