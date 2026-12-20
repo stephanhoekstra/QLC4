@@ -28,6 +28,19 @@ DESK
 # Restart QLC+ in the running desktop session, if there is one
 pkill -x qlcplus || true
 sleep 2
+
+# DMX USB: the Eurolite dongle (FT232R, S/N AU04BSFQ) must run as "Pro RX/TX" (type 0), as on the PC.
+# QLC+ keeps this per machine in its settings, not in the show: QVariantMap {"AU04BSFQ": 0}.
+CONF=~/.config/qlcplus/"Q Light Controller Plus.conf"
+mkdir -p ~/.config/qlcplus; touch "$CONF"
+if ! grep -q '^\[qlcftdi\]' "$CONF"; then
+  cat >> "$CONF" <<'INI'
+
+[qlcftdi]
+typemap=@Variant(\0\0\0\b\0\0\0\x1\0\0\0\x10\0\x41\0U\0\x30\0\x34\0\x42\0S\0\x46\0Q\0\0\0\x2\0\0\0\0)
+INI
+fi
+grep -A1 '^\[qlcftdi\]' "$CONF"
 RT=/run/user/$(id -u)
 if [ -S /tmp/.X11-unix/X0 ]; then       # the Debian QLC+ build has no Wayland plugin: use Xwayland (:0)
   XDG_RUNTIME_DIR=$RT DISPLAY=:0 setsid nohup qlcplus -o $SHOW -p -w > /tmp/qlcplus.log 2>&1 < /dev/null &
