@@ -244,7 +244,7 @@
    <Command>stopfunction%3A812</Command>
    <Command>stopfunction%3A811</Command>
    <Command>stopfunction%3A810</Command>
-   <Command>stopfunction%3A809</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1083</Command>
    <Command>stopfunction%3A1052</Command>
    <Command>stopfunction%3A1049</Command>
@@ -932,10 +932,6 @@
    <FixtureVal ID="0">0,255,4,255,5,200</FixtureVal>
   </Function>
   <Function ID="804" Type="Scene" Name="Empty C4R7" Path="APC grid/Empty pads">
-   <Speed FadeIn="0" FadeOut="0" Duration="0"/>
-   <FixtureVal ID="5">0,0</FixtureVal>
-  </Function>
-  <Function ID="809" Type="Scene" Name="Empty C5R5" Path="APC grid/Empty pads">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -2835,6 +2831,20 @@
   <Function ID="1083" Type="Collection" Name="PIX Random Pixels" Path="Elements/PIX">
    <Step Number="0">1082</Step>
   </Function>
+  <Function ID="1165" Type="RGBMatrix" Name="PIX Rainbow Matrix" Path="Elements/PIX/Parts">
+   <Speed FadeIn="0" FadeOut="0" Duration="125"/>
+   <Direction>Forward</Direction>
+   <RunOrder>Loop</RunOrder>
+   <Algorithm Type="Script">Gradient</Algorithm>
+   <ControlMode>RGB</ControlMode>
+   <FixtureGroup>0</FixtureGroup>
+   <Property Name="presetIndex" Value="Rainbow"/>
+   <Property Name="presetSize" Value="3"/>
+   <Property Name="orientation" Value="Horizontal"/>
+  </Function>
+  <Function ID="1166" Type="Collection" Name="PIX Rainbow" Path="Elements/PIX">
+   <Step Number="0">1165</Step>
+  </Function>
   <Function ID="1063" Type="Scene" Name="PIX Streak White Sweep (scene)" Path="Elements/PIX/Parts" Hidden="True">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="3">2,0,3,0,4,0,8,0,9,0,10,0,14,0,15,0,16,0,20,0,21,0,22,0,26,0,27,0,28,0,32,0,33,0,34,0,38,0,39,0,40,0,44,0,45,0,46,0</FixtureVal>
@@ -3022,6 +3032,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1090</Command>
    <Command>stopfunction%3A1092</Command>
@@ -3052,6 +3063,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1090</Command>
    <Command>stopfunction%3A1092</Command>
@@ -3082,6 +3094,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1092</Command>
@@ -3112,6 +3125,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1090</Command>
@@ -3142,6 +3156,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1090</Command>
@@ -3172,6 +3187,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1090</Command>
@@ -3202,6 +3218,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1090</Command>
@@ -3232,6 +3249,7 @@
    <Command>stopfunction%3A1046</Command>
    <Command>stopfunction%3A1049</Command>
    <Command>stopfunction%3A1052</Command>
+   <Command>stopfunction%3A1166</Command>
    <Command>stopfunction%3A1086</Command>
    <Command>stopfunction%3A1088</Command>
    <Command>stopfunction%3A1090</Command>
@@ -3253,7 +3271,7 @@
    <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1093</Step>
    <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1097</Step>
   </Function>
-  <Function ID="1159" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
+  <Function ID="1167" Type="Scene" Name="Combo timer tick" Path="Combos/Timers">
    <Speed FadeIn="0" FadeOut="0" Duration="0"/>
    <FixtureVal ID="5">0,0</FixtureVal>
   </Function>
@@ -3262,18 +3280,18 @@
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1159</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1159</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1167</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1167</Step>
   </Function>
   <Function ID="538" Type="Chaser" Name="Combo timer 16 bars" Path="Combos/Timers">
    <Speed FadeIn="0" FadeOut="0" Duration="8000"/>
    <Direction>Forward</Direction>
    <RunOrder>SingleShot</RunOrder>
    <SpeedModes FadeIn="Common" FadeOut="Common" Duration="Common"/>
-   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1159</Step>
-   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1159</Step>
-   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1159</Step>
-   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1159</Step>
+   <Step Number="0" FadeIn="0" Hold="0" FadeOut="0">1167</Step>
+   <Step Number="1" FadeIn="0" Hold="0" FadeOut="0">1167</Step>
+   <Step Number="2" FadeIn="0" Hold="0" FadeOut="0">1167</Step>
+   <Step Number="3" FadeIn="0" Hold="0" FadeOut="0">1167</Step>
   </Function>
   <Function ID="1113" Type="Collection" Name="Combo 1 Calm Step 1" Path="Combos/Combo 1 Calm">
    <Step Number="0">1030</Step>
@@ -4225,7 +4243,7 @@
      <Intensity Adjust="False">100</Intensity>
      <Input Universe="0" Channel="163" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
-    <Button Caption="C5R5" ID="114" Icon="">
+    <Button Caption="PIX Rainbow" ID="114" Icon="">
      <WindowState Visible="True" X="265" Y="225" Width="60" Height="60"/>
      <Appearance>
       <FrameStyle>None</FrameStyle>
@@ -4234,10 +4252,10 @@
       <BackgroundImage>None</BackgroundImage>
       <Font>Default</Font>
      </Appearance>
-     <Function ID="809"/>
+     <Function ID="1166"/>
      <Action>Toggle</Action>
      <Intensity Adjust="False">100</Intensity>
-     <Input Universe="0" Channel="164" LowerValue="0" UpperValue="0" MonitorValue="0" LowerParams="0" UpperParams="0" MonitorParams="0"/>
+     <Input Universe="0" Channel="164" LowerValue="6" UpperValue="6" MonitorValue="6" LowerParams="0" UpperParams="14" MonitorParams="14"/>
     </Button>
     <Button Caption="PIX Flash Secondary Build-up" ID="115" Icon="">
      <WindowState Visible="True" X="330" Y="225" Width="60" Height="60"/>
@@ -4912,6 +4930,7 @@
      <Function FadeIn="0" FadeOut="0" Duration="6">1072</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1075</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1082</Function>
+     <Function FadeIn="0" FadeOut="0" Duration="4">1165</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1065</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1067</Function>
      <Function FadeIn="0" FadeOut="0" Duration="6">1069</Function>

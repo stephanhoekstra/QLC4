@@ -5,6 +5,7 @@ Built one at a time while jamming.
     Collection of two Plain RGB matrices, one per bar.
   C4R4 PIX Wash Split Full: the same steady wash at full brightness.
   C5R4 PIX Random Pixels: every beat one random pixel turns primary, secondary or off (custom RGB script).
+  C5R5 PIX Rainbow: a rainbow scrolls across both bars, one pixel per quarter beat; ignores the palette.
   C6R1 PIX Flash White 16 bars: every 16 bars all pixels flash full white (RGB only, ignores the palette), 1 s fade-out tail.
   C6R2 / C6R3: the same every 8 / every 4 bars.
   C6R4 PIX Flash Primary Build-up: primary-color flashes 16, 12, 8, 6, 4, 3, 2, 1 bars apart, then half a bar,
@@ -207,6 +208,17 @@ def main(path):
     show.assign_pad(5, 4, show.func_by_name(rp).get("ID"), WHITE_PAD)
     name_pad(show, 5, 4, rp)
 
+    # C5R5 PIX Rainbow (Stephan 2026-12-20): stock Gradient script, Rainbow preset, scrolls across both bars.
+    # Takes no colors (acceptColors 0), so it ignores the palette and dodges the 4.14.1 two-color bug.
+    rb = "PIX Rainbow"
+    rmx = show.add_rgbmatrix(rb + " Matrix", both, "Gradient", [],
+                             properties={"presetIndex": "Rainbow", "presetSize": 3, "orientation": "Horizontal"},
+                             duration_ms=125, path="Elements/PIX/Parts")
+    show.follow_bpm(rmx, QUARTER_BEAT)                 # one pixel per quarter beat: a full pass every bar
+    show.add_collection(rb, [rmx], path="Elements/PIX")
+    show.assign_pad(5, 5, show.func_by_name(rb).get("ID"), WHITE_PAD)
+    name_pad(show, 5, 5, rb)
+
     # C7R1-3 Streak: a white pixel (RGB only) with a tail shoots left to right over both bars in about half a beat,
     # once every 16 / 8 / 4 bars. The sweep runs on its own fixed clock (20 ms per pixel, the QLC+ timer tick);
     # the tapped chaser only decides when it fires.
@@ -231,7 +243,7 @@ def main(path):
     stop_names = ["PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
                   "PIX Wash Primary 20%", "PIX Wash Secondary 20%",
                   "PIX Random Pixels", "PIX Fill Random",
-                  "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"]   # all of C5 (2026-12-18)
+                  "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar", "PIX Rainbow"]   # all of C5 (2026-12-18)
     stop_ids = [show.func_by_name(n).get("ID") for n in stop_names if show.func_by_name(n) is not None]
     if show.func_by_name("Discospot Stop PIX washes") is not None:      # replaced by one stop script per spot pad
         show.remove_functions([show.func_by_name("Discospot Stop PIX washes").get("ID")])

@@ -277,14 +277,15 @@ def test_discospot(built, i, name, chan, strobe):
     stopped -= spots
     assert stopped == {"PIX Wash Split", "PIX Wash Split Fade", "PIX Wash Split Heartbeat", "PIX Wash Split Full",
                        "PIX Wash Primary 20%", "PIX Wash Secondary 20%",
-                       "PIX Random Pixels", "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar"}
+                       "PIX Random Pixels", "PIX Run Primary", "PIX Run Primary Reverse", "PIX Run Primary Per Bar",
+                       "PIX Rainbow"}
 
 
 def test_other_pads_still_clear(built):
     pads, _ = _pads(load(built).getroot())
     for col in (1, 4, 5, 6, 7, 8):
         for row in range(1, 9):
-            if col not in (1, 8) and (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
+            if col not in (1, 8) and (col, row) not in ((4, 1), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (5, 1), (5, 2), (5, 3), (5, 4), (5, 5), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5), (7, 1), (7, 2), (7, 3)):
                 assert pads[(col, row)].get("Path") == "APC grid/Empty pads", (col, row)
 
 
@@ -313,3 +314,18 @@ def test_pix_wash_20(built, row, which, slot):
     assert mx.get("Type") == "RGBMatrix" and dim.get("Type") == "Scene"
     for fv in dim.findall(NS + "FixtureVal"):
         assert set(fv.text.split(",")[1::2]) == {"51"}
+
+
+def test_pix_rainbow(built):
+    """C5R5: stock Gradient script, Rainbow preset, a quarter beat per step, no palette widget."""
+    root = load(built).getroot()
+    pads, funcs = _pads(root)
+    f = pads[(5, 5)]
+    assert f.get("Name") == "PIX Rainbow"
+    m = funcs[f.find(NS + "Step").text]
+    assert m.find(NS + "Algorithm").text == "Gradient" and not m.findall(NS + "Color")
+    props = {p.get("Name"): p.get("Value") for p in m.findall(NS + "Property")}
+    assert props["presetIndex"] == "Rainbow" and props["orientation"] == "Horizontal"
+    dial = {x.text.strip(): x.get("Duration") for x in root.iter(NS + "SpeedDial") for x in x.findall(NS + "Function")}
+    assert dial[m.get("ID")] == "4"
+    assert _matrix(root, m.get("ID")) is None
